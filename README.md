@@ -85,25 +85,6 @@ Version 1.2.3 is free to use.
 Donations are optional and help support plugin development.
 
 
-== Screenshots ==
-
-1. [screenshot-1.png] Font size, line height and letter spacing controls.
-2. [screenshot-2.png] Reading mask for reducing visual distractions.
-3. [screenshot-3.png] Inverted page colors.
-4. [screenshot-4.png] Black and white page display.
-5. [screenshot-5.png] Privacy notice.
-6. [screenshot-6.png] Movable desktop toolbar.
-7. [screenshot-7.png] Toolbar color customization.
-8. [screenshot-8.png] Toolbar style options.
-9. [screenshot-9.png] Plugin administration menu.
-10. [screenshot-10.png] Question mark icons display contextual help.
-11. [screenshot-11.png] Settings for individual toolbar features.
-12. [screenshot-12.png] Appearance settings for the toolbar.
-13. [screenshot-13.png] Toolbar button customization.
-14. [screenshot-14.png] Quick Scan accessibility findings.
-15. [screenshot-15.png] Manual accessibility scan.
-16. [screenshot-16.png] Additional appearance settings.
-
 == Changelog ==
 
 = 1.2.3 =
