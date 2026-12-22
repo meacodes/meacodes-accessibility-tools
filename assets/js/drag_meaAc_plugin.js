@@ -1,4 +1,6 @@
 function dragElement(e) {
+    if (!e) return;
+
     var t = 0,
         n = 0,
         o = 0,

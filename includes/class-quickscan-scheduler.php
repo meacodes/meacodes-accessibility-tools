@@ -114,7 +114,7 @@ class MeacodesQuickScan_Scheduler {
             wp_send_json_success($summary);
         } catch (Exception $e) {
             delete_transient(self::SCAN_RUNNING_TRANSIENT);
-            wp_send_json_error(new WP_Error('scan_error', $e->getMessage()));
+            wp_send_json_error(new WP_Error('scan_error', __('Scan failed to complete.', 'meacodes-accessibility-tools')));
         }
     }
         
@@ -146,8 +146,9 @@ class MeacodesQuickScan_Scheduler {
                 return $result;
             }
         } catch (Exception $e) {
-            update_option('meacodes_scan_last_error', $e->getMessage());
-            return new WP_Error('scan_failed', $e->getMessage());
+            $message = __('Scan failed to complete.', 'meacodes-accessibility-tools');
+            update_option('meacodes_scan_last_error', $message);
+            return new WP_Error('scan_failed', $message);
         } finally {
             // Clear running flag
             delete_transient(self::SCAN_RUNNING_TRANSIENT);

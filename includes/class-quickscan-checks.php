@@ -117,8 +117,8 @@ class MeacodesQuickScan_Checks {
         $focus_issues = $this->check_focus_indicators($xpath);
         $results['aa'] += $focus_issues['count'];
         if ($focus_issues['count'] > 0) {
-            // translators: %d is the number of missing focus indicators
-            $results['issues'][] = sprintf(__('%d missing focus indicators', 'meacodes-accessibility-tools'), $focus_issues['count']);
+            // translators: %d is the number of elements that need a manual focus visibility check
+            $results['issues'][] = sprintf(__('%d elements to review for visible keyboard focus', 'meacodes-accessibility-tools'), $focus_issues['count']);
         }
         
         $landmark_issues = $this->check_landmark_roles($xpath);
@@ -184,7 +184,7 @@ class MeacodesQuickScan_Checks {
         $count = 0;
         
         // Check input elements
-        $inputs = $xpath->query('//input[@type="text" or @type="email" or @type="password" or @type="search" or @type="url" or @type="tel" or @type="number"]');
+        $inputs = $this->query_nodes($xpath, '//input[@type="text" or @type="email" or @type="password" or @type="search" or @type="url" or @type="tel" or @type="number"]');
         foreach ($inputs as $input) {
             if (!$this->has_label_or_aria_label($input, $xpath)) {
                 $count++;
@@ -192,7 +192,7 @@ class MeacodesQuickScan_Checks {
         }
         
         // Check select elements
-        $selects = $xpath->query('//select');
+        $selects = $this->query_nodes($xpath, '//select');
         foreach ($selects as $select) {
             if (!$this->has_label_or_aria_label($select, $xpath)) {
                 $count++;
@@ -200,7 +200,7 @@ class MeacodesQuickScan_Checks {
         }
         
         // Check textarea elements
-        $textareas = $xpath->query('//textarea');
+        $textareas = $this->query_nodes($xpath, '//textarea');
         foreach ($textareas as $textarea) {
             if (!$this->has_label_or_aria_label($textarea, $xpath)) {
                 $count++;
@@ -221,8 +221,8 @@ class MeacodesQuickScan_Checks {
         
         // Check for aria-labelledby
         $labelledby = $element->getAttribute('aria-labelledby');
-        if ($labelledby) {
-            $label = $xpath->query("//*[@id='$labelledby']");
+        if ($labelledby !== '') {
+            $label = $this->query_nodes($xpath, '//*[@id=' . $this->xpath_literal($labelledby) . ']');
             if ($label->length > 0) {
                 return true;
             }
@@ -230,8 +230,8 @@ class MeacodesQuickScan_Checks {
         
         // Check for associated label
         $id = $element->getAttribute('id');
-        if ($id) {
-            $label = $xpath->query("//label[@for='$id']");
+        if ($id !== '') {
+            $label = $this->query_nodes($xpath, '//label[@for=' . $this->xpath_literal($id) . ']');
             if ($label->length > 0) {
                 return true;
             }
@@ -246,6 +246,31 @@ class MeacodesQuickScan_Checks {
         return false;
     }
     
+    /**
+     * Quote an attribute value as an XPath 1.0 string literal.
+     */
+    private function xpath_literal($value) {
+        if (strpos($value, "'") === false) {
+            return "'" . $value . "'";
+        }
+        if (strpos($value, '"') === false) {
+            return '"' . $value . '"';
+        }
+
+        return "concat('" . implode("', \"'\", '", explode("'", $value)) . "')";
+    }
+
+    /**
+     * A query failure must follow the scanner's failed-page path.
+     */
+    private function query_nodes($xpath, $expression) {
+        $nodes = $xpath->query($expression);
+        if (false === $nodes) {
+            throw new RuntimeException(esc_html__('Scan failed to complete.', 'meacodes-accessibility-tools'));
+        }
+        return $nodes;
+    }
+
     /**
      * Check for empty links (AA-level)
      */
@@ -454,13 +479,13 @@ class MeacodesQuickScan_Checks {
      */
     private function check_focus_indicators($xpath) {
         $count = 0;
-        $focusable_elements = $xpath->query('//a | //button | //input | //select | //textarea | //[tabindex]');
-        
+        $focusable_elements = $this->query_nodes($xpath, '//a | //button | //input | //select | //textarea | //*[@tabindex]');
+
         foreach ($focusable_elements as $element) {
             $style = $element->getAttribute('style');
             $class = $element->getAttribute('class');
             
-            // Check if element has focus styles
+            // Missing class and inline style are review hints only. Static HTML cannot establish focus visibility.
             if (empty($style) && empty($class)) {
                 $count++;
             }

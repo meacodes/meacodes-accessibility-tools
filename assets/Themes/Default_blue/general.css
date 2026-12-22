@@ -1506,6 +1506,14 @@ body.meaAccessibility_blackAndWhite #meaAccessibility_externalToggle img {
     right: 10px;
     cursor: pointer;
     color: #383838 !important;
+    background: transparent;
+    border: 0;
+    padding: 0;
+}
+
+.meaAccessibility_close:focus {
+    outline: 2px solid #383838;
+    outline-offset: 2px;
 }
 
 .meaAccessibility_modal-content h6 {
@@ -1532,8 +1540,9 @@ body.meaAccessibility_blackAndWhite #meaAccessibility_externalToggle img {
 }
 
 .meaAccessibility_GDPR_btn {
-    height: 40px !important;
-    display: contents;
+    height: auto !important;
+    display: inline-flex;
+    padding: 0;
 }
 
 @keyframes rotateDiv {
@@ -1543,6 +1552,11 @@ body.meaAccessibility_blackAndWhite #meaAccessibility_externalToggle img {
     to {
         transform: rotateZ(5deg);
     }
+}
+
+.meaAccessibility_GDPR_btn:focus {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
 }
 
 .meaAccessibility_GDPR_btn img {

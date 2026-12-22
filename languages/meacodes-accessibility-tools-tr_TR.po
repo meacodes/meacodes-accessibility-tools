@@ -2,178 +2,144 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
-"POT-Creation-Date: 2025-10-23T14:20:40+00:00\n"
-"PO-Revision-Date: 2025-10-23 18:26+0330\n"
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meacodes-accessibility-tools\n"
+"POT-Creation-Date: 2026-12-22 19:56+0000\n"
+"PO-Revision-Date: 2026-12-22 19:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: meacodes <info@meacodes.com>\n"
-"Language: tr\n"
+"Language: tr_TR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Babel\n"
 "X-Domain: meacodes-accessibility-tools\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #. Plugin Name of the plugin
-#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:100
+#: includes/class-quickscan-admin.php:205
+#: meacodes-accessibility-tools.php:82
 msgid "Meacodes Accessibility Tools"
-msgstr "Meacodes Erişilebilirlik Araçları"
+msgstr "Meacodes Accessibility Tools"
 
 #. Plugin URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com/accessibility"
-msgstr "https://www.meacodes.com/accessibility"
+msgid "https://github.com/meacodes/meacodes-accessibility-tools"
+msgstr "https://github.com/meacodes/meacodes-accessibility-tools"
 
 #. Description of the plugin
 #: meacodes-accessibility-tools.php
-msgid ""
-"This is an accessibility tools for people with disabilities to use the web "
-"easily."
-msgstr ""
-"Engelli kişilerin web'i kolayca kullanabilmesi için erişilebilirlik "
-"araçlarıdır."
+msgid "Give visitors controls for text, contrast, links and reading aids."
+msgstr "Ziyaretçilere metin, karşıtlık ve bağlantı ayarları ile okuma yardımcıları sunun."
 
 #. Author of the plugin
-#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:858
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:784
+#: assets/admin/admin-theme.php:785
 msgid "Meacodes Development Solutions"
 msgstr "Meacodes Development Solutions"
 
 #. Author URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com"
-msgstr "https://www.meacodes.com"
+msgid "https://github.com/meacodes"
+msgstr "https://github.com/meacodes"
 
-#: assets/admin/admin-theme.php:91
+#: assets/admin/admin-theme.php:95
 msgid "jQuery is not loaded!"
 msgstr "jQuery yüklenmedi!"
 
-#: assets/admin/admin-theme.php:97
+#: assets/admin/admin-theme.php:101
 msgid "General"
 msgstr "Genel"
 
-#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+#: assets/admin/admin-theme.php:102
+#: assets/admin/admin-theme.php:355
 msgid "Features"
 msgstr "Özellikler"
 
-#: assets/admin/admin-theme.php:99
+#: assets/admin/admin-theme.php:103
 msgid "Style"
 msgstr "Stil"
 
-#: assets/admin/admin-theme.php:100
+#: assets/admin/admin-theme.php:104
 msgid "Scan"
 msgstr "Tarama"
 
-#: assets/admin/admin-theme.php:108
-msgid "Attention"
-msgstr "Dikkat"
+#: assets/admin/admin-theme.php:105
+msgid "Discover v2.0"
+msgstr "2.0 sürümünü keşfedin"
 
-#: assets/admin/admin-theme.php:109
-msgid ""
-"We updated the plugin button logic to enable more customization. If after "
-"updating it does not work on your site, this is likely a cache issue. Please "
-"clear your server and browser cache, then refresh the page."
-msgstr ""
-"Eklenti düğme mantığını daha fazla özelleştirmeye olanak sağlamak için "
-"güncelledik. Güncelleme sonrası sitenizde çalışmıyorsa, bu muhtemelen bir "
-"önbellek sorunudur. Lütfen sunucu ve tarayıcı önbelleğinizi temizleyin, "
-"ardından sayfayı yenileyin."
-
-#: assets/admin/admin-theme.php:111
-msgid "Close notice"
-msgstr "Bildirimi kapat"
-
-#: assets/admin/admin-theme.php:120
+#: assets/admin/admin-theme.php:112
 msgid "General Settings"
 msgstr "Genel Ayarlar"
 
-#: assets/admin/admin-theme.php:127
+#: assets/admin/admin-theme.php:119
 msgid "Enable or Disable Meacodes Accessibility Tools:"
 msgstr "Meacodes Erişilebilirlik Araçlarını Etkinleştir veya Devre Dışı Bırak:"
 
-#: assets/admin/admin-theme.php:136
+#: assets/admin/admin-theme.php:128
 msgid "Plugin Name:"
 msgstr "Eklenti Adı:"
 
-#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
-#: assets/Themes/Default_blue/theme.php:18
-#: assets/Themes/Default_blue/theme.php:23
+#: assets/admin/admin-theme.php:130
+#: assets/Themes/Default_blue/theme.php:7
+#: assets/Themes/Default_blue/theme.php:22
+#: assets/Themes/Default_blue/theme.php:27
 msgid "Accessibility"
 msgstr "Erişilebilirlik"
 
-#: assets/admin/admin-theme.php:140
-msgid ""
-"This means that the plugin name is a default and automatic translation of "
-"the word Accessibility."
-msgstr ""
-"Bu, eklenti adının Erişilebilirlik kelimesinin varsayılan ve otomatik "
-"çevirisi olduğu anlamına gelir."
+#: assets/admin/admin-theme.php:132
+msgid "This means that the plugin name is a default and automatic translation of the word Accessibility."
+msgstr "Bu, eklenti adının Erişilebilirlik kelimesinin varsayılan ve otomatik çevirisi olduğu anlamına gelir."
 
-#: assets/admin/admin-theme.php:143
-msgid ""
-"This name will be displayed opposite the plugin icon in the header section "
-"when the accessibility plugin is opened by the user on your website."
-msgstr ""
-"Bu isim, kullanıcı web sitenizde erişilebilirlik eklentisini açtığında, "
-"başlık bölümünde eklenti simgesinin karşısında görüntülenecektir."
+#: assets/admin/admin-theme.php:135
+msgid "This name will be displayed opposite the plugin icon in the header section when the accessibility plugin is opened by the user on your website."
+msgstr "Bu isim, kullanıcı web sitenizde erişilebilirlik eklentisini açtığında, başlık bölümünde eklenti simgesinin karşısında görüntülenecektir."
 
-#: assets/admin/admin-theme.php:145
-msgid ""
-"If you do not want any text to be displayed in that section, Clear default "
-"name and save changes."
-msgstr ""
-"Bu bölümde herhangi bir metin görüntülenmesini istemiyorsanız, varsayılan "
-"adı temizleyin ve değişiklikleri kaydedin."
+#: assets/admin/admin-theme.php:137
+msgid "If you do not want any text to be displayed in that section, Clear default name and save changes."
+msgstr "Bu bölümde herhangi bir metin görüntülenmesini istemiyorsanız, varsayılan adı temizleyin ve değişiklikleri kaydedin."
 
-#: assets/admin/admin-theme.php:146
-msgid ""
-"If your site is multilingual (using Polylang), keep in mind that if you "
-"change this name, the name you choose will be displayed without translation "
-"and fixed in all languages unless you rebuild the plugins language file with "
-"Polylang and enter the translation of the chosen name. Also, if you want the "
-"chosen name to revert to the default name and be displayed translated in any "
-"language, reset settings once."
-msgstr ""
-"Siteniz çok dilli ise (Polylang kullanarak), bu adı değiştirirseniz, "
-"seçtiğiniz adın çeviri olmadan görüntüleneceğini ve Polylang ile eklenti dil "
-"dosyasını yeniden oluşturup seçilen adın çevirisini girmedikçe tüm dillerde "
-"sabit kalacağını unutmayın. Ayrıca, seçilen adın varsayılan adına geri "
-"dönmesini ve herhangi bir dilde çevrilmiş olarak görüntülenmesini "
-"istiyorsanız, ayarları bir kez sıfırlayın."
+#: assets/admin/admin-theme.php:138
+msgid "If your site is multilingual (using Polylang), keep in mind that if you change this name, the name you choose will be displayed without translation and fixed in all languages unless you rebuild the plugins language file with Polylang and enter the translation of the chosen name. Also, if you want the chosen name to revert to the default name and be displayed translated in any language, reset settings once."
+msgstr "Siteniz çok dilli ise (Polylang kullanarak), bu adı değiştirirseniz, seçtiğiniz adın çeviri olmadan görüntüleneceğini ve Polylang ile eklenti dil dosyasını yeniden oluşturup seçilen adın çevirisini girmedikçe tüm dillerde sabit kalacağını unutmayın. Ayrıca, seçilen adın varsayılan adına geri dönmesini ve herhangi bir dilde çevrilmiş olarak görüntülenmesini istiyorsanız, ayarları bir kez sıfırlayın."
 
-#: assets/admin/admin-theme.php:152
+#: assets/admin/admin-theme.php:144
 msgid "Enable or Disable GDPR Notice:"
 msgstr "GDPR Bildirimini Etkinleştir veya Devre Dışı Bırak:"
 
-#: assets/admin/admin-theme.php:161
+#: assets/admin/admin-theme.php:153
 msgid "Developed by label:"
 msgstr "Geliştiren etiketi:"
 
-#: assets/admin/admin-theme.php:164
+#: assets/admin/admin-theme.php:156
 msgid "Enable \"Developed by\" label"
 msgstr "\"Geliştiren\" etiketini etkinleştir"
 
-#: assets/admin/admin-theme.php:165
-msgid ""
-"Please turn the Developed by label on to support us and help the project "
-"move forward. "
-msgstr ""
-"Lütfen bizi desteklemek ve projenin ilerlemesine yardımcı olmak için "
-"Geliştiren etiketini açın. "
+#: assets/admin/admin-theme.php:157
+msgid "Please turn the Developed by label on to support us and help the project move forward. "
+msgstr "Lütfen bizi desteklemek ve projenin ilerlemesine yardımcı olmak için Geliştiren etiketini açın. "
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "You can also buy us a coffee on the"
 msgstr "Ayrıca bize kahve ısmarlayabilirsiniz"
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "Donation page."
 msgstr "Bağış sayfasında."
 
-#: assets/admin/admin-theme.php:167
+#: assets/admin/admin-theme.php:159
 msgid "Thanks for your supports. "
 msgstr "Desteğiniz için teşekkürler. "
 
-#: assets/admin/admin-theme.php:229
+#: assets/admin/admin-theme.php:214
+#: includes/class-quickscan-admin.php:340
+msgid "Scan failed. Please try again."
+msgstr "Tarama başarısız. Lütfen tekrar deneyin."
+
+#: assets/admin/admin-theme.php:234
 msgid "scanning please wait..."
 msgstr "taranıyor, lütfen bekleyin..."
 
@@ -181,537 +147,762 @@ msgstr "taranıyor, lütfen bekleyin..."
 msgid "Just now"
 msgstr "Şimdi"
 
-#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:672
-msgid "Pages with Issues"
-msgstr "Sorunlu Sayfalar"
-
-#: assets/admin/admin-theme.php:304 assets/admin/admin-theme.php:692
-msgid "Issues Found:"
-msgstr "Bulunan Sorunlar:"
-
-#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+#: assets/admin/admin-theme.php:280
+#: assets/admin/admin-theme.php:625
 msgid "Scan Results"
 msgstr "Tarama Sonuçları"
 
-#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+#: assets/admin/admin-theme.php:281
+#: includes/class-quickscan-admin.php:122
 msgid "Completed"
 msgstr "Tamamlandı"
 
-#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
-#: includes/class-quickscan-admin.php:164
+#: assets/admin/admin-theme.php:284
+#: assets/admin/admin-theme.php:630
+#: includes/class-quickscan-admin.php:127
 msgid "Last Scan"
 msgstr "Son Tarama"
 
-#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
-#: includes/class-quickscan-admin.php:176
+#: assets/admin/admin-theme.php:287
+#: assets/admin/admin-theme.php:636
+#: includes/class-quickscan-admin.php:139
 msgid "Pages Scanned"
 msgstr "Taranan Sayfalar"
 
-#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+#: assets/admin/admin-theme.php:288
+#: includes/class-quickscan-admin.php:140
 msgid "pages"
 msgstr "sayfa"
 
-#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
-#: includes/class-quickscan-admin.php:183
+#: assets/admin/admin-theme.php:290
+#: assets/admin/admin-theme.php:642
+#: includes/class-quickscan-admin.php:146
 msgid "Accessibility Issues Found"
 msgstr "Erişilebilirlik Sorunları Bulundu"
 
-#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
-#: includes/class-quickscan-admin.php:363
-msgid "Scan failed. Please try again."
-msgstr "Tarama başarısız. Lütfen tekrar deneyin."
+#: assets/admin/admin-theme.php:302
+#: assets/admin/admin-theme.php:662
+msgid "Pages with Issues"
+msgstr "Sorunlu Sayfalar"
 
-#: assets/admin/admin-theme.php:366
-msgid ""
-"The Accessibility plugin provides a set of tools and features to create an "
-"easier and more inclusive user experience for users with various needs. You "
-"can enable or disable each of these features individually."
-msgstr ""
-"Erişilebilirlik eklentisi, çeşitli ihtiyaçları olan kullanıcılar için daha "
-"kolay ve kapsayıcı bir kullanıcı deneyimi oluşturmak üzere bir dizi araç ve "
-"özellik sağlar. Bu özelliklerin her birini ayrı ayrı etkinleştirebilir veya "
-"devre dışı bırakabilirsiniz."
+#: assets/admin/admin-theme.php:327
+#: assets/admin/admin-theme.php:687
+msgid "Issues Found:"
+msgstr "Bulunan Sorunlar:"
 
-#: assets/admin/admin-theme.php:370
+#: assets/admin/admin-theme.php:356
+msgid "The Accessibility plugin provides a set of tools and features to create an easier and more inclusive user experience for users with various needs. You can enable or disable each of these features individually."
+msgstr "Erişilebilirlik eklentisi, çeşitli ihtiyaçları olan kullanıcılar için daha kolay ve kapsayıcı bir kullanıcı deneyimi oluşturmak üzere bir dizi araç ve özellik sağlar. Bu özelliklerin her birini ayrı ayrı etkinleştirebilir veya devre dışı bırakabilirsiniz."
+
+#: assets/admin/admin-theme.php:360
 msgid "Font Size Feature:"
 msgstr "Yazı Boyutu Özelliği:"
 
-#: assets/admin/admin-theme.php:379
+#: assets/admin/admin-theme.php:369
 msgid "Line Height Feature:"
 msgstr "Satır Yüksekliği Özelliği:"
 
-#: assets/admin/admin-theme.php:388
+#: assets/admin/admin-theme.php:378
 msgid "Letter Spacing Feature:"
 msgstr "Harf Aralığı Özelliği:"
 
-#: assets/admin/admin-theme.php:397
+#: assets/admin/admin-theme.php:387
 msgid "Dyslexia Mask Feature:"
 msgstr "Disleksi Maskesi Özelliği:"
 
-#: assets/admin/admin-theme.php:406
+#: assets/admin/admin-theme.php:396
 msgid "Grayscale Page Feature:"
 msgstr "Gri Tonlu Sayfa Özelliği:"
 
-#: assets/admin/admin-theme.php:415
+#: assets/admin/admin-theme.php:405
 msgid "Contrast Feature:"
 msgstr "Kontrast Özelliği:"
 
-#: assets/admin/admin-theme.php:424
+#: assets/admin/admin-theme.php:414
 msgid "Negative Feature:"
 msgstr "Negatif Özelliği:"
 
-#: assets/admin/admin-theme.php:433
+#: assets/admin/admin-theme.php:423
 msgid "Underlined Links Feature:"
 msgstr "Altı Çizili Bağlantılar Özelliği:"
 
-#: assets/admin/admin-theme.php:442
+#: assets/admin/admin-theme.php:432
 msgid "Highlight Links Feature:"
 msgstr "Bağlantıları Vurgula Özelliği:"
 
-#: assets/admin/admin-theme.php:451
+#: assets/admin/admin-theme.php:441
 msgid "Grayscale Images Feature:"
 msgstr "Gri Tonlu Görüntüler Özelliği:"
 
-#: assets/admin/admin-theme.php:460
+#: assets/admin/admin-theme.php:450
 msgid "Black and white Feature:"
 msgstr "Siyah ve Beyaz Özelliği:"
 
-#: assets/admin/admin-theme.php:473
+#: assets/admin/admin-theme.php:463
 msgid "Style Settings"
 msgstr "Stil Ayarları"
 
-#: assets/admin/admin-theme.php:474
-msgid ""
-"Customize the plugins appearance to match your taste and needs using the "
-"style settings."
-msgstr ""
-"Stil ayarlarını kullanarak eklentinin görünümünü zevkinize ve "
-"ihtiyaçlarınıza uyacak şekilde özelleştirin."
+#: assets/admin/admin-theme.php:464
+msgid "Customize the plugins appearance to match your taste and needs using the style settings."
+msgstr "Stil ayarlarını kullanarak eklentinin görünümünü zevkinize ve ihtiyaçlarınıza uyacak şekilde özelleştirin."
 
-#: assets/admin/admin-theme.php:478
+#: assets/admin/admin-theme.php:468
 msgid "Plugin Button Size:"
 msgstr "Eklenti Düğme Boyutu:"
 
-#: assets/admin/admin-theme.php:485
+#: assets/admin/admin-theme.php:475
 msgid "Plugin Button Border Radius:"
 msgstr "Eklenti Düğme Kenar Yarıçapı:"
 
-#: assets/admin/admin-theme.php:492
+#: assets/admin/admin-theme.php:482
 msgid "Plugin Button Margin:"
 msgstr "Eklenti Düğme Kenar Boşluğu:"
 
-#: assets/admin/admin-theme.php:499
+#: assets/admin/admin-theme.php:489
 msgid "Plugin Button Icon Size:"
 msgstr "Eklenti Düğme Simge Boyutu:"
 
-#: assets/admin/admin-theme.php:506
+#: assets/admin/admin-theme.php:496
 msgid "Positionable by User:"
 msgstr "Kullanıcı Tarafından Konumlandırılabilir:"
 
-#: assets/admin/admin-theme.php:514
-msgid ""
-"Enabling this option allows users to freely move the accessibility plugin "
-"around the page on desktop devices. Please note that this feature is not "
-"available on mobile devices."
-msgstr ""
-"Bu seçeneği etkinleştirmek, kullanıcıların erişilebilirlik eklentisini "
-"masaüstü cihazlarda sayfa etrafında serbestçe hareket ettirmesine olanak "
-"tanır. Bu özelliğin mobil cihazlarda mevcut olmadığını lütfen unutmayın."
+#: assets/admin/admin-theme.php:504
+msgid "Enabling this option allows users to freely move the accessibility plugin around the page on desktop devices. Please note that this feature is not available on mobile devices."
+msgstr "Bu seçeneği etkinleştirmek, kullanıcıların erişilebilirlik eklentisini masaüstü cihazlarda sayfa etrafında serbestçe hareket ettirmesine olanak tanır. Bu özelliğin mobil cihazlarda mevcut olmadığını lütfen unutmayın."
 
-#: assets/admin/admin-theme.php:518
+#: assets/admin/admin-theme.php:508
 msgid "Plugin Position:"
 msgstr "Eklenti Konumu:"
 
-#: assets/admin/admin-theme.php:523
+#: assets/admin/admin-theme.php:513
 msgid "Bottom Left Corner"
 msgstr "Sol Alt Köşe"
 
-#: assets/admin/admin-theme.php:524
+#: assets/admin/admin-theme.php:514
 msgid "Bottom Right Corner"
 msgstr "Sağ Alt Köşe"
 
-#: assets/admin/admin-theme.php:525
+#: assets/admin/admin-theme.php:515
 msgid "Top Left Corner"
 msgstr "Sol Üst Köşe"
 
-#: assets/admin/admin-theme.php:526
+#: assets/admin/admin-theme.php:516
 msgid "Top Right Corner"
 msgstr "Sağ Üst Köşe"
 
-#: assets/admin/admin-theme.php:542
+#: assets/admin/admin-theme.php:532
 msgid "Background Color: "
 msgstr "Arka Plan Rengi: "
 
-#: assets/admin/admin-theme.php:545
+#: assets/admin/admin-theme.php:535
 msgid "Background color of plugin and logo border."
 msgstr "Eklenti ve logo kenarlığının arka plan rengi."
 
-#: assets/admin/admin-theme.php:549
+#: assets/admin/admin-theme.php:539
 msgid "Labels Color: "
 msgstr "Etiket Renkleri: "
 
-#: assets/admin/admin-theme.php:552
+#: assets/admin/admin-theme.php:542
 msgid "Color of the labels or name of each feature and Plugin name to."
 msgstr "Her özelliğin etiketlerinin veya adının ve Eklenti adının rengi."
 
-#: assets/admin/admin-theme.php:556
+#: assets/admin/admin-theme.php:546
 msgid "Divider Line Color: "
 msgstr "Ayırıcı Çizgi Rengi: "
 
-#: assets/admin/admin-theme.php:559
+#: assets/admin/admin-theme.php:549
 msgid "Color of plugin header & features section divider."
 msgstr "Eklenti başlığı ve özellikler bölümü ayırıcısının rengi."
 
-#: assets/admin/admin-theme.php:563
+#: assets/admin/admin-theme.php:553
 msgid "Plugin button Color: "
 msgstr "Eklenti düğme Rengi: "
 
-#: assets/admin/admin-theme.php:566
+#: assets/admin/admin-theme.php:556
 msgid "Color Scheme for Plugin Logo."
 msgstr "Eklenti Logosu için Renk Şeması."
 
-#: assets/admin/admin-theme.php:570
+#: assets/admin/admin-theme.php:560
 msgid "Accent Color: "
 msgstr "Vurgu Rengi: "
 
-#: assets/admin/admin-theme.php:574
+#: assets/admin/admin-theme.php:564
 msgid "Color scheme for:"
 msgstr "Renk şeması:"
 
-#: assets/admin/admin-theme.php:576
+#: assets/admin/admin-theme.php:566
 msgid "Active features and their toggle buttons on hover."
 msgstr "Aktif özellikler ve üzerlerine gelindiğinde geçiş düğmeleri."
 
-#: assets/admin/admin-theme.php:577
+#: assets/admin/admin-theme.php:567
 msgid "Dyslexia reading mask bars"
 msgstr "Disleksi okuma maske çubukları"
 
-#: assets/admin/admin-theme.php:583
+#: assets/admin/admin-theme.php:573
 msgid "‌Buttons Color (Reset/Close):"
 msgstr "düğmeler Renk (Sıfırla/Kapat):"
 
-#: assets/admin/admin-theme.php:587
+#: assets/admin/admin-theme.php:577
 msgid "Buttons Hover Color (Reset/Close): "
 msgstr "Düğme Üzerine Gelme Rengi (Sıfırla/Kapat): "
 
-#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
-#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
-#: includes/class-quickscan-admin.php:158
+#: assets/admin/admin-theme.php:586
+#: includes/class-quickscan-admin.php:62
+#: includes/class-quickscan-admin.php:121
 msgid "Accessibility Quick Scan"
 msgstr "Erişilebilirlik Hızlı Tarama"
 
-#: assets/admin/admin-theme.php:597
+#: assets/admin/admin-theme.php:587
 msgid "Scan your website for accessibility issues manually."
 msgstr "Web sitenizi erişilebilirlik sorunları için manuel olarak tarayın."
 
-#: assets/admin/admin-theme.php:600
+#: assets/admin/admin-theme.php:590
 msgid "Manual Accessibility Scan"
 msgstr "Manuel Erişilebilirlik Taraması"
 
-#: assets/admin/admin-theme.php:602
-msgid ""
-"Click the button below to scan your website for accessibility issues. This "
-"will check your pages for common accessibility problems."
-msgstr ""
-"Web sitenizi erişilebilirlik sorunları için taramak üzere aşağıdaki düğmeye "
-"tıklayın. Bu, sayfalarınızı yaygın erişilebilirlik sorunları için kontrol "
-"edecektir."
+#: assets/admin/admin-theme.php:592
+msgid "Click the button below to scan your website for accessibility issues. This will check your pages for common accessibility problems."
+msgstr "Web sitenizi erişilebilirlik sorunları için taramak üzere aşağıdaki düğmeye tıklayın. Bu, sayfalarınızı yaygın erişilebilirlik sorunları için kontrol edecektir."
 
-#: assets/admin/admin-theme.php:607
+#: assets/admin/admin-theme.php:597
 msgid "Maximum Pages to Scan:"
 msgstr "Taranacak Maksimum Sayfa:"
 
-#: assets/admin/admin-theme.php:611
+#: assets/admin/admin-theme.php:601
 msgid "(1-35 pages)"
 msgstr "(1-35 sayfa)"
 
-#: assets/admin/admin-theme.php:616
+#: assets/admin/admin-theme.php:606
 msgid "Run Accessibility Scan Now"
 msgstr "Erişilebilirlik Taramasını Şimdi Çalıştır"
 
-#: assets/admin/admin-theme.php:624
+#: assets/admin/admin-theme.php:614
 msgid "Last Scan Results"
 msgstr "Son Tarama Sonuçları"
 
-#: assets/admin/admin-theme.php:721
+#: assets/admin/admin-theme.php:716
 msgid "Save Changes"
 msgstr "Değişiklikleri Kaydet"
 
-#: assets/admin/admin-theme.php:726
+#: assets/admin/admin-theme.php:721
 msgid "Reset Settings"
 msgstr "Ayarları Sıfırla"
 
-#: assets/admin/admin-theme.php:730
-msgid ""
-"Save Changes will save all settings across all tabs. Reset Settings will "
-"restore all options to their default values."
+#: assets/admin/admin-theme.php:725
+msgid "Save Changes will save all settings across all tabs. Reset Settings will restore all options to their default values."
 msgstr "Tüm seçenekleri varsayılan değerlerine geri yükler."
 
-#: assets/admin/admin-theme.php:860
+#: assets/admin/admin-theme.php:787
 msgid "Accessibility Tools Version: "
 msgstr "Erişilebilirlik Araçları Sürümü: "
 
-#: assets/Themes/Default_blue/theme.php:17
-msgid "Open/Close Accessibility Options"
-msgstr "Erişilebilirlik Seçeneklerini Aç/Kapat"
+#: assets/admin/discover-v2.php:25
+msgid "MEACODES ACCESSIBILITY TOOLS"
+msgstr "MEACODES ACCESSIBILITY TOOLS"
 
-#: assets/Themes/Default_blue/theme.php:22
-msgid "Drag and move the accessibility box"
-msgstr "Erişilebilirlik kutusunu sürükleyin ve taşıyın"
+#: assets/admin/discover-v2.php:26
+msgid "Accessibility. Reimagined."
+msgstr "Erişilebilirliğe yeni bir bakış."
 
-#: assets/Themes/Default_blue/theme.php:26
-msgid "Click to read GDPR Notice"
-msgstr "GDPR Bildirimini okumak için tıklayın"
+#: assets/admin/discover-v2.php:27
+msgid "Discover the next generation of Meacodes."
+msgstr "Yeni nesil Meacodes ile tanışın."
 
-#: assets/Themes/Default_blue/theme.php:37
-msgid "Font Size"
-msgstr "Yazı Boyutu"
+#: assets/admin/discover-v2.php:28
+msgid "Version 2.0 brings navigation, personalization and a broader accessibility toolkit together in a redesigned, modular toolbar."
+msgstr "2.0 sürümü gezinmeyi, kişiselleştirmeyi ve daha geniş bir erişilebilirlik araç setini yeniden tasarlanan modüler bir araç çubuğunda bir araya getiriyor."
 
-#: assets/Themes/Default_blue/theme.php:42
-msgid "‌Normal"
-msgstr "‌Normal"
+#: assets/admin/discover-v2.php:29
+msgid "In Development"
+msgstr "Geliştirme aşamasında"
 
-#: assets/Themes/Default_blue/theme.php:54
-msgid "Line Height"
-msgstr "Satır Yüksekliği"
+#: assets/admin/discover-v2.php:31
+msgid "Redesigned accessibility toolbar"
+msgstr "Yeniden tasarlanan erişilebilirlik araç çubuğu"
 
-#: assets/Themes/Default_blue/theme.php:57
-#: assets/Themes/Default_blue/theme.php:70
-msgid "Normal"
-msgstr "Normal"
+#: assets/admin/discover-v2.php:33
+msgid "A smarter way to navigate"
+msgstr "Gezinmenin daha kolay bir yolu"
 
-#: assets/Themes/Default_blue/theme.php:67
-msgid "Letter Spacing"
-msgstr "Harf Aralığı"
+#: assets/admin/discover-v2.php:36
+msgid "Content search in the redesigned toolbar"
+msgstr "Yeni araç çubuğunda içerik arama"
 
-#: assets/Themes/Default_blue/theme.php:82
-msgid "Dyslexia Mask"
-msgstr "Disleksi Maskesi"
+#: assets/admin/discover-v2.php:37
+msgid "Content Search"
+msgstr "İçerik arama"
 
-#: assets/Themes/Default_blue/theme.php:90
-msgid "Grayscale Page"
-msgstr "Gri Tonlu Sayfa"
+#: assets/admin/discover-v2.php:37
+msgid "Find relevant content within a website more easily."
+msgstr "Web sitesinde ilgili içerikleri daha kolay bulun."
 
-#: assets/Themes/Default_blue/theme.php:98
-msgid "Contrast"
-msgstr "Kontrast"
+#: assets/admin/discover-v2.php:40
+msgid "Page structure navigation"
+msgstr "Sayfa yapısında gezinme"
 
-#: assets/Themes/Default_blue/theme.php:106
-msgid "Negative"
-msgstr "Negatif"
+#: assets/admin/discover-v2.php:41
+#: assets/admin/discover-v2.php:110
+msgid "Page Structure"
+msgstr "Sayfa yapısı"
 
-#: assets/Themes/Default_blue/theme.php:114
+#: assets/admin/discover-v2.php:41
+msgid "Explore the structure of a page and move between its sections."
+msgstr "Sayfanın yapısını inceleyin ve bölümleri arasında gezinin."
+
+#: assets/admin/discover-v2.php:44
+msgid "Keyboard navigation helper"
+msgstr "Klavye ile gezinme yardımcısı"
+
+#: assets/admin/discover-v2.php:45
+#: assets/admin/discover-v2.php:109
+msgid "Keyboard Navigation Helper"
+msgstr "Klavye ile gezinme yardımcısı"
+
+#: assets/admin/discover-v2.php:45
+msgid "Get help moving through a page with the keyboard."
+msgstr "Sayfada klavyeyle gezinirken yardım alın."
+
+#: assets/admin/discover-v2.php:48
+msgid "Integrated screen reader controls"
+msgstr "Yerleşik ekran okuyucu denetimleri"
+
+#: assets/admin/discover-v2.php:49
+#: assets/admin/discover-v2.php:113
+msgid "Screen Reader"
+msgstr "Ekran okuyucu"
+
+#: assets/admin/discover-v2.php:49
+msgid "Listen to page content with integrated screen-reading tools."
+msgstr "Yerleşik ekran okuma araçlarıyla sayfa içeriğini dinleyin."
+
+#: assets/admin/discover-v2.php:53
+msgid "Personalized for every user"
+msgstr "Her kullanıcıya özel"
+
+#: assets/admin/discover-v2.php:56
+msgid "Accessibility profile selection"
+msgstr "Erişilebilirlik profili seçimi"
+
+#: assets/admin/discover-v2.php:57
+#: assets/admin/discover-v2.php:116
+msgid "Accessibility Profiles"
+msgstr "Erişilebilirlik profilleri"
+
+#: assets/admin/discover-v2.php:57
+msgid "Personalize the accessibility experience with a configuration that suits you."
+msgstr "Size uygun ayarlarla erişilebilirlik deneyimini kişiselleştirin."
+
+#: assets/admin/discover-v2.php:60
+msgid "The Attention Drawer interface"
+msgstr "Odaklanma paneli arayüzü"
+
+#: assets/admin/discover-v2.php:61
+#: assets/admin/discover-v2.php:117
+msgid "Attention Drawer"
+msgstr "Odaklanma paneli"
+
+#: assets/admin/discover-v2.php:61
+msgid "Explore a dedicated space for attention-related tools."
+msgstr "Odaklanmaya yardımcı araçlara ayrılmış alanı keşfedin."
+
+#: assets/admin/discover-v2.php:64
+msgid "Translation and font customization controls"
+msgstr "Çeviri ve yazı tipi özelleştirme denetimleri"
+
+#: assets/admin/discover-v2.php:65
+msgid "Auto Translate and Fonts"
+msgstr "Otomatik çeviri ve yazı tipleri"
+
+#: assets/admin/discover-v2.php:65
+msgid "Explore multilingual tools and a wider choice of fonts."
+msgstr "Çok dilli araçları ve daha geniş yazı tipi seçeneklerini keşfedin."
+
+#: assets/admin/discover-v2.php:68
+msgid "Mobile accessibility toolbar in portrait orientation"
+msgstr "Dikey konumda mobil erişilebilirlik araç çubuğu"
+
+#: assets/admin/discover-v2.php:69
+msgid "Mobile Experience"
+msgstr "Mobil deneyim"
+
+#: assets/admin/discover-v2.php:69
+msgid "Explore the redesigned accessibility toolbar on a smaller screen."
+msgstr "Yenilenen erişilebilirlik araç çubuğunu daha küçük bir ekranda keşfedin."
+
+#: assets/admin/discover-v2.php:73
+msgid "A more complete accessibility toolkit"
+msgstr "Daha kapsamlı erişilebilirlik araçları"
+
+#: assets/admin/discover-v2.php:75
+msgid "Text Adjustments"
+msgstr "Metin ayarları"
+
+#: assets/admin/discover-v2.php:76
+msgid "Font Size Controls"
+msgstr "Yazı boyutu denetimleri"
+
+#: assets/admin/discover-v2.php:77
+msgid "Line Height Controls"
+msgstr "Satır yüksekliği denetimleri"
+
+#: assets/admin/discover-v2.php:78
+msgid "Letter Spacing Controls"
+msgstr "Harf aralığı denetimleri"
+
+#: assets/admin/discover-v2.php:79
+msgid "Dyslexia-Friendly Font"
+msgstr "Disleksi dostu yazı tipi"
+
+#: assets/admin/discover-v2.php:81
+msgid "Visual Adjustments"
+msgstr "Görsel ayarlar"
+
+#: assets/admin/discover-v2.php:82
+msgid "High Contrast Mode"
+msgstr "Yüksek karşıtlık modu"
+
+#: assets/admin/discover-v2.php:83
+msgid "Grayscale Mode"
+msgstr "Gri tonlama modu"
+
+#: assets/admin/discover-v2.php:84
+msgid "Smart Contrast"
+msgstr "Akıllı karşıtlık"
+
+#: assets/admin/discover-v2.php:85
+msgid "Invert Colors"
+msgstr "Renkleri tersine çevir"
+
+#: assets/admin/discover-v2.php:86
+msgid "Dark Mode"
+msgstr "Koyu mod"
+
+#: assets/admin/discover-v2.php:87
+msgid "Light Mode"
+msgstr "Açık mod"
+
+#: assets/admin/discover-v2.php:89
+msgid "Reading Aids"
+msgstr "Okuma yardımcıları"
+
+#: assets/admin/discover-v2.php:90
+msgid "Big Cursor"
+msgstr "Büyük imleç"
+
+#: assets/admin/discover-v2.php:91
+msgid "Reading Guide"
+msgstr "Okuma kılavuzu"
+
+#: assets/admin/discover-v2.php:92
+msgid "Reading Mask"
+msgstr "Okuma maskesi"
+
+#: assets/admin/discover-v2.php:94
+msgid "Content Adjustments"
+msgstr "İçerik ayarları"
+
+#: assets/admin/discover-v2.php:95
+#: assets/Themes/Default_blue/theme.php:118
 msgid "Underlined Links"
 msgstr "Altı Çizili Bağlantılar"
 
-#: assets/Themes/Default_blue/theme.php:122
+#: assets/admin/discover-v2.php:96
+#: assets/Themes/Default_blue/theme.php:126
 msgid "Highlight Links"
 msgstr "Bağlantıları Vurgula"
 
-#: assets/Themes/Default_blue/theme.php:130
+#: assets/admin/discover-v2.php:97
+msgid "Remove All Images"
+msgstr "Tüm görselleri kaldır"
+
+#: assets/admin/discover-v2.php:99
+msgid "Media and Animation"
+msgstr "Medya ve animasyon"
+
+#: assets/admin/discover-v2.php:100
+msgid "Mute All Sounds"
+msgstr "Tüm sesleri kapat"
+
+#: assets/admin/discover-v2.php:101
+msgid "Disable All Animations"
+msgstr "Tüm animasyonları devre dışı bırak"
+
+#: assets/admin/discover-v2.php:103
+msgid "Language and Fonts"
+msgstr "Dil ve yazı tipleri"
+
+#: assets/admin/discover-v2.php:104
+msgid "Auto Translate"
+msgstr "Otomatik çeviri"
+
+#: assets/admin/discover-v2.php:105
+msgid "Fonts"
+msgstr "Yazı tipleri"
+
+#: assets/admin/discover-v2.php:107
+msgid "Navigation"
+msgstr "Gezinme"
+
+#: assets/admin/discover-v2.php:108
+msgid "Search"
+msgstr "Arama"
+
+#: assets/admin/discover-v2.php:112
+msgid "Assistive Tools"
+msgstr "Yardımcı araçlar"
+
+#: assets/admin/discover-v2.php:115
+msgid "Personalization"
+msgstr "Kişiselleştirme"
+
+#: assets/admin/discover-v2.php:122
+msgid "More control for administrators"
+msgstr "Yöneticiler için daha fazla denetim"
+
+#: assets/admin/discover-v2.php:122
+msgid "Import / Export"
+msgstr "İçe aktar / Dışa aktar"
+
+#: assets/admin/discover-v2.php:122
+msgid "Custom Icons"
+msgstr "Özel simgeler"
+
+#: assets/admin/discover-v2.php:122
+msgid "Modular Architecture"
+msgstr "Modüler mimari"
+
+#: assets/admin/discover-v2.php:122
+msgid "Redesigned customization experience"
+msgstr "Yenilenen özelleştirme deneyimi"
+
+#: assets/admin/discover-v2.php:123
+msgid "Redesigned administrator customization interface"
+msgstr "Yöneticiler için yeniden tasarlanan özelleştirme arayüzü"
+
+#: assets/admin/discover-v2.php:126
+msgid "Help Us Build the Future of Accessibility"
+msgstr "Erişilebilirliğin geleceğini birlikte şekillendirelim"
+
+#: assets/admin/discover-v2.php:126
+msgid "Meacodes is an independently developed accessibility project. Your support helps us dedicate more time to development, testing, security improvements, and making accessibility tools available to everyone."
+msgstr "Meacodes bağımsız olarak geliştirilen bir erişilebilirlik projesidir. Desteğiniz geliştirmeye, testlere, güvenlik iyileştirmelerine ve erişilebilirlik araçlarını herkese ulaştırmaya daha fazla zaman ayırmamızı sağlar."
+
+#: assets/admin/discover-v2.php:126
+msgid "Every contribution, no matter its size, makes a difference."
+msgstr "Tutarı ne olursa olsun her katkı değerlidir."
+
+#: assets/admin/discover-v2.php:127
+msgid "Support Development"
+msgstr "Geliştirmeyi destekleyin"
+
+#: assets/admin/discover-v2.php:128
+msgid "Contribute on GitHub"
+msgstr "GitHub üzerinden katkıda bulunun"
+
+#: assets/admin/discover-v2.php:129
+msgid "External donation page hosted by NOWPayments."
+msgstr "NOWPayments tarafından barındırılan harici bağış sayfası."
+
+#: assets/admin/discover-v2.php:129
+msgid "Donations are entirely optional and are not required to use the plugin."
+msgstr "Bağışlar tamamen isteğe bağlıdır. Eklentiyi kullanmak için bağış yapmanız gerekmez."
+
+#: assets/admin/discover-v2.php:131
+msgid "The next chapter is in development."
+msgstr "Bir sonraki aşama üzerinde çalışıyoruz."
+
+#: assets/admin/discover-v2.php:131
+msgid "Version 2.0 is currently under development. Features and designs are subject to change."
+msgstr "2.0 sürümü geliştirme aşamasındadır. Özellikler ve tasarımlar değişebilir."
+
+#: assets/admin/discover-v2.php:132
+msgid "Meacodes on GitHub"
+msgstr "GitHub üzerinde Meacodes"
+
+#: assets/admin/discover-v2.php:132
+msgid "Plugin repository"
+msgstr "Eklenti deposu"
+
+#: assets/Themes/Default_blue/theme.php:21
+msgid "Open/Close Accessibility Options"
+msgstr "Erişilebilirlik Seçeneklerini Aç/Kapat"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Drag and move the accessibility box"
+msgstr "Erişilebilirlik kutusunu sürükleyin ve taşıyın"
+
+#: assets/Themes/Default_blue/theme.php:30
+msgid "Click to read GDPR Notice"
+msgstr "GDPR Bildirimini okumak için tıklayın"
+
+#: assets/Themes/Default_blue/theme.php:41
+msgid "Font Size"
+msgstr "Yazı Boyutu"
+
+#: assets/Themes/Default_blue/theme.php:46
+msgid "‌Normal"
+msgstr "‌Normal"
+
+#: assets/Themes/Default_blue/theme.php:58
+msgid "Line Height"
+msgstr "Satır Yüksekliği"
+
+#: assets/Themes/Default_blue/theme.php:61
+#: assets/Themes/Default_blue/theme.php:74
+msgid "Normal"
+msgstr "Normal"
+
+#: assets/Themes/Default_blue/theme.php:71
+msgid "Letter Spacing"
+msgstr "Harf Aralığı"
+
+#: assets/Themes/Default_blue/theme.php:86
+msgid "Dyslexia Mask"
+msgstr "Disleksi Maskesi"
+
+#: assets/Themes/Default_blue/theme.php:94
+msgid "Grayscale Page"
+msgstr "Gri Tonlu Sayfa"
+
+#: assets/Themes/Default_blue/theme.php:102
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: assets/Themes/Default_blue/theme.php:110
+msgid "Negative"
+msgstr "Negatif"
+
+#: assets/Themes/Default_blue/theme.php:134
 msgid "Grayscale Images"
 msgstr "Gri Tonlu Görüntüler"
 
-#: assets/Themes/Default_blue/theme.php:138
+#: assets/Themes/Default_blue/theme.php:142
 msgid "Black and white"
 msgstr "Siyah ve beyaz"
 
-#: assets/Themes/Default_blue/theme.php:144
+#: assets/Themes/Default_blue/theme.php:148
 msgid "Developed by "
 msgstr "Geliştiren: "
 
-#: assets/Themes/Default_blue/theme.php:146
+#: assets/Themes/Default_blue/theme.php:150
 msgid "Reset"
 msgstr "Sıfırla"
 
-#: assets/Themes/Default_blue/theme.php:147
+#: assets/Themes/Default_blue/theme.php:151
+#: assets/Themes/Default_blue/theme.php:155
 msgid "Close"
 msgstr "Kapat"
 
-#: assets/Themes/Default_blue/theme.php:152
+#: assets/Themes/Default_blue/theme.php:156
 msgid "GDPR Notice:"
 msgstr "GDPR Bildirimi:"
 
-#: assets/Themes/Default_blue/theme.php:153
-msgid ""
-"This plugin uses cookies to enhance your experience and provide personalized "
-"accessibility settings. These cookies are stored in your browser and allow "
-"us to remember your preferences for font size, color schemes, and other "
-"accessibility features. By using this plugin, you consent to the use of "
-"cookies for these purposes. You can delete or block cookies in your browser "
-"settings at any time. Please note that doing so may affect your experience "
-"on the site."
-msgstr ""
-"Bu eklenti, deneyiminizi geliştirmek ve kişiselleştirilmiş erişilebilirlik "
-"ayarları sağlamak için çerezler kullanır. Bu çerezler tarayıcınızda saklanır "
-"ve yazı boyutu, renk şemaları ve diğer erişilebilirlik özellikleri için "
-"tercihlerinizi hatırlamamıza olanak tanır. Bu eklentiyi kullanarak, bu "
-"amaçlar için çerez kullanımına onay vermiş olursunuz. Çerezleri tarayıcı "
-"ayarlarınızdan istediğiniz zaman silebilir veya engelleyebilirsiniz. Bunun "
-"sitenizdeki deneyiminizi etkileyebileceğini lütfen unutmayın."
+#: assets/Themes/Default_blue/theme.php:157
+msgid "This plugin uses cookies to enhance your experience and provide personalized accessibility settings. These cookies are stored in your browser and allow us to remember your preferences for font size, color schemes, and other accessibility features. By using this plugin, you consent to the use of cookies for these purposes. You can delete or block cookies in your browser settings at any time. Please note that doing so may affect your experience on the site."
+msgstr "Bu eklenti, deneyiminizi geliştirmek ve kişiselleştirilmiş erişilebilirlik ayarları sağlamak için çerezler kullanır. Bu çerezler tarayıcınızda saklanır ve yazı boyutu, renk şemaları ve diğer erişilebilirlik özellikleri için tercihlerinizi hatırlamamıza olanak tanır. Bu eklentiyi kullanarak, bu amaçlar için çerez kullanımına onay vermiş olursunuz. Çerezleri tarayıcı ayarlarınızdan istediğiniz zaman silebilir veya engelleyebilirsiniz. Bunun sitenizdeki deneyiminizi etkileyebileceğini lütfen unutmayın."
 
-#: includes/class-admin-banner.php:129
-msgid "Close banner"
-msgstr "Bannerı kapat"
-
-#: includes/class-admin-banner.php:134
-msgid "🎉 Congratulations!"
-msgstr "🎉 Tebrikler!"
-
-#. translators: %s: Plugin name
-#: includes/class-admin-banner.php:139
-#, php-format
-msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
-msgstr "Meacodes Erişilebilirlik Araçları'nın %s olarak tanındınız."
-
-#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
-#: includes/class-admin-banner.php:149
-#, php-format
-msgid ""
-"As part of the upcoming %1$s rollout, early supporters will receive an "
-"exclusive %2$s and extended Pro access privileges."
-msgstr ""
-"Yaklaşan %1$s lansmanının bir parçası olarak, erken destekçiler özel %2$s ve "
-"genişletilmiş Pro erişim ayrıcalıkları alacaklar."
-
-#: includes/class-admin-banner.php:157
-msgid "To learn how the badge system works and how sites are verified,"
-msgstr ""
-"Rozet sisteminin nasıl çalıştığını ve sitelerin nasıl doğrulandığını "
-"öğrenmek için,"
-
-#: includes/class-admin-banner.php:158
-msgid "👉 visit meacodes.com"
-msgstr "👉 meacodes.com'u ziyaret edin"
-
-#: includes/class-admin-banner.php:161
-msgid "This notice will hide for 24 hours once dismissed."
-msgstr "Bu bildirim bir kez reddedildiğinde 24 saat gizlenecektir."
-
-#: includes/class-admin-banner.php:165
-msgid "Meacodes Pro Badge"
-msgstr "Meacodes Pro Rozeti"
-
-#: includes/class-admin-banner.php:179
-msgid "Security check failed"
-msgstr "Güvenlik kontrolü başarısız"
-
-#: includes/class-admin-banner.php:184
-msgid "Insufficient permissions"
-msgstr "Yetersiz izinler"
-
-#: includes/class-admin-banner.php:191
-msgid "Banner dismissed successfully"
-msgstr "Banner başarıyla kapatıldı"
-
-#: includes/class-quickscan-admin.php:130
+#: includes/class-quickscan-admin.php:93
 msgid "Unable to get scan status:"
 msgstr "Tarama durumu alınamadı:"
 
-#: includes/class-quickscan-admin.php:133
+#: includes/class-quickscan-admin.php:96
 msgid "MeacodesQuickScan_Scheduler class not found"
 msgstr "MeacodesQuickScan_Scheduler sınıfı bulunamadı"
 
-#: includes/class-quickscan-admin.php:138
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:101
+#: includes/class-quickscan-admin.php:303
 msgid "Error:"
 msgstr "Hata:"
 
-#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:101
 msgid "Unable to load accessibility scan data:"
 msgstr "Erişilebilirlik tarama verileri yüklenemedi:"
 
-#: includes/class-quickscan-admin.php:151
+#: includes/class-quickscan-admin.php:114
 msgid "Scan is currently running..."
 msgstr "Tarama şu anda çalışıyor..."
 
-#: includes/class-quickscan-admin.php:153
+#: includes/class-quickscan-admin.php:116
 msgid "Please wait while we scan your website for accessibility issues."
 msgstr "Web sitenizi erişilebilirlik sorunları için tararken lütfen bekleyin."
 
-#: includes/class-quickscan-admin.php:189
+#: includes/class-quickscan-admin.php:152
 msgid "View Details"
 msgstr "Detayları Görüntüle"
 
-#: includes/class-quickscan-admin.php:203
+#: includes/class-quickscan-admin.php:166
 msgid "No Scan Results Yet"
 msgstr "Henüz Tarama Sonucu Yok"
 
-#: includes/class-quickscan-admin.php:205
+#: includes/class-quickscan-admin.php:168
 msgid "Run your first accessibility scan to see results here."
-msgstr ""
-"Sonuçları burada görmek için ilk erişilebilirlik taramanızı çalıştırın."
+msgstr "Sonuçları burada görmek için ilk erişilebilirlik taramanızı çalıştırın."
 
-#: includes/class-quickscan-admin.php:211
+#: includes/class-quickscan-admin.php:174
 msgid "Error"
 msgstr "Hata"
 
-#: includes/class-quickscan-admin.php:219
+#: includes/class-quickscan-admin.php:182
 msgid "Quick Actions"
 msgstr "Hızlı İşlemler"
 
-#: includes/class-quickscan-admin.php:227
+#: includes/class-quickscan-admin.php:190
 msgid "Perform New Scan"
 msgstr "Yeni Tarama Yap"
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Lightweight summary only."
 msgstr "Sadece hafif özet."
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
-msgstr ""
-"Tam sayfa sayfa raporlar ve düzeltme kılavuzları Pro v2'de mevcut olacak."
+msgstr "Tam sayfa sayfa raporlar ve düzeltme kılavuzları Pro v2'de mevcut olacak."
 
-#: includes/class-quickscan-admin.php:242
-msgid "Read More / Join Airdrop"
-msgstr "Daha Fazla Oku / Airdrop'a Katıl"
-
-#: includes/class-quickscan-admin.php:266
+#: includes/class-quickscan-admin.php:229
 msgid "Scanning..."
 msgstr "Taranıyor..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Scan in progress..."
 msgstr "Tarama devam ediyor..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Please wait while we scan your website."
 msgstr "Web sitenizi tararken lütfen bekleyin."
 
-#: includes/class-quickscan-admin.php:288
-#: includes/class-quickscan-admin.php:362
+#: includes/class-quickscan-admin.php:251
+#: includes/class-quickscan-admin.php:339
 msgid "Scan completed successfully!"
 msgstr "Tarama başarıyla tamamlandı!"
 
-#: includes/class-quickscan-admin.php:288
+#: includes/class-quickscan-admin.php:251
 msgid "Redirecting to results..."
 msgstr "Sonuçlara yönlendiriliyor..."
 
-#: includes/class-quickscan-admin.php:299
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:265
+#: includes/class-quickscan-admin.php:287
 msgid "Scan failed:"
 msgstr "Tarama başarısız:"
 
-#: includes/class-quickscan-admin.php:299
+#: includes/class-quickscan-admin.php:274
 msgid "Unknown error occurred"
 msgstr "Bilinmeyen hata oluştu"
 
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:287
 msgid "Network error occurred"
 msgstr "Ağ hatası oluştu"
 
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:303
 msgid "Unable to display accessibility scan widget."
 msgstr "Erişilebilirlik tarama widget'ı görüntülenemedi."
 
-#: includes/class-quickscan-admin.php:338
+#: includes/class-quickscan-admin.php:315
 #: includes/class-quickscan-scheduler.php:69
 #: includes/class-quickscan-scheduler.php:127
 msgid "You do not have permission to run scans."
 msgstr "Tarama çalıştırma izniniz yok."
 
-#: includes/class-quickscan-admin.php:361
+#: includes/class-quickscan-admin.php:338
 msgid "Scan is running..."
 msgstr "Tarama çalışıyor..."
 
@@ -763,11 +954,11 @@ msgstr "%d başlık yapısı sorunu"
 msgid "%d missing skip links"
 msgstr "%d eksik atlama bağlantısı"
 
-#. translators: %d is the number of missing focus indicators
+#. translators: %d is the number of elements that need a manual focus visibility check
 #: includes/class-quickscan-checks.php:121
 #, php-format
-msgid "%d missing focus indicators"
-msgstr "%d eksik odak göstergesi"
+msgid "%d elements to review for visible keyboard focus"
+msgstr "Klavye odağının görünürlüğü incelenecek %d öğe"
 
 #. translators: %d is the number of missing landmark roles
 #: includes/class-quickscan-checks.php:128
@@ -799,28 +990,35 @@ msgstr "%d hareket/animasyon sorunu"
 msgid "%d text spacing issues"
 msgstr "%d metin aralığı sorunu"
 
-#: includes/class-quickscan-checks.php:551
+#: includes/class-quickscan-checks.php:269
+#: includes/class-quickscan-scanner.php:112
+#: includes/class-quickscan-scheduler.php:117
+#: includes/class-quickscan-scheduler.php:149
+#: includes/class-quickscan-scheduler.php:157
+msgid "Scan failed to complete."
+msgstr "Tarama tamamlanamadı."
+
+#: includes/class-quickscan-checks.php:576
 msgid "A-Level Issues"
 msgstr "A-Seviye Sorunları"
 
-#: includes/class-quickscan-checks.php:552
+#: includes/class-quickscan-checks.php:577
 msgid "Basic accessibility: Images, forms, language, buttons, tables"
 msgstr "Temel erişilebilirlik: Görüntüler, formlar, dil, düğmeler, tablolar"
 
-#: includes/class-quickscan-checks.php:555
+#: includes/class-quickscan-checks.php:580
 msgid "AA-Level Issues"
 msgstr "AA-Seviye Sorunları"
 
-#: includes/class-quickscan-checks.php:556
+#: includes/class-quickscan-checks.php:581
 msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
-msgstr ""
-"Gelişmiş erişilebilirlik: Bağlantılar, başlıklar, navigasyon, odak, işaretler"
+msgstr "Gelişmiş erişilebilirlik: Bağlantılar, başlıklar, navigasyon, odak, işaretler"
 
-#: includes/class-quickscan-checks.php:559
+#: includes/class-quickscan-checks.php:584
 msgid "AAA-Level Issues"
 msgstr "AAA-Seviye Sorunları"
 
-#: includes/class-quickscan-checks.php:560
+#: includes/class-quickscan-checks.php:585
 msgid "Advanced accessibility: Contrast, motion, text spacing"
 msgstr "İleri düzey erişilebilirlik: Kontrast, hareket, metin aralığı"
 
@@ -833,14 +1031,11 @@ msgstr "Geçersiz nonce."
 msgid "A scan is already running. Please wait for it to complete."
 msgstr "Bir tarama zaten çalışıyor. Lütfen tamamlanmasını bekleyin."
 
-#: includes/class-quickscan-scheduler.php:156
-msgid "Scan failed to complete."
-msgstr "Tarama tamamlanamadı."
-
-#: meacodes-accessibility-tools.php:82
+#: meacodes-accessibility-tools.php:83
 msgid "Mea Accessibility"
 msgstr "Mea Erişilebilirlik"
 
-#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:93
 msgid "Settings"
 msgstr "Ayarlar"

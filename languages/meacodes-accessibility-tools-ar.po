@@ -2,171 +2,144 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
-"POT-Creation-Date: 2025-10-23T14:20:40+00:00\n"
-"PO-Revision-Date: 2025-10-23 18:25+0330\n"
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meacodes-accessibility-tools\n"
+"POT-Creation-Date: 2026-12-22 19:56+0000\n"
+"PO-Revision-Date: 2026-12-22 19:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: meacodes <info@meacodes.com>\n"
 "Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Babel\n"
 "X-Domain: meacodes-accessibility-tools\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
 
 #. Plugin Name of the plugin
-#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:100
+#: includes/class-quickscan-admin.php:205
+#: meacodes-accessibility-tools.php:82
 msgid "Meacodes Accessibility Tools"
-msgstr "أدوات إمكانية الوصول Meacodes"
+msgstr "Meacodes Accessibility Tools"
 
 #. Plugin URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com/accessibility"
-msgstr "https://www.meacodes.com/accessibility"
+msgid "https://github.com/meacodes/meacodes-accessibility-tools"
+msgstr "https://github.com/meacodes/meacodes-accessibility-tools"
 
 #. Description of the plugin
 #: meacodes-accessibility-tools.php
-msgid ""
-"This is an accessibility tools for people with disabilities to use the web "
-"easily."
-msgstr "هذه أدوات إمكانية الوصول للأشخاص ذوي الإعاقة لاستخدام الويب بسهولة."
+msgid "Give visitors controls for text, contrast, links and reading aids."
+msgstr "أتح للزوار ضبط النص والتباين والروابط واستخدام وسائل مساعدة القراءة."
 
 #. Author of the plugin
-#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:858
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:784
+#: assets/admin/admin-theme.php:785
 msgid "Meacodes Development Solutions"
 msgstr "Meacodes Development Solutions"
 
 #. Author URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com"
-msgstr "https://www.meacodes.com"
+msgid "https://github.com/meacodes"
+msgstr "https://github.com/meacodes"
 
-#: assets/admin/admin-theme.php:91
+#: assets/admin/admin-theme.php:95
 msgid "jQuery is not loaded!"
 msgstr "jQuery غير محمل!"
 
-#: assets/admin/admin-theme.php:97
+#: assets/admin/admin-theme.php:101
 msgid "General"
 msgstr "عام"
 
-#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+#: assets/admin/admin-theme.php:102
+#: assets/admin/admin-theme.php:355
 msgid "Features"
 msgstr "الميزات"
 
-#: assets/admin/admin-theme.php:99
+#: assets/admin/admin-theme.php:103
 msgid "Style"
 msgstr "النمط"
 
-#: assets/admin/admin-theme.php:100
+#: assets/admin/admin-theme.php:104
 msgid "Scan"
 msgstr "مسح"
 
-#: assets/admin/admin-theme.php:108
-msgid "Attention"
-msgstr "انتباه"
+#: assets/admin/admin-theme.php:105
+msgid "Discover v2.0"
+msgstr "اكتشف الإصدار 2.0"
 
-#: assets/admin/admin-theme.php:109
-msgid ""
-"We updated the plugin button logic to enable more customization. If after "
-"updating it does not work on your site, this is likely a cache issue. Please "
-"clear your server and browser cache, then refresh the page."
-msgstr ""
-"قمنا بتحديث منطق زر الإضافة لتمكين المزيد من التخصيص. إذا بعد التحديث لا "
-"يعمل على موقعك، فهذه مشكلة تخزين مؤقت على الأرجح. يرجى مسح تخزين الخادم "
-"والمتصفح المؤقت، ثم تحديث الصفحة."
-
-#: assets/admin/admin-theme.php:111
-msgid "Close notice"
-msgstr "إغلاق الإشعار"
-
-#: assets/admin/admin-theme.php:120
+#: assets/admin/admin-theme.php:112
 msgid "General Settings"
 msgstr "الإعدادات العامة"
 
-#: assets/admin/admin-theme.php:127
+#: assets/admin/admin-theme.php:119
 msgid "Enable or Disable Meacodes Accessibility Tools:"
 msgstr "تفعيل أو إلغاء تفعيل أدوات إمكانية الوصول Meacodes:"
 
-#: assets/admin/admin-theme.php:136
+#: assets/admin/admin-theme.php:128
 msgid "Plugin Name:"
 msgstr "اسم الإضافة:"
 
-#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
-#: assets/Themes/Default_blue/theme.php:18
-#: assets/Themes/Default_blue/theme.php:23
+#: assets/admin/admin-theme.php:130
+#: assets/Themes/Default_blue/theme.php:7
+#: assets/Themes/Default_blue/theme.php:22
+#: assets/Themes/Default_blue/theme.php:27
 msgid "Accessibility"
 msgstr "إمكانية الوصول"
 
-#: assets/admin/admin-theme.php:140
-msgid ""
-"This means that the plugin name is a default and automatic translation of "
-"the word Accessibility."
-msgstr ""
-"هذا يعني أن اسم الإضافة هو ترجمة افتراضية وتلقائية لكلمة إمكانية الوصول."
+#: assets/admin/admin-theme.php:132
+msgid "This means that the plugin name is a default and automatic translation of the word Accessibility."
+msgstr "هذا يعني أن اسم الإضافة هو ترجمة افتراضية وتلقائية لكلمة إمكانية الوصول."
 
-#: assets/admin/admin-theme.php:143
-msgid ""
-"This name will be displayed opposite the plugin icon in the header section "
-"when the accessibility plugin is opened by the user on your website."
-msgstr ""
-"سيتم عرض هذا الاسم مقابل أيقونة الإضافة في قسم الرأس عندما يفتح المستخدم "
-"إضافة إمكانية الوصول على موقعك."
+#: assets/admin/admin-theme.php:135
+msgid "This name will be displayed opposite the plugin icon in the header section when the accessibility plugin is opened by the user on your website."
+msgstr "سيتم عرض هذا الاسم مقابل أيقونة الإضافة في قسم الرأس عندما يفتح المستخدم إضافة إمكانية الوصول على موقعك."
 
-#: assets/admin/admin-theme.php:145
-msgid ""
-"If you do not want any text to be displayed in that section, Clear default "
-"name and save changes."
-msgstr ""
-"إذا كنت لا تريد عرض أي نص في هذا القسم، امسح الاسم الافتراضي واحفظ التغييرات."
+#: assets/admin/admin-theme.php:137
+msgid "If you do not want any text to be displayed in that section, Clear default name and save changes."
+msgstr "إذا كنت لا تريد عرض أي نص في هذا القسم، امسح الاسم الافتراضي واحفظ التغييرات."
 
-#: assets/admin/admin-theme.php:146
-msgid ""
-"If your site is multilingual (using Polylang), keep in mind that if you "
-"change this name, the name you choose will be displayed without translation "
-"and fixed in all languages unless you rebuild the plugins language file with "
-"Polylang and enter the translation of the chosen name. Also, if you want the "
-"chosen name to revert to the default name and be displayed translated in any "
-"language, reset settings once."
-msgstr ""
-"إذا كان موقعك متعدد اللغات (باستخدام Polylang)، ضع في اعتبارك أنه إذا غيرت "
-"هذا الاسم، سيتم عرض الاسم الذي تختاره بدون ترجمة وثابت في جميع اللغات ما لم "
-"تقم بإعادة بناء ملف لغة الإضافات مع Polylang وإدخال ترجمة الاسم المختار. "
-"أيضًا، إذا كنت تريد أن يعود الاسم المختار إلى الاسم الافتراضي ويتم عرضه "
-"مترجمًا في أي لغة، أعد تعيين الإعدادات مرة واحدة."
+#: assets/admin/admin-theme.php:138
+msgid "If your site is multilingual (using Polylang), keep in mind that if you change this name, the name you choose will be displayed without translation and fixed in all languages unless you rebuild the plugins language file with Polylang and enter the translation of the chosen name. Also, if you want the chosen name to revert to the default name and be displayed translated in any language, reset settings once."
+msgstr "إذا كان موقعك متعدد اللغات (باستخدام Polylang)، ضع في اعتبارك أنه إذا غيرت هذا الاسم، سيتم عرض الاسم الذي تختاره بدون ترجمة وثابت في جميع اللغات ما لم تقم بإعادة بناء ملف لغة الإضافات مع Polylang وإدخال ترجمة الاسم المختار. أيضًا، إذا كنت تريد أن يعود الاسم المختار إلى الاسم الافتراضي ويتم عرضه مترجمًا في أي لغة، أعد تعيين الإعدادات مرة واحدة."
 
-#: assets/admin/admin-theme.php:152
+#: assets/admin/admin-theme.php:144
 msgid "Enable or Disable GDPR Notice:"
 msgstr "تفعيل أو إلغاء تفعيل إشعار GDPR:"
 
-#: assets/admin/admin-theme.php:161
+#: assets/admin/admin-theme.php:153
 msgid "Developed by label:"
 msgstr "تطوير بواسطة التسمية:"
 
-#: assets/admin/admin-theme.php:164
+#: assets/admin/admin-theme.php:156
 msgid "Enable \"Developed by\" label"
 msgstr "تفعيل تسمية \"تطوير بواسطة\""
 
-#: assets/admin/admin-theme.php:165
-msgid ""
-"Please turn the Developed by label on to support us and help the project "
-"move forward. "
-msgstr ""
-"يرجى تفعيل تسمية \"تطوير بواسطة\" لدعمنا ومساعدة المشروع على المضي قدمًا. "
+#: assets/admin/admin-theme.php:157
+msgid "Please turn the Developed by label on to support us and help the project move forward. "
+msgstr "يرجى تفعيل تسمية \"تطوير بواسطة\" لدعمنا ومساعدة المشروع على المضي قدمًا. "
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "You can also buy us a coffee on the"
 msgstr "يمكنك أيضًا شراء قهوة لنا في"
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "Donation page."
 msgstr "صفحة التبرع."
 
-#: assets/admin/admin-theme.php:167
+#: assets/admin/admin-theme.php:159
 msgid "Thanks for your supports. "
 msgstr "شكرًا لدعمكم. "
 
-#: assets/admin/admin-theme.php:229
+#: assets/admin/admin-theme.php:214
+#: includes/class-quickscan-admin.php:340
+msgid "Scan failed. Please try again."
+msgstr "فشل المسح. يرجى المحاولة مرة أخرى."
+
+#: assets/admin/admin-theme.php:234
 msgid "scanning please wait..."
 msgstr "جاري الفحص، يرجى الانتظار..."
 
@@ -174,530 +147,762 @@ msgstr "جاري الفحص، يرجى الانتظار..."
 msgid "Just now"
 msgstr "الآن"
 
-#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:672
-msgid "Pages with Issues"
-msgstr "الصفحات التي تحتوي على مشاكل"
-
-#: assets/admin/admin-theme.php:304 assets/admin/admin-theme.php:692
-msgid "Issues Found:"
-msgstr "المشاكل الموجودة:"
-
-#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+#: assets/admin/admin-theme.php:280
+#: assets/admin/admin-theme.php:625
 msgid "Scan Results"
 msgstr "نتائج المسح"
 
-#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+#: assets/admin/admin-theme.php:281
+#: includes/class-quickscan-admin.php:122
 msgid "Completed"
 msgstr "مكتمل"
 
-#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
-#: includes/class-quickscan-admin.php:164
+#: assets/admin/admin-theme.php:284
+#: assets/admin/admin-theme.php:630
+#: includes/class-quickscan-admin.php:127
 msgid "Last Scan"
 msgstr "آخر مسح"
 
-#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
-#: includes/class-quickscan-admin.php:176
+#: assets/admin/admin-theme.php:287
+#: assets/admin/admin-theme.php:636
+#: includes/class-quickscan-admin.php:139
 msgid "Pages Scanned"
 msgstr "الصفحات الممسوحة"
 
-#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+#: assets/admin/admin-theme.php:288
+#: includes/class-quickscan-admin.php:140
 msgid "pages"
 msgstr "صفحات"
 
-#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
-#: includes/class-quickscan-admin.php:183
+#: assets/admin/admin-theme.php:290
+#: assets/admin/admin-theme.php:642
+#: includes/class-quickscan-admin.php:146
 msgid "Accessibility Issues Found"
 msgstr "تم العثور على مشاكل إمكانية الوصول"
 
-#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
-#: includes/class-quickscan-admin.php:363
-msgid "Scan failed. Please try again."
-msgstr "فشل المسح. يرجى المحاولة مرة أخرى."
+#: assets/admin/admin-theme.php:302
+#: assets/admin/admin-theme.php:662
+msgid "Pages with Issues"
+msgstr "الصفحات التي تحتوي على مشاكل"
 
-#: assets/admin/admin-theme.php:366
-msgid ""
-"The Accessibility plugin provides a set of tools and features to create an "
-"easier and more inclusive user experience for users with various needs. You "
-"can enable or disable each of these features individually."
-msgstr ""
-"توفر إضافة إمكانية الوصول مجموعة من الأدوات والميزات لإنشاء تجربة مستخدم "
-"أسهل وأكثر شمولية للمستخدمين ذوي الاحتياجات المختلفة. يمكنك تفعيل أو إلغاء "
-"تفعيل كل من هذه الميزات بشكل فردي."
+#: assets/admin/admin-theme.php:327
+#: assets/admin/admin-theme.php:687
+msgid "Issues Found:"
+msgstr "المشاكل الموجودة:"
 
-#: assets/admin/admin-theme.php:370
+#: assets/admin/admin-theme.php:356
+msgid "The Accessibility plugin provides a set of tools and features to create an easier and more inclusive user experience for users with various needs. You can enable or disable each of these features individually."
+msgstr "توفر إضافة إمكانية الوصول مجموعة من الأدوات والميزات لإنشاء تجربة مستخدم أسهل وأكثر شمولية للمستخدمين ذوي الاحتياجات المختلفة. يمكنك تفعيل أو إلغاء تفعيل كل من هذه الميزات بشكل فردي."
+
+#: assets/admin/admin-theme.php:360
 msgid "Font Size Feature:"
 msgstr "ميزة حجم الخط:"
 
-#: assets/admin/admin-theme.php:379
+#: assets/admin/admin-theme.php:369
 msgid "Line Height Feature:"
 msgstr "ميزة ارتفاع السطر:"
 
-#: assets/admin/admin-theme.php:388
+#: assets/admin/admin-theme.php:378
 msgid "Letter Spacing Feature:"
 msgstr "ميزة تباعد الحروف:"
 
-#: assets/admin/admin-theme.php:397
+#: assets/admin/admin-theme.php:387
 msgid "Dyslexia Mask Feature:"
 msgstr "ميزة قناع عسر القراءة:"
 
-#: assets/admin/admin-theme.php:406
+#: assets/admin/admin-theme.php:396
 msgid "Grayscale Page Feature:"
 msgstr "ميزة الصفحة باللون الرمادي:"
 
-#: assets/admin/admin-theme.php:415
+#: assets/admin/admin-theme.php:405
 msgid "Contrast Feature:"
 msgstr "ميزة التباين:"
 
-#: assets/admin/admin-theme.php:424
+#: assets/admin/admin-theme.php:414
 msgid "Negative Feature:"
 msgstr "ميزة النيجاتيف:"
 
-#: assets/admin/admin-theme.php:433
+#: assets/admin/admin-theme.php:423
 msgid "Underlined Links Feature:"
 msgstr "ميزة الروابط المخطوطة:"
 
-#: assets/admin/admin-theme.php:442
+#: assets/admin/admin-theme.php:432
 msgid "Highlight Links Feature:"
 msgstr "ميزة تمييز الروابط:"
 
-#: assets/admin/admin-theme.php:451
+#: assets/admin/admin-theme.php:441
 msgid "Grayscale Images Feature:"
 msgstr "ميزة الصور باللون الرمادي:"
 
-#: assets/admin/admin-theme.php:460
+#: assets/admin/admin-theme.php:450
 msgid "Black and white Feature:"
 msgstr "ميزة الأبيض والأسود:"
 
-#: assets/admin/admin-theme.php:473
+#: assets/admin/admin-theme.php:463
 msgid "Style Settings"
 msgstr "إعدادات النمط"
 
-#: assets/admin/admin-theme.php:474
-msgid ""
-"Customize the plugins appearance to match your taste and needs using the "
-"style settings."
+#: assets/admin/admin-theme.php:464
+msgid "Customize the plugins appearance to match your taste and needs using the style settings."
 msgstr "خصص مظهر الإضافة ليتناسب مع ذوقك واحتياجاتك باستخدام إعدادات النمط."
 
-#: assets/admin/admin-theme.php:478
+#: assets/admin/admin-theme.php:468
 msgid "Plugin Button Size:"
 msgstr "حجم زر الإضافة:"
 
-#: assets/admin/admin-theme.php:485
+#: assets/admin/admin-theme.php:475
 msgid "Plugin Button Border Radius:"
 msgstr "نصف قطر حدود زر الإضافة:"
 
-#: assets/admin/admin-theme.php:492
+#: assets/admin/admin-theme.php:482
 msgid "Plugin Button Margin:"
 msgstr "هامش زر الإضافة:"
 
-#: assets/admin/admin-theme.php:499
+#: assets/admin/admin-theme.php:489
 msgid "Plugin Button Icon Size:"
 msgstr "حجم أيقونة زر الإضافة:"
 
-#: assets/admin/admin-theme.php:506
+#: assets/admin/admin-theme.php:496
 msgid "Positionable by User:"
 msgstr "قابل للوضع بواسطة المستخدم:"
 
-#: assets/admin/admin-theme.php:514
-msgid ""
-"Enabling this option allows users to freely move the accessibility plugin "
-"around the page on desktop devices. Please note that this feature is not "
-"available on mobile devices."
-msgstr ""
-"تفعيل هذا الخيار يسمح للمستخدمين بتحريك إضافة إمكانية الوصول بحرية حول "
-"الصفحة على أجهزة سطح المكتب. يرجى ملاحظة أن هذه الميزة غير متاحة على الأجهزة "
-"المحمولة."
+#: assets/admin/admin-theme.php:504
+msgid "Enabling this option allows users to freely move the accessibility plugin around the page on desktop devices. Please note that this feature is not available on mobile devices."
+msgstr "تفعيل هذا الخيار يسمح للمستخدمين بتحريك إضافة إمكانية الوصول بحرية حول الصفحة على أجهزة سطح المكتب. يرجى ملاحظة أن هذه الميزة غير متاحة على الأجهزة المحمولة."
 
-#: assets/admin/admin-theme.php:518
+#: assets/admin/admin-theme.php:508
 msgid "Plugin Position:"
 msgstr "موضع الإضافة:"
 
-#: assets/admin/admin-theme.php:523
+#: assets/admin/admin-theme.php:513
 msgid "Bottom Left Corner"
 msgstr "الزاوية السفلية اليسرى"
 
-#: assets/admin/admin-theme.php:524
+#: assets/admin/admin-theme.php:514
 msgid "Bottom Right Corner"
 msgstr "الزاوية السفلية اليمنى"
 
-#: assets/admin/admin-theme.php:525
+#: assets/admin/admin-theme.php:515
 msgid "Top Left Corner"
 msgstr "الزاوية العلوية اليسرى"
 
-#: assets/admin/admin-theme.php:526
+#: assets/admin/admin-theme.php:516
 msgid "Top Right Corner"
 msgstr "الزاوية العلوية اليمنى"
 
-#: assets/admin/admin-theme.php:542
+#: assets/admin/admin-theme.php:532
 msgid "Background Color: "
 msgstr "لون الخلفية: "
 
-#: assets/admin/admin-theme.php:545
+#: assets/admin/admin-theme.php:535
 msgid "Background color of plugin and logo border."
 msgstr "لون خلفية الإضافة وحدود الشعار."
 
-#: assets/admin/admin-theme.php:549
+#: assets/admin/admin-theme.php:539
 msgid "Labels Color: "
 msgstr "لون التسميات: "
 
-#: assets/admin/admin-theme.php:552
+#: assets/admin/admin-theme.php:542
 msgid "Color of the labels or name of each feature and Plugin name to."
 msgstr "لون التسميات أو اسم كل ميزة واسم الإضافة."
 
-#: assets/admin/admin-theme.php:556
+#: assets/admin/admin-theme.php:546
 msgid "Divider Line Color: "
 msgstr "لون خط الفاصل: "
 
-#: assets/admin/admin-theme.php:559
+#: assets/admin/admin-theme.php:549
 msgid "Color of plugin header & features section divider."
 msgstr "لون رأس الإضافة وفاصل قسم الميزات."
 
-#: assets/admin/admin-theme.php:563
+#: assets/admin/admin-theme.php:553
 msgid "Plugin button Color: "
 msgstr "لون زر الإضافة: "
 
-#: assets/admin/admin-theme.php:566
+#: assets/admin/admin-theme.php:556
 msgid "Color Scheme for Plugin Logo."
 msgstr "مخطط الألوان لشعار الإضافة."
 
-#: assets/admin/admin-theme.php:570
+#: assets/admin/admin-theme.php:560
 msgid "Accent Color: "
 msgstr "لون التمييز: "
 
-#: assets/admin/admin-theme.php:574
+#: assets/admin/admin-theme.php:564
 msgid "Color scheme for:"
 msgstr "مخطط الألوان لـ:"
 
-#: assets/admin/admin-theme.php:576
+#: assets/admin/admin-theme.php:566
 msgid "Active features and their toggle buttons on hover."
 msgstr "الميزات النشطة وأزرار التبديل الخاصة بها عند التمرير."
 
-#: assets/admin/admin-theme.php:577
+#: assets/admin/admin-theme.php:567
 msgid "Dyslexia reading mask bars"
 msgstr "أشرطة قناع قراءة عسر القراءة"
 
-#: assets/admin/admin-theme.php:583
+#: assets/admin/admin-theme.php:573
 msgid "‌Buttons Color (Reset/Close):"
 msgstr "لون الأزرار (إعادة تعيين/إغلاق):"
 
-#: assets/admin/admin-theme.php:587
+#: assets/admin/admin-theme.php:577
 msgid "Buttons Hover Color (Reset/Close): "
 msgstr "لون تمرير الأزرار (إعادة تعيين/إغلاق): "
 
-#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
-#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
-#: includes/class-quickscan-admin.php:158
+#: assets/admin/admin-theme.php:586
+#: includes/class-quickscan-admin.php:62
+#: includes/class-quickscan-admin.php:121
 msgid "Accessibility Quick Scan"
 msgstr "مسح سريع لإمكانية الوصول"
 
-#: assets/admin/admin-theme.php:597
+#: assets/admin/admin-theme.php:587
 msgid "Scan your website for accessibility issues manually."
 msgstr "امسح موقعك بحثًا عن مشاكل إمكانية الوصول يدويًا."
 
-#: assets/admin/admin-theme.php:600
+#: assets/admin/admin-theme.php:590
 msgid "Manual Accessibility Scan"
 msgstr "مسح إمكانية الوصول اليدوي"
 
-#: assets/admin/admin-theme.php:602
-msgid ""
-"Click the button below to scan your website for accessibility issues. This "
-"will check your pages for common accessibility problems."
-msgstr ""
-"انقر على الزر أدناه لمسح موقعك بحثًا عن مشاكل إمكانية الوصول. سيفحص هذا "
-"صفحاتك بحثًا عن مشاكل إمكانية الوصول الشائعة."
+#: assets/admin/admin-theme.php:592
+msgid "Click the button below to scan your website for accessibility issues. This will check your pages for common accessibility problems."
+msgstr "انقر على الزر أدناه لمسح موقعك بحثًا عن مشاكل إمكانية الوصول. سيفحص هذا صفحاتك بحثًا عن مشاكل إمكانية الوصول الشائعة."
 
-#: assets/admin/admin-theme.php:607
+#: assets/admin/admin-theme.php:597
 msgid "Maximum Pages to Scan:"
 msgstr "الحد الأقصى للصفحات للمسح:"
 
-#: assets/admin/admin-theme.php:611
+#: assets/admin/admin-theme.php:601
 msgid "(1-35 pages)"
 msgstr "(1-35 صفحة)"
 
-#: assets/admin/admin-theme.php:616
+#: assets/admin/admin-theme.php:606
 msgid "Run Accessibility Scan Now"
 msgstr "تشغيل مسح إمكانية الوصول الآن"
 
-#: assets/admin/admin-theme.php:624
+#: assets/admin/admin-theme.php:614
 msgid "Last Scan Results"
 msgstr "نتائج آخر مسح"
 
-#: assets/admin/admin-theme.php:721
+#: assets/admin/admin-theme.php:716
 msgid "Save Changes"
 msgstr "حفظ التغييرات"
 
-#: assets/admin/admin-theme.php:726
+#: assets/admin/admin-theme.php:721
 msgid "Reset Settings"
 msgstr "إعادة تعيين الإعدادات"
 
-#: assets/admin/admin-theme.php:730
-msgid ""
-"Save Changes will save all settings across all tabs. Reset Settings will "
-"restore all options to their default values."
-msgstr ""
-"حفظ التغييرات سيحفظ جميع الإعدادات عبر جميع التبويبات. إعادة تعيين الإعدادات "
-"ستستعيد جميع الخيارات إلى قيمها الافتراضية."
+#: assets/admin/admin-theme.php:725
+msgid "Save Changes will save all settings across all tabs. Reset Settings will restore all options to their default values."
+msgstr "حفظ التغييرات سيحفظ جميع الإعدادات عبر جميع التبويبات. إعادة تعيين الإعدادات ستستعيد جميع الخيارات إلى قيمها الافتراضية."
 
-#: assets/admin/admin-theme.php:860
+#: assets/admin/admin-theme.php:787
 msgid "Accessibility Tools Version: "
 msgstr "إصدار أدوات إمكانية الوصول: "
 
-#: assets/Themes/Default_blue/theme.php:17
-msgid "Open/Close Accessibility Options"
-msgstr "فتح/إغلاق خيارات إمكانية الوصول"
+#: assets/admin/discover-v2.php:25
+msgid "MEACODES ACCESSIBILITY TOOLS"
+msgstr "MEACODES ACCESSIBILITY TOOLS"
 
-#: assets/Themes/Default_blue/theme.php:22
-msgid "Drag and move the accessibility box"
-msgstr "اسحب وحرك صندوق إمكانية الوصول"
+#: assets/admin/discover-v2.php:26
+msgid "Accessibility. Reimagined."
+msgstr "رؤية جديدة لإمكانية الوصول."
 
-#: assets/Themes/Default_blue/theme.php:26
-msgid "Click to read GDPR Notice"
-msgstr "انقر لقراءة إشعار GDPR"
+#: assets/admin/discover-v2.php:27
+msgid "Discover the next generation of Meacodes."
+msgstr "اكتشف الجيل القادم من Meacodes."
 
-#: assets/Themes/Default_blue/theme.php:37
-msgid "Font Size"
-msgstr "حجم الخط"
+#: assets/admin/discover-v2.php:28
+msgid "Version 2.0 brings navigation, personalization and a broader accessibility toolkit together in a redesigned, modular toolbar."
+msgstr "يجمع الإصدار 2.0 بين التنقل والتخصيص ومجموعة أوسع من أدوات إمكانية الوصول في شريط أدوات معياري بتصميم جديد."
 
-#: assets/Themes/Default_blue/theme.php:42
-msgid "‌Normal"
-msgstr "عادي"
+#: assets/admin/discover-v2.php:29
+msgid "In Development"
+msgstr "قيد التطوير"
 
-#: assets/Themes/Default_blue/theme.php:54
-msgid "Line Height"
-msgstr "ارتفاع السطر"
+#: assets/admin/discover-v2.php:31
+msgid "Redesigned accessibility toolbar"
+msgstr "شريط أدوات إمكانية الوصول بتصميم جديد"
 
-#: assets/Themes/Default_blue/theme.php:57
-#: assets/Themes/Default_blue/theme.php:70
-msgid "Normal"
-msgstr "عادي"
+#: assets/admin/discover-v2.php:33
+msgid "A smarter way to navigate"
+msgstr "طريقة أذكى للتنقل"
 
-#: assets/Themes/Default_blue/theme.php:67
-msgid "Letter Spacing"
-msgstr "تباعد الحروف"
+#: assets/admin/discover-v2.php:36
+msgid "Content search in the redesigned toolbar"
+msgstr "البحث في المحتوى ضمن شريط الأدوات الجديد"
 
-#: assets/Themes/Default_blue/theme.php:82
-msgid "Dyslexia Mask"
-msgstr "قناع عسر القراءة"
+#: assets/admin/discover-v2.php:37
+msgid "Content Search"
+msgstr "البحث في المحتوى"
 
-#: assets/Themes/Default_blue/theme.php:90
-msgid "Grayscale Page"
-msgstr "صفحة باللون الرمادي"
+#: assets/admin/discover-v2.php:37
+msgid "Find relevant content within a website more easily."
+msgstr "اعثر بسهولة أكبر على المحتوى المناسب داخل الموقع."
 
-#: assets/Themes/Default_blue/theme.php:98
-msgid "Contrast"
-msgstr "التباين"
+#: assets/admin/discover-v2.php:40
+msgid "Page structure navigation"
+msgstr "التنقل عبر بنية الصفحة"
 
-#: assets/Themes/Default_blue/theme.php:106
-msgid "Negative"
-msgstr "النيجاتيف"
+#: assets/admin/discover-v2.php:41
+#: assets/admin/discover-v2.php:110
+msgid "Page Structure"
+msgstr "بنية الصفحة"
 
-#: assets/Themes/Default_blue/theme.php:114
+#: assets/admin/discover-v2.php:41
+msgid "Explore the structure of a page and move between its sections."
+msgstr "استكشف بنية الصفحة وتنقل بين أقسامها."
+
+#: assets/admin/discover-v2.php:44
+msgid "Keyboard navigation helper"
+msgstr "مساعد التنقل بلوحة المفاتيح"
+
+#: assets/admin/discover-v2.php:45
+#: assets/admin/discover-v2.php:109
+msgid "Keyboard Navigation Helper"
+msgstr "مساعد التنقل بلوحة المفاتيح"
+
+#: assets/admin/discover-v2.php:45
+msgid "Get help moving through a page with the keyboard."
+msgstr "احصل على مساعدة للتنقل في الصفحة باستخدام لوحة المفاتيح."
+
+#: assets/admin/discover-v2.php:48
+msgid "Integrated screen reader controls"
+msgstr "عناصر التحكم المدمجة بقارئ الشاشة"
+
+#: assets/admin/discover-v2.php:49
+#: assets/admin/discover-v2.php:113
+msgid "Screen Reader"
+msgstr "قارئ الشاشة"
+
+#: assets/admin/discover-v2.php:49
+msgid "Listen to page content with integrated screen-reading tools."
+msgstr "استمع إلى محتوى الصفحة بأدوات قراءة الشاشة المدمجة."
+
+#: assets/admin/discover-v2.php:53
+msgid "Personalized for every user"
+msgstr "تخصيص يناسب كل مستخدم"
+
+#: assets/admin/discover-v2.php:56
+msgid "Accessibility profile selection"
+msgstr "اختيار ملف تعريف إمكانية الوصول"
+
+#: assets/admin/discover-v2.php:57
+#: assets/admin/discover-v2.php:116
+msgid "Accessibility Profiles"
+msgstr "ملفات تعريف إمكانية الوصول"
+
+#: assets/admin/discover-v2.php:57
+msgid "Personalize the accessibility experience with a configuration that suits you."
+msgstr "خصّص تجربة إمكانية الوصول بإعدادات تناسبك."
+
+#: assets/admin/discover-v2.php:60
+msgid "The Attention Drawer interface"
+msgstr "واجهة لوحة أدوات التركيز"
+
+#: assets/admin/discover-v2.php:61
+#: assets/admin/discover-v2.php:117
+msgid "Attention Drawer"
+msgstr "لوحة أدوات التركيز"
+
+#: assets/admin/discover-v2.php:61
+msgid "Explore a dedicated space for attention-related tools."
+msgstr "استكشف مساحة مخصصة للأدوات المساعدة على التركيز."
+
+#: assets/admin/discover-v2.php:64
+msgid "Translation and font customization controls"
+msgstr "عناصر التحكم في الترجمة وتخصيص الخطوط"
+
+#: assets/admin/discover-v2.php:65
+msgid "Auto Translate and Fonts"
+msgstr "الترجمة التلقائية والخطوط"
+
+#: assets/admin/discover-v2.php:65
+msgid "Explore multilingual tools and a wider choice of fonts."
+msgstr "استكشف أدوات متعددة اللغات ومجموعة أوسع من الخطوط."
+
+#: assets/admin/discover-v2.php:68
+msgid "Mobile accessibility toolbar in portrait orientation"
+msgstr "شريط أدوات إمكانية الوصول على الهاتف بالاتجاه الرأسي"
+
+#: assets/admin/discover-v2.php:69
+msgid "Mobile Experience"
+msgstr "تجربة الهاتف المحمول"
+
+#: assets/admin/discover-v2.php:69
+msgid "Explore the redesigned accessibility toolbar on a smaller screen."
+msgstr "استكشف شريط أدوات إمكانية الوصول الجديد على شاشة أصغر."
+
+#: assets/admin/discover-v2.php:73
+msgid "A more complete accessibility toolkit"
+msgstr "مجموعة أشمل من أدوات إمكانية الوصول"
+
+#: assets/admin/discover-v2.php:75
+msgid "Text Adjustments"
+msgstr "ضبط النص"
+
+#: assets/admin/discover-v2.php:76
+msgid "Font Size Controls"
+msgstr "ضبط حجم الخط"
+
+#: assets/admin/discover-v2.php:77
+msgid "Line Height Controls"
+msgstr "ضبط ارتفاع السطر"
+
+#: assets/admin/discover-v2.php:78
+msgid "Letter Spacing Controls"
+msgstr "ضبط تباعد الأحرف"
+
+#: assets/admin/discover-v2.php:79
+msgid "Dyslexia-Friendly Font"
+msgstr "خط ملائم لعسر القراءة"
+
+#: assets/admin/discover-v2.php:81
+msgid "Visual Adjustments"
+msgstr "ضبط العرض"
+
+#: assets/admin/discover-v2.php:82
+msgid "High Contrast Mode"
+msgstr "وضع التباين العالي"
+
+#: assets/admin/discover-v2.php:83
+msgid "Grayscale Mode"
+msgstr "وضع التدرج الرمادي"
+
+#: assets/admin/discover-v2.php:84
+msgid "Smart Contrast"
+msgstr "التباين الذكي"
+
+#: assets/admin/discover-v2.php:85
+msgid "Invert Colors"
+msgstr "عكس الألوان"
+
+#: assets/admin/discover-v2.php:86
+msgid "Dark Mode"
+msgstr "الوضع الداكن"
+
+#: assets/admin/discover-v2.php:87
+msgid "Light Mode"
+msgstr "الوضع الفاتح"
+
+#: assets/admin/discover-v2.php:89
+msgid "Reading Aids"
+msgstr "وسائل مساعدة القراءة"
+
+#: assets/admin/discover-v2.php:90
+msgid "Big Cursor"
+msgstr "مؤشر كبير"
+
+#: assets/admin/discover-v2.php:91
+msgid "Reading Guide"
+msgstr "دليل القراءة"
+
+#: assets/admin/discover-v2.php:92
+msgid "Reading Mask"
+msgstr "قناع القراءة"
+
+#: assets/admin/discover-v2.php:94
+msgid "Content Adjustments"
+msgstr "ضبط المحتوى"
+
+#: assets/admin/discover-v2.php:95
+#: assets/Themes/Default_blue/theme.php:118
 msgid "Underlined Links"
 msgstr "الروابط المخطوطة"
 
-#: assets/Themes/Default_blue/theme.php:122
+#: assets/admin/discover-v2.php:96
+#: assets/Themes/Default_blue/theme.php:126
 msgid "Highlight Links"
 msgstr "تمييز الروابط"
 
-#: assets/Themes/Default_blue/theme.php:130
+#: assets/admin/discover-v2.php:97
+msgid "Remove All Images"
+msgstr "إزالة جميع الصور"
+
+#: assets/admin/discover-v2.php:99
+msgid "Media and Animation"
+msgstr "الوسائط والرسوم المتحركة"
+
+#: assets/admin/discover-v2.php:100
+msgid "Mute All Sounds"
+msgstr "كتم جميع الأصوات"
+
+#: assets/admin/discover-v2.php:101
+msgid "Disable All Animations"
+msgstr "تعطيل جميع الرسوم المتحركة"
+
+#: assets/admin/discover-v2.php:103
+msgid "Language and Fonts"
+msgstr "اللغة والخطوط"
+
+#: assets/admin/discover-v2.php:104
+msgid "Auto Translate"
+msgstr "الترجمة التلقائية"
+
+#: assets/admin/discover-v2.php:105
+msgid "Fonts"
+msgstr "الخطوط"
+
+#: assets/admin/discover-v2.php:107
+msgid "Navigation"
+msgstr "التنقل"
+
+#: assets/admin/discover-v2.php:108
+msgid "Search"
+msgstr "بحث"
+
+#: assets/admin/discover-v2.php:112
+msgid "Assistive Tools"
+msgstr "الأدوات المساعدة"
+
+#: assets/admin/discover-v2.php:115
+msgid "Personalization"
+msgstr "التخصيص"
+
+#: assets/admin/discover-v2.php:122
+msgid "More control for administrators"
+msgstr "خيارات تحكم أوسع للمسؤولين"
+
+#: assets/admin/discover-v2.php:122
+msgid "Import / Export"
+msgstr "استيراد / تصدير"
+
+#: assets/admin/discover-v2.php:122
+msgid "Custom Icons"
+msgstr "أيقونات مخصصة"
+
+#: assets/admin/discover-v2.php:122
+msgid "Modular Architecture"
+msgstr "بنية معيارية"
+
+#: assets/admin/discover-v2.php:122
+msgid "Redesigned customization experience"
+msgstr "تجربة تخصيص بتصميم جديد"
+
+#: assets/admin/discover-v2.php:123
+msgid "Redesigned administrator customization interface"
+msgstr "واجهة تخصيص جديدة للمسؤولين"
+
+#: assets/admin/discover-v2.php:126
+msgid "Help Us Build the Future of Accessibility"
+msgstr "ساعدنا في بناء مستقبل إمكانية الوصول"
+
+#: assets/admin/discover-v2.php:126
+msgid "Meacodes is an independently developed accessibility project. Your support helps us dedicate more time to development, testing, security improvements, and making accessibility tools available to everyone."
+msgstr "Meacodes مشروع مستقل لتطوير أدوات إمكانية الوصول. يتيح لنا دعمك تخصيص مزيد من الوقت للتطوير والاختبار وتحسين الأمان وإتاحة أدوات إمكانية الوصول للجميع."
+
+#: assets/admin/discover-v2.php:126
+msgid "Every contribution, no matter its size, makes a difference."
+msgstr "كل مساهمة تُحدث فرقًا مهما كان حجمها."
+
+#: assets/admin/discover-v2.php:127
+msgid "Support Development"
+msgstr "ادعم التطوير"
+
+#: assets/admin/discover-v2.php:128
+msgid "Contribute on GitHub"
+msgstr "ساهم على GitHub"
+
+#: assets/admin/discover-v2.php:129
+msgid "External donation page hosted by NOWPayments."
+msgstr "صفحة تبرعات خارجية تستضيفها NOWPayments."
+
+#: assets/admin/discover-v2.php:129
+msgid "Donations are entirely optional and are not required to use the plugin."
+msgstr "التبرعات اختيارية تمامًا ويمكن استخدام الإضافة دون تبرع."
+
+#: assets/admin/discover-v2.php:131
+msgid "The next chapter is in development."
+msgstr "الفصل القادم قيد التطوير."
+
+#: assets/admin/discover-v2.php:131
+msgid "Version 2.0 is currently under development. Features and designs are subject to change."
+msgstr "الإصدار 2.0 قيد التطوير حاليًا. قد تتغير الميزات والتصاميم."
+
+#: assets/admin/discover-v2.php:132
+msgid "Meacodes on GitHub"
+msgstr "Meacodes على GitHub"
+
+#: assets/admin/discover-v2.php:132
+msgid "Plugin repository"
+msgstr "مستودع الإضافة"
+
+#: assets/Themes/Default_blue/theme.php:21
+msgid "Open/Close Accessibility Options"
+msgstr "فتح/إغلاق خيارات إمكانية الوصول"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Drag and move the accessibility box"
+msgstr "اسحب وحرك صندوق إمكانية الوصول"
+
+#: assets/Themes/Default_blue/theme.php:30
+msgid "Click to read GDPR Notice"
+msgstr "انقر لقراءة إشعار GDPR"
+
+#: assets/Themes/Default_blue/theme.php:41
+msgid "Font Size"
+msgstr "حجم الخط"
+
+#: assets/Themes/Default_blue/theme.php:46
+msgid "‌Normal"
+msgstr "عادي"
+
+#: assets/Themes/Default_blue/theme.php:58
+msgid "Line Height"
+msgstr "ارتفاع السطر"
+
+#: assets/Themes/Default_blue/theme.php:61
+#: assets/Themes/Default_blue/theme.php:74
+msgid "Normal"
+msgstr "عادي"
+
+#: assets/Themes/Default_blue/theme.php:71
+msgid "Letter Spacing"
+msgstr "تباعد الحروف"
+
+#: assets/Themes/Default_blue/theme.php:86
+msgid "Dyslexia Mask"
+msgstr "قناع عسر القراءة"
+
+#: assets/Themes/Default_blue/theme.php:94
+msgid "Grayscale Page"
+msgstr "صفحة باللون الرمادي"
+
+#: assets/Themes/Default_blue/theme.php:102
+msgid "Contrast"
+msgstr "التباين"
+
+#: assets/Themes/Default_blue/theme.php:110
+msgid "Negative"
+msgstr "النيجاتيف"
+
+#: assets/Themes/Default_blue/theme.php:134
 msgid "Grayscale Images"
 msgstr "الصور باللون الرمادي"
 
-#: assets/Themes/Default_blue/theme.php:138
+#: assets/Themes/Default_blue/theme.php:142
 msgid "Black and white"
 msgstr "أبيض وأسود"
 
-#: assets/Themes/Default_blue/theme.php:144
+#: assets/Themes/Default_blue/theme.php:148
 msgid "Developed by "
 msgstr "تطوير بواسطة "
 
-#: assets/Themes/Default_blue/theme.php:146
+#: assets/Themes/Default_blue/theme.php:150
 msgid "Reset"
 msgstr "إعادة تعيين"
 
-#: assets/Themes/Default_blue/theme.php:147
+#: assets/Themes/Default_blue/theme.php:151
+#: assets/Themes/Default_blue/theme.php:155
 msgid "Close"
 msgstr "إغلاق"
 
-#: assets/Themes/Default_blue/theme.php:152
+#: assets/Themes/Default_blue/theme.php:156
 msgid "GDPR Notice:"
 msgstr "إشعار GDPR:"
 
-#: assets/Themes/Default_blue/theme.php:153
-msgid ""
-"This plugin uses cookies to enhance your experience and provide personalized "
-"accessibility settings. These cookies are stored in your browser and allow "
-"us to remember your preferences for font size, color schemes, and other "
-"accessibility features. By using this plugin, you consent to the use of "
-"cookies for these purposes. You can delete or block cookies in your browser "
-"settings at any time. Please note that doing so may affect your experience "
-"on the site."
-msgstr ""
-"تستخدم هذه الإضافة ملفات تعريف الارتباط لتحسين تجربتك وتوفير إعدادات إمكانية "
-"الوصول المخصصة. يتم تخزين ملفات تعريف الارتباط هذه في متصفحك وتسمح لنا بتذكر "
-"تفضيلاتك لحجم الخط ومخططات الألوان والميزات الأخرى لإمكانية الوصول. باستخدام "
-"هذه الإضافة، فإنك توافق على استخدام ملفات تعريف الارتباط لهذه الأغراض. يمكنك "
-"حذف أو حظر ملفات تعريف الارتباط في إعدادات متصفحك في أي وقت. يرجى ملاحظة أن "
-"القيام بذلك قد يؤثر على تجربتك في الموقع."
+#: assets/Themes/Default_blue/theme.php:157
+msgid "This plugin uses cookies to enhance your experience and provide personalized accessibility settings. These cookies are stored in your browser and allow us to remember your preferences for font size, color schemes, and other accessibility features. By using this plugin, you consent to the use of cookies for these purposes. You can delete or block cookies in your browser settings at any time. Please note that doing so may affect your experience on the site."
+msgstr "تستخدم هذه الإضافة ملفات تعريف الارتباط لتحسين تجربتك وتوفير إعدادات إمكانية الوصول المخصصة. يتم تخزين ملفات تعريف الارتباط هذه في متصفحك وتسمح لنا بتذكر تفضيلاتك لحجم الخط ومخططات الألوان والميزات الأخرى لإمكانية الوصول. باستخدام هذه الإضافة، فإنك توافق على استخدام ملفات تعريف الارتباط لهذه الأغراض. يمكنك حذف أو حظر ملفات تعريف الارتباط في إعدادات متصفحك في أي وقت. يرجى ملاحظة أن القيام بذلك قد يؤثر على تجربتك في الموقع."
 
-#: includes/class-admin-banner.php:129
-msgid "Close banner"
-msgstr "إغلاق الشعار"
-
-#: includes/class-admin-banner.php:134
-msgid "🎉 Congratulations!"
-msgstr "🎉 تهانينا!"
-
-#. translators: %s: Plugin name
-#: includes/class-admin-banner.php:139
-#, php-format
-msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
-msgstr "تم الاعتراف بك كـ %s من أدوات إمكانية الوصول Meacodes."
-
-#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
-#: includes/class-admin-banner.php:149
-#, php-format
-msgid ""
-"As part of the upcoming %1$s rollout, early supporters will receive an "
-"exclusive %2$s and extended Pro access privileges."
-msgstr ""
-"كجزء من الإطلاق القادم لـ %1$s، سيتلقى الداعمون الأوائل %2$s حصري وامتيازات "
-"وصول Pro موسعة."
-
-#: includes/class-admin-banner.php:157
-msgid "To learn how the badge system works and how sites are verified,"
-msgstr "لتعلم كيفية عمل نظام الشارات وكيفية التحقق من المواقع،"
-
-#: includes/class-admin-banner.php:158
-msgid "👉 visit meacodes.com"
-msgstr "👉 زر meacodes.com"
-
-#: includes/class-admin-banner.php:161
-msgid "This notice will hide for 24 hours once dismissed."
-msgstr "سيتم إخفاء هذا الإشعار لمدة 24 ساعة بمجرد رفضه."
-
-#: includes/class-admin-banner.php:165
-msgid "Meacodes Pro Badge"
-msgstr "شارة Meacodes Pro"
-
-#: includes/class-admin-banner.php:179
-msgid "Security check failed"
-msgstr "فشل فحص الأمان"
-
-#: includes/class-admin-banner.php:184
-msgid "Insufficient permissions"
-msgstr "أذونات غير كافية"
-
-#: includes/class-admin-banner.php:191
-msgid "Banner dismissed successfully"
-msgstr "تم رفض الشعار بنجاح"
-
-#: includes/class-quickscan-admin.php:130
+#: includes/class-quickscan-admin.php:93
 msgid "Unable to get scan status:"
 msgstr "غير قادر على الحصول على حالة المسح:"
 
-#: includes/class-quickscan-admin.php:133
+#: includes/class-quickscan-admin.php:96
 msgid "MeacodesQuickScan_Scheduler class not found"
 msgstr "فئة MeacodesQuickScan_Scheduler غير موجودة"
 
-#: includes/class-quickscan-admin.php:138
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:101
+#: includes/class-quickscan-admin.php:303
 msgid "Error:"
 msgstr "خطأ:"
 
-#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:101
 msgid "Unable to load accessibility scan data:"
 msgstr "غير قادر على تحميل بيانات مسح إمكانية الوصول:"
 
-#: includes/class-quickscan-admin.php:151
+#: includes/class-quickscan-admin.php:114
 msgid "Scan is currently running..."
 msgstr "المسح قيد التشغيل حاليًا..."
 
-#: includes/class-quickscan-admin.php:153
+#: includes/class-quickscan-admin.php:116
 msgid "Please wait while we scan your website for accessibility issues."
 msgstr "يرجى الانتظار بينما نمسح موقعك بحثًا عن مشاكل إمكانية الوصول."
 
-#: includes/class-quickscan-admin.php:189
+#: includes/class-quickscan-admin.php:152
 msgid "View Details"
 msgstr "عرض التفاصيل"
 
-#: includes/class-quickscan-admin.php:203
+#: includes/class-quickscan-admin.php:166
 msgid "No Scan Results Yet"
 msgstr "لا توجد نتائج مسح بعد"
 
-#: includes/class-quickscan-admin.php:205
+#: includes/class-quickscan-admin.php:168
 msgid "Run your first accessibility scan to see results here."
 msgstr "قم بتشغيل أول مسح لإمكانية الوصول لرؤية النتائج هنا."
 
-#: includes/class-quickscan-admin.php:211
+#: includes/class-quickscan-admin.php:174
 msgid "Error"
 msgstr "خطأ"
 
-#: includes/class-quickscan-admin.php:219
+#: includes/class-quickscan-admin.php:182
 msgid "Quick Actions"
 msgstr "إجراءات سريعة"
 
-#: includes/class-quickscan-admin.php:227
+#: includes/class-quickscan-admin.php:190
 msgid "Perform New Scan"
 msgstr "إجراء فحص جديد"
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Lightweight summary only."
 msgstr "ملخص خفيف فقط."
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
 msgstr "التقارير الكاملة صفحة بصفحة وأدلة الإصلاح ستكون متاحة في Pro v2."
 
-#: includes/class-quickscan-admin.php:242
-msgid "Read More / Join Airdrop"
-msgstr "اقرأ المزيد / انضم إلى الإسقاط الجوي"
-
-#: includes/class-quickscan-admin.php:266
+#: includes/class-quickscan-admin.php:229
 msgid "Scanning..."
 msgstr "جاري الفحص..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Scan in progress..."
 msgstr "الفحص قيد التقدم..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Please wait while we scan your website."
 msgstr "يرجى الانتظار بينما نفحص موقعك."
 
-#: includes/class-quickscan-admin.php:288
-#: includes/class-quickscan-admin.php:362
+#: includes/class-quickscan-admin.php:251
+#: includes/class-quickscan-admin.php:339
 msgid "Scan completed successfully!"
 msgstr "تم إكمال الفحص بنجاح!"
 
-#: includes/class-quickscan-admin.php:288
+#: includes/class-quickscan-admin.php:251
 msgid "Redirecting to results..."
 msgstr "إعادة التوجيه إلى النتائج..."
 
-#: includes/class-quickscan-admin.php:299
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:265
+#: includes/class-quickscan-admin.php:287
 msgid "Scan failed:"
 msgstr "فشل الفحص:"
 
-#: includes/class-quickscan-admin.php:299
+#: includes/class-quickscan-admin.php:274
 msgid "Unknown error occurred"
 msgstr "حدث خطأ غير معروف"
 
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:287
 msgid "Network error occurred"
 msgstr "حدث خطأ في الشبكة"
 
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:303
 msgid "Unable to display accessibility scan widget."
 msgstr "غير قادر على عرض أداة مسح إمكانية الوصول."
 
-#: includes/class-quickscan-admin.php:338
+#: includes/class-quickscan-admin.php:315
 #: includes/class-quickscan-scheduler.php:69
 #: includes/class-quickscan-scheduler.php:127
 msgid "You do not have permission to run scans."
 msgstr "ليس لديك إذن لتشغيل الفحوصات."
 
-#: includes/class-quickscan-admin.php:361
+#: includes/class-quickscan-admin.php:338
 msgid "Scan is running..."
 msgstr "الفحص قيد التشغيل..."
 
@@ -749,11 +954,11 @@ msgstr "%d مشكلة في هيكل العناوين"
 msgid "%d missing skip links"
 msgstr "%d رابط تخطي مفقود"
 
-#. translators: %d is the number of missing focus indicators
+#. translators: %d is the number of elements that need a manual focus visibility check
 #: includes/class-quickscan-checks.php:121
 #, php-format
-msgid "%d missing focus indicators"
-msgstr "%d مؤشر تركيز مفقود"
+msgid "%d elements to review for visible keyboard focus"
+msgstr "%d عنصرًا يتطلب مراجعة وضوح مؤشر التركيز عند استخدام لوحة المفاتيح"
 
 #. translators: %d is the number of missing landmark roles
 #: includes/class-quickscan-checks.php:128
@@ -785,27 +990,35 @@ msgstr "%d مشكلة في الحركة/الرسوم المتحركة"
 msgid "%d text spacing issues"
 msgstr "%d مشكلة في تباعد النص"
 
-#: includes/class-quickscan-checks.php:551
+#: includes/class-quickscan-checks.php:269
+#: includes/class-quickscan-scanner.php:112
+#: includes/class-quickscan-scheduler.php:117
+#: includes/class-quickscan-scheduler.php:149
+#: includes/class-quickscan-scheduler.php:157
+msgid "Scan failed to complete."
+msgstr "فشل الفحص في الإكمال."
+
+#: includes/class-quickscan-checks.php:576
 msgid "A-Level Issues"
 msgstr "مشاكل المستوى A"
 
-#: includes/class-quickscan-checks.php:552
+#: includes/class-quickscan-checks.php:577
 msgid "Basic accessibility: Images, forms, language, buttons, tables"
 msgstr "إمكانية الوصول الأساسية: الصور، النماذج، اللغة، الأزرار، الجداول"
 
-#: includes/class-quickscan-checks.php:555
+#: includes/class-quickscan-checks.php:580
 msgid "AA-Level Issues"
 msgstr "مشاكل المستوى AA"
 
-#: includes/class-quickscan-checks.php:556
+#: includes/class-quickscan-checks.php:581
 msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
 msgstr "إمكانية الوصول المحسنة: الروابط، العناوين، التنقل، التركيز، المعالم"
 
-#: includes/class-quickscan-checks.php:559
+#: includes/class-quickscan-checks.php:584
 msgid "AAA-Level Issues"
 msgstr "مشاكل المستوى AAA"
 
-#: includes/class-quickscan-checks.php:560
+#: includes/class-quickscan-checks.php:585
 msgid "Advanced accessibility: Contrast, motion, text spacing"
 msgstr "إمكانية الوصول المتقدمة: التباين، الحركة، تباعد النص"
 
@@ -818,14 +1031,11 @@ msgstr "Nonce غير صالح."
 msgid "A scan is already running. Please wait for it to complete."
 msgstr "فحص قيد التشغيل بالفعل. يرجى الانتظار حتى يكتمل."
 
-#: includes/class-quickscan-scheduler.php:156
-msgid "Scan failed to complete."
-msgstr "فشل الفحص في الإكمال."
-
-#: meacodes-accessibility-tools.php:82
+#: meacodes-accessibility-tools.php:83
 msgid "Mea Accessibility"
 msgstr "إمكانية الوصول Mea"
 
-#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:93
 msgid "Settings"
 msgstr "الإعدادات"

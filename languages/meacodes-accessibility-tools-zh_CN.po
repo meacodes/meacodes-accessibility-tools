@@ -2,165 +2,144 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
-"POT-Creation-Date: 2025-10-23T14:20:40+00:00\n"
-"PO-Revision-Date: 2025-10-23 18:26+0330\n"
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meacodes-accessibility-tools\n"
+"POT-Creation-Date: 2026-12-22 19:56+0000\n"
+"PO-Revision-Date: 2026-12-22 19:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: meacodes <info@meacodes.com>\n"
-"Language: zh\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Babel\n"
 "X-Domain: meacodes-accessibility-tools\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #. Plugin Name of the plugin
-#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:100
+#: includes/class-quickscan-admin.php:205
+#: meacodes-accessibility-tools.php:82
 msgid "Meacodes Accessibility Tools"
-msgstr "Meacodes 无障碍工具"
+msgstr "Meacodes Accessibility Tools"
 
 #. Plugin URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com/accessibility"
-msgstr "https://www.meacodes.com/accessibility"
+msgid "https://github.com/meacodes/meacodes-accessibility-tools"
+msgstr "https://github.com/meacodes/meacodes-accessibility-tools"
 
 #. Description of the plugin
 #: meacodes-accessibility-tools.php
-msgid ""
-"This is an accessibility tools for people with disabilities to use the web "
-"easily."
-msgstr "这是为残障人士轻松使用网络而设计的 无障碍工具。"
+msgid "Give visitors controls for text, contrast, links and reading aids."
+msgstr "让访客自行调整文本、对比度和链接，并使用辅助阅读工具。"
 
 #. Author of the plugin
-#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:858
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:784
+#: assets/admin/admin-theme.php:785
 msgid "Meacodes Development Solutions"
-msgstr "https://www.meacodes.com/accessibility"
+msgstr "Meacodes Development Solutions"
 
 #. Author URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com"
-msgstr "https://www.meacodes.com"
+msgid "https://github.com/meacodes"
+msgstr "https://github.com/meacodes"
 
-#: assets/admin/admin-theme.php:91
+#: assets/admin/admin-theme.php:95
 msgid "jQuery is not loaded!"
 msgstr "jQuery 未加载！"
 
-#: assets/admin/admin-theme.php:97
+#: assets/admin/admin-theme.php:101
 msgid "General"
 msgstr "常规"
 
-#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+#: assets/admin/admin-theme.php:102
+#: assets/admin/admin-theme.php:355
 msgid "Features"
 msgstr "功能"
 
-#: assets/admin/admin-theme.php:99
+#: assets/admin/admin-theme.php:103
 msgid "Style"
 msgstr "样式"
 
-#: assets/admin/admin-theme.php:100
+#: assets/admin/admin-theme.php:104
 msgid "Scan"
 msgstr "扫描"
 
-#: assets/admin/admin-theme.php:108
-msgid "Attention"
-msgstr "注意"
+#: assets/admin/admin-theme.php:105
+msgid "Discover v2.0"
+msgstr "了解 2.0 版"
 
-#: assets/admin/admin-theme.php:109
-msgid ""
-"We updated the plugin button logic to enable more customization. If after "
-"updating it does not work on your site, this is likely a cache issue. Please "
-"clear your server and browser cache, then refresh the page."
-msgstr ""
-"我们更新了插件按钮逻辑以启用更多自定义。如果更新后 在您的网站上不工作，这可能"
-"是缓存问题。请 清除您的服务器和浏览器缓存，然后刷新页面。"
-
-#: assets/admin/admin-theme.php:111
-msgid "Close notice"
-msgstr "关闭通知"
-
-#: assets/admin/admin-theme.php:120
+#: assets/admin/admin-theme.php:112
 msgid "General Settings"
 msgstr "常规设置"
 
-#: assets/admin/admin-theme.php:127
+#: assets/admin/admin-theme.php:119
 msgid "Enable or Disable Meacodes Accessibility Tools:"
 msgstr "启用或禁用 Meacodes 无障碍工具："
 
-#: assets/admin/admin-theme.php:136
+#: assets/admin/admin-theme.php:128
 msgid "Plugin Name:"
 msgstr "插件名称："
 
-#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
-#: assets/Themes/Default_blue/theme.php:18
-#: assets/Themes/Default_blue/theme.php:23
+#: assets/admin/admin-theme.php:130
+#: assets/Themes/Default_blue/theme.php:7
+#: assets/Themes/Default_blue/theme.php:22
+#: assets/Themes/Default_blue/theme.php:27
 msgid "Accessibility"
 msgstr "无障碍"
 
-#: assets/admin/admin-theme.php:140
-msgid ""
-"This means that the plugin name is a default and automatic translation of "
-"the word Accessibility."
+#: assets/admin/admin-theme.php:132
+msgid "This means that the plugin name is a default and automatic translation of the word Accessibility."
 msgstr "这意味着插件名称是单词“无障碍”的 默认和自动翻译。"
 
-#: assets/admin/admin-theme.php:143
-msgid ""
-"This name will be displayed opposite the plugin icon in the header section "
-"when the accessibility plugin is opened by the user on your website."
-msgstr ""
-"当用户在您的网站上打开无障碍插件时，此名称将显示在 标题部分插件图标的对面。"
+#: assets/admin/admin-theme.php:135
+msgid "This name will be displayed opposite the plugin icon in the header section when the accessibility plugin is opened by the user on your website."
+msgstr "当用户在您的网站上打开无障碍插件时，此名称将显示在 标题部分插件图标的对面。"
 
-#: assets/admin/admin-theme.php:145
-msgid ""
-"If you do not want any text to be displayed in that section, Clear default "
-"name and save changes."
+#: assets/admin/admin-theme.php:137
+msgid "If you do not want any text to be displayed in that section, Clear default name and save changes."
 msgstr "如果您不想在该部分显示任何文本，请清除默认 名称并保存更改。"
 
-#: assets/admin/admin-theme.php:146
-msgid ""
-"If your site is multilingual (using Polylang), keep in mind that if you "
-"change this name, the name you choose will be displayed without translation "
-"and fixed in all languages unless you rebuild the plugins language file with "
-"Polylang and enter the translation of the chosen name. Also, if you want the "
-"chosen name to revert to the default name and be displayed translated in any "
-"language, reset settings once."
-msgstr ""
-"如果您的网站是多语言的（使用 Polylang），请记住，如果您 更改此名称，您选择的"
-"名称将显示为未翻译 并在所有语言中固定，除非您使用 Polylang 重建插件语言文件并"
-"输入所选名称的翻译。另外，如果您希望 所选名称恢复为默认名称并在任何语言中显示"
-"为翻译，请重置设置一次。"
+#: assets/admin/admin-theme.php:138
+msgid "If your site is multilingual (using Polylang), keep in mind that if you change this name, the name you choose will be displayed without translation and fixed in all languages unless you rebuild the plugins language file with Polylang and enter the translation of the chosen name. Also, if you want the chosen name to revert to the default name and be displayed translated in any language, reset settings once."
+msgstr "如果您的网站是多语言的（使用 Polylang），请记住，如果您 更改此名称，您选择的名称将显示为未翻译 并在所有语言中固定，除非您使用 Polylang 重建插件语言文件并输入所选名称的翻译。另外，如果您希望 所选名称恢复为默认名称并在任何语言中显示为翻译，请重置设置一次。"
 
-#: assets/admin/admin-theme.php:152
+#: assets/admin/admin-theme.php:144
 msgid "Enable or Disable GDPR Notice:"
 msgstr "启用或禁用 GDPR 通知："
 
-#: assets/admin/admin-theme.php:161
+#: assets/admin/admin-theme.php:153
 msgid "Developed by label:"
 msgstr "开发标签："
 
-#: assets/admin/admin-theme.php:164
+#: assets/admin/admin-theme.php:156
 msgid "Enable \"Developed by\" label"
 msgstr "启用“开发”标签"
 
-#: assets/admin/admin-theme.php:165
-msgid ""
-"Please turn the Developed by label on to support us and help the project "
-"move forward. "
+#: assets/admin/admin-theme.php:157
+msgid "Please turn the Developed by label on to support us and help the project move forward. "
 msgstr "请开启“开发”标签以支持我们并帮助项目 向前发展。 "
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "You can also buy us a coffee on the"
 msgstr "您也可以在"
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "Donation page."
 msgstr "捐赠页面为我们买咖啡。"
 
-#: assets/admin/admin-theme.php:167
+#: assets/admin/admin-theme.php:159
 msgid "Thanks for your supports. "
 msgstr "感谢您的支持。 "
 
-#: assets/admin/admin-theme.php:229
+#: assets/admin/admin-theme.php:214
+#: includes/class-quickscan-admin.php:340
+msgid "Scan failed. Please try again."
+msgstr "扫描失败。请重试。"
+
+#: assets/admin/admin-theme.php:234
 msgid "scanning please wait..."
 msgstr "扫描中，请稍候……"
 
@@ -168,524 +147,762 @@ msgstr "扫描中，请稍候……"
 msgid "Just now"
 msgstr "刚刚"
 
-#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:672
-msgid "Pages with Issues"
-msgstr "有问题的页面"
-
-#: assets/admin/admin-theme.php:304 assets/admin/admin-theme.php:692
-msgid "Issues Found:"
-msgstr "发现的问题:"
-
-#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+#: assets/admin/admin-theme.php:280
+#: assets/admin/admin-theme.php:625
 msgid "Scan Results"
 msgstr "扫描结果"
 
-#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+#: assets/admin/admin-theme.php:281
+#: includes/class-quickscan-admin.php:122
 msgid "Completed"
 msgstr "已完成"
 
-#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
-#: includes/class-quickscan-admin.php:164
+#: assets/admin/admin-theme.php:284
+#: assets/admin/admin-theme.php:630
+#: includes/class-quickscan-admin.php:127
 msgid "Last Scan"
 msgstr "上次扫描"
 
-#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
-#: includes/class-quickscan-admin.php:176
+#: assets/admin/admin-theme.php:287
+#: assets/admin/admin-theme.php:636
+#: includes/class-quickscan-admin.php:139
 msgid "Pages Scanned"
 msgstr "已扫描页面"
 
-#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+#: assets/admin/admin-theme.php:288
+#: includes/class-quickscan-admin.php:140
 msgid "pages"
 msgstr "页"
 
-#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
-#: includes/class-quickscan-admin.php:183
+#: assets/admin/admin-theme.php:290
+#: assets/admin/admin-theme.php:642
+#: includes/class-quickscan-admin.php:146
 msgid "Accessibility Issues Found"
 msgstr "发现无障碍问题"
 
-#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
-#: includes/class-quickscan-admin.php:363
-msgid "Scan failed. Please try again."
-msgstr "扫描失败。请重试。"
+#: assets/admin/admin-theme.php:302
+#: assets/admin/admin-theme.php:662
+msgid "Pages with Issues"
+msgstr "有问题的页面"
 
-#: assets/admin/admin-theme.php:366
-msgid ""
-"The Accessibility plugin provides a set of tools and features to create an "
-"easier and more inclusive user experience for users with various needs. You "
-"can enable or disable each of these features individually."
-msgstr ""
-"无障碍插件提供了一套工具和功能，为有各种需求的用户创建 更简单、更包容的用户体"
-"验。您可以 单独启用或禁用这些功能中的每一个。"
+#: assets/admin/admin-theme.php:327
+#: assets/admin/admin-theme.php:687
+msgid "Issues Found:"
+msgstr "发现的问题:"
 
-#: assets/admin/admin-theme.php:370
+#: assets/admin/admin-theme.php:356
+msgid "The Accessibility plugin provides a set of tools and features to create an easier and more inclusive user experience for users with various needs. You can enable or disable each of these features individually."
+msgstr "无障碍插件提供了一套工具和功能，为有各种需求的用户创建 更简单、更包容的用户体验。您可以 单独启用或禁用这些功能中的每一个。"
+
+#: assets/admin/admin-theme.php:360
 msgid "Font Size Feature:"
 msgstr "字体大小功能："
 
-#: assets/admin/admin-theme.php:379
+#: assets/admin/admin-theme.php:369
 msgid "Line Height Feature:"
 msgstr "行高功能："
 
-#: assets/admin/admin-theme.php:388
+#: assets/admin/admin-theme.php:378
 msgid "Letter Spacing Feature:"
 msgstr "字母间距功能："
 
-#: assets/admin/admin-theme.php:397
+#: assets/admin/admin-theme.php:387
 msgid "Dyslexia Mask Feature:"
 msgstr "阅读障碍遮罩功能："
 
-#: assets/admin/admin-theme.php:406
+#: assets/admin/admin-theme.php:396
 msgid "Grayscale Page Feature:"
 msgstr "灰度页面功能："
 
-#: assets/admin/admin-theme.php:415
+#: assets/admin/admin-theme.php:405
 msgid "Contrast Feature:"
 msgstr "对比度功能："
 
-#: assets/admin/admin-theme.php:424
+#: assets/admin/admin-theme.php:414
 msgid "Negative Feature:"
 msgstr "负片功能："
 
-#: assets/admin/admin-theme.php:433
+#: assets/admin/admin-theme.php:423
 msgid "Underlined Links Feature:"
 msgstr "下划线链接功能："
 
-#: assets/admin/admin-theme.php:442
+#: assets/admin/admin-theme.php:432
 msgid "Highlight Links Feature:"
 msgstr "高亮链接功能："
 
-#: assets/admin/admin-theme.php:451
+#: assets/admin/admin-theme.php:441
 msgid "Grayscale Images Feature:"
 msgstr "灰度图像功能："
 
-#: assets/admin/admin-theme.php:460
+#: assets/admin/admin-theme.php:450
 msgid "Black and white Feature:"
 msgstr "黑白功能："
 
-#: assets/admin/admin-theme.php:473
+#: assets/admin/admin-theme.php:463
 msgid "Style Settings"
 msgstr "样式设置"
 
-#: assets/admin/admin-theme.php:474
-msgid ""
-"Customize the plugins appearance to match your taste and needs using the "
-"style settings."
+#: assets/admin/admin-theme.php:464
+msgid "Customize the plugins appearance to match your taste and needs using the style settings."
 msgstr "使用样式设置自定义插件外观以匹配您的品味和需求。"
 
-#: assets/admin/admin-theme.php:478
+#: assets/admin/admin-theme.php:468
 msgid "Plugin Button Size:"
 msgstr "插件按钮大小："
 
-#: assets/admin/admin-theme.php:485
+#: assets/admin/admin-theme.php:475
 msgid "Plugin Button Border Radius:"
 msgstr "插件按钮边框半径："
 
-#: assets/admin/admin-theme.php:492
+#: assets/admin/admin-theme.php:482
 msgid "Plugin Button Margin:"
 msgstr "插件按钮边距："
 
-#: assets/admin/admin-theme.php:499
+#: assets/admin/admin-theme.php:489
 msgid "Plugin Button Icon Size:"
 msgstr "插件按钮图标大小："
 
-#: assets/admin/admin-theme.php:506
+#: assets/admin/admin-theme.php:496
 msgid "Positionable by User:"
 msgstr "用户可定位："
 
-#: assets/admin/admin-theme.php:514
-msgid ""
-"Enabling this option allows users to freely move the accessibility plugin "
-"around the page on desktop devices. Please note that this feature is not "
-"available on mobile devices."
-msgstr ""
-"启用此选项允许用户在桌面设备上自由移动无障碍插件 在页面周围。请注意，此功能"
-"在 移动设备上不可用。"
+#: assets/admin/admin-theme.php:504
+msgid "Enabling this option allows users to freely move the accessibility plugin around the page on desktop devices. Please note that this feature is not available on mobile devices."
+msgstr "启用此选项允许用户在桌面设备上自由移动无障碍插件 在页面周围。请注意，此功能在 移动设备上不可用。"
 
-#: assets/admin/admin-theme.php:518
+#: assets/admin/admin-theme.php:508
 msgid "Plugin Position:"
 msgstr "插件位置："
 
-#: assets/admin/admin-theme.php:523
+#: assets/admin/admin-theme.php:513
 msgid "Bottom Left Corner"
 msgstr "左下角"
 
-#: assets/admin/admin-theme.php:524
+#: assets/admin/admin-theme.php:514
 msgid "Bottom Right Corner"
 msgstr "右下角"
 
-#: assets/admin/admin-theme.php:525
+#: assets/admin/admin-theme.php:515
 msgid "Top Left Corner"
 msgstr "左上角"
 
-#: assets/admin/admin-theme.php:526
+#: assets/admin/admin-theme.php:516
 msgid "Top Right Corner"
 msgstr "右上角"
 
-#: assets/admin/admin-theme.php:542
+#: assets/admin/admin-theme.php:532
 msgid "Background Color: "
 msgstr "背景颜色： "
 
-#: assets/admin/admin-theme.php:545
+#: assets/admin/admin-theme.php:535
 msgid "Background color of plugin and logo border."
 msgstr "插件和徽标边框的背景颜色。"
 
-#: assets/admin/admin-theme.php:549
+#: assets/admin/admin-theme.php:539
 msgid "Labels Color: "
 msgstr "标签颜色： "
 
-#: assets/admin/admin-theme.php:552
+#: assets/admin/admin-theme.php:542
 msgid "Color of the labels or name of each feature and Plugin name to."
 msgstr "每个功能的标签或名称和插件名称的颜色。"
 
-#: assets/admin/admin-theme.php:556
+#: assets/admin/admin-theme.php:546
 msgid "Divider Line Color: "
 msgstr "分隔线颜色： "
 
-#: assets/admin/admin-theme.php:559
+#: assets/admin/admin-theme.php:549
 msgid "Color of plugin header & features section divider."
 msgstr "插件标题和功能部分分隔符的颜色。"
 
-#: assets/admin/admin-theme.php:563
+#: assets/admin/admin-theme.php:553
 msgid "Plugin button Color: "
 msgstr "插件按钮颜色： "
 
-#: assets/admin/admin-theme.php:566
+#: assets/admin/admin-theme.php:556
 msgid "Color Scheme for Plugin Logo."
 msgstr "插件徽标的配色方案。"
 
-#: assets/admin/admin-theme.php:570
+#: assets/admin/admin-theme.php:560
 msgid "Accent Color: "
 msgstr "强调色： "
 
-#: assets/admin/admin-theme.php:574
+#: assets/admin/admin-theme.php:564
 msgid "Color scheme for:"
 msgstr "配色方案："
 
-#: assets/admin/admin-theme.php:576
+#: assets/admin/admin-theme.php:566
 msgid "Active features and their toggle buttons on hover."
 msgstr "活动功能及其悬停时的切换按钮。"
 
-#: assets/admin/admin-theme.php:577
+#: assets/admin/admin-theme.php:567
 msgid "Dyslexia reading mask bars"
 msgstr "阅读障碍阅读遮罩条"
 
-#: assets/admin/admin-theme.php:583
+#: assets/admin/admin-theme.php:573
 msgid "‌Buttons Color (Reset/Close):"
 msgstr "按钮颜色（重置/关闭）："
 
-#: assets/admin/admin-theme.php:587
+#: assets/admin/admin-theme.php:577
 msgid "Buttons Hover Color (Reset/Close): "
 msgstr "按钮悬停颜色（重置/关闭）： "
 
-#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
-#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
-#: includes/class-quickscan-admin.php:158
+#: assets/admin/admin-theme.php:586
+#: includes/class-quickscan-admin.php:62
+#: includes/class-quickscan-admin.php:121
 msgid "Accessibility Quick Scan"
 msgstr "无障碍快速扫描"
 
-#: assets/admin/admin-theme.php:597
+#: assets/admin/admin-theme.php:587
 msgid "Scan your website for accessibility issues manually."
 msgstr "手动扫描您的网站以查找无障碍问题。"
 
-#: assets/admin/admin-theme.php:600
+#: assets/admin/admin-theme.php:590
 msgid "Manual Accessibility Scan"
 msgstr "手动无障碍扫描"
 
-#: assets/admin/admin-theme.php:602
-msgid ""
-"Click the button below to scan your website for accessibility issues. This "
-"will check your pages for common accessibility problems."
-msgstr ""
-"点击下面的按钮扫描您的网站以查找无障碍问题。这将检查您的页面是否存在常见的无"
-"障碍问题。"
+#: assets/admin/admin-theme.php:592
+msgid "Click the button below to scan your website for accessibility issues. This will check your pages for common accessibility problems."
+msgstr "点击下面的按钮扫描您的网站以查找无障碍问题。这将检查您的页面是否存在常见的无障碍问题。"
 
-#: assets/admin/admin-theme.php:607
+#: assets/admin/admin-theme.php:597
 msgid "Maximum Pages to Scan:"
 msgstr "最大扫描页数："
 
-#: assets/admin/admin-theme.php:611
+#: assets/admin/admin-theme.php:601
 msgid "(1-35 pages)"
 msgstr "（1-35页）"
 
-#: assets/admin/admin-theme.php:616
+#: assets/admin/admin-theme.php:606
 msgid "Run Accessibility Scan Now"
 msgstr "立即运行无障碍扫描"
 
-#: assets/admin/admin-theme.php:624
+#: assets/admin/admin-theme.php:614
 msgid "Last Scan Results"
 msgstr "上次扫描结果"
 
-#: assets/admin/admin-theme.php:721
+#: assets/admin/admin-theme.php:716
 msgid "Save Changes"
 msgstr "保存更改"
 
-#: assets/admin/admin-theme.php:726
+#: assets/admin/admin-theme.php:721
 msgid "Reset Settings"
 msgstr "重置设置"
 
-#: assets/admin/admin-theme.php:730
-msgid ""
-"Save Changes will save all settings across all tabs. Reset Settings will "
-"restore all options to their default values."
-msgstr ""
-"保存更改将保存所有标签页的所有设置。重置设置将 将所有选项恢复为默认值。"
+#: assets/admin/admin-theme.php:725
+msgid "Save Changes will save all settings across all tabs. Reset Settings will restore all options to their default values."
+msgstr "保存更改将保存所有标签页的所有设置。重置设置将 将所有选项恢复为默认值。"
 
-#: assets/admin/admin-theme.php:860
+#: assets/admin/admin-theme.php:787
 msgid "Accessibility Tools Version: "
 msgstr "无障碍工具版本： "
 
-#: assets/Themes/Default_blue/theme.php:17
-msgid "Open/Close Accessibility Options"
-msgstr "打开/关闭无障碍选项"
+#: assets/admin/discover-v2.php:25
+msgid "MEACODES ACCESSIBILITY TOOLS"
+msgstr "MEACODES ACCESSIBILITY TOOLS"
 
-#: assets/Themes/Default_blue/theme.php:22
-msgid "Drag and move the accessibility box"
-msgstr "拖拽并移动无障碍框"
+#: assets/admin/discover-v2.php:26
+msgid "Accessibility. Reimagined."
+msgstr "重新构想无障碍体验。"
 
-#: assets/Themes/Default_blue/theme.php:26
-msgid "Click to read GDPR Notice"
-msgstr "点击阅读 GDPR 通知"
+#: assets/admin/discover-v2.php:27
+msgid "Discover the next generation of Meacodes."
+msgstr "了解新一代 Meacodes。"
 
-#: assets/Themes/Default_blue/theme.php:37
-msgid "Font Size"
-msgstr "字体大小"
+#: assets/admin/discover-v2.php:28
+msgid "Version 2.0 brings navigation, personalization and a broader accessibility toolkit together in a redesigned, modular toolbar."
+msgstr "2.0 版采用重新设计的模块化工具栏，整合导航、个性化设置和更丰富的无障碍工具。"
 
-#: assets/Themes/Default_blue/theme.php:42
-msgid "‌Normal"
-msgstr "正常"
+#: assets/admin/discover-v2.php:29
+msgid "In Development"
+msgstr "开发中"
 
-#: assets/Themes/Default_blue/theme.php:54
-msgid "Line Height"
-msgstr "行高"
+#: assets/admin/discover-v2.php:31
+msgid "Redesigned accessibility toolbar"
+msgstr "重新设计的无障碍工具栏"
 
-#: assets/Themes/Default_blue/theme.php:57
-#: assets/Themes/Default_blue/theme.php:70
-msgid "Normal"
-msgstr "正常"
+#: assets/admin/discover-v2.php:33
+msgid "A smarter way to navigate"
+msgstr "更便捷的导航方式"
 
-#: assets/Themes/Default_blue/theme.php:67
-msgid "Letter Spacing"
-msgstr "字母间距"
+#: assets/admin/discover-v2.php:36
+msgid "Content search in the redesigned toolbar"
+msgstr "在新版工具栏中搜索内容"
 
-#: assets/Themes/Default_blue/theme.php:82
-msgid "Dyslexia Mask"
-msgstr "阅读障碍遮罩"
+#: assets/admin/discover-v2.php:37
+msgid "Content Search"
+msgstr "内容搜索"
 
-#: assets/Themes/Default_blue/theme.php:90
-msgid "Grayscale Page"
-msgstr "灰度页面"
+#: assets/admin/discover-v2.php:37
+msgid "Find relevant content within a website more easily."
+msgstr "更轻松地在网站中找到相关内容。"
 
-#: assets/Themes/Default_blue/theme.php:98
-msgid "Contrast"
-msgstr "对比度"
+#: assets/admin/discover-v2.php:40
+msgid "Page structure navigation"
+msgstr "页面结构导航"
 
-#: assets/Themes/Default_blue/theme.php:106
-msgid "Negative"
-msgstr "负片"
+#: assets/admin/discover-v2.php:41
+#: assets/admin/discover-v2.php:110
+msgid "Page Structure"
+msgstr "页面结构"
 
-#: assets/Themes/Default_blue/theme.php:114
+#: assets/admin/discover-v2.php:41
+msgid "Explore the structure of a page and move between its sections."
+msgstr "查看页面结构并在各部分之间跳转。"
+
+#: assets/admin/discover-v2.php:44
+msgid "Keyboard navigation helper"
+msgstr "键盘导航助手"
+
+#: assets/admin/discover-v2.php:45
+#: assets/admin/discover-v2.php:109
+msgid "Keyboard Navigation Helper"
+msgstr "键盘导航助手"
+
+#: assets/admin/discover-v2.php:45
+msgid "Get help moving through a page with the keyboard."
+msgstr "获取使用键盘浏览页面的帮助。"
+
+#: assets/admin/discover-v2.php:48
+msgid "Integrated screen reader controls"
+msgstr "内置屏幕阅读器控件"
+
+#: assets/admin/discover-v2.php:49
+#: assets/admin/discover-v2.php:113
+msgid "Screen Reader"
+msgstr "屏幕阅读器"
+
+#: assets/admin/discover-v2.php:49
+msgid "Listen to page content with integrated screen-reading tools."
+msgstr "使用内置的屏幕朗读工具收听页面内容。"
+
+#: assets/admin/discover-v2.php:53
+msgid "Personalized for every user"
+msgstr "为每位用户提供个性化体验"
+
+#: assets/admin/discover-v2.php:56
+msgid "Accessibility profile selection"
+msgstr "选择无障碍配置文件"
+
+#: assets/admin/discover-v2.php:57
+#: assets/admin/discover-v2.php:116
+msgid "Accessibility Profiles"
+msgstr "无障碍配置文件"
+
+#: assets/admin/discover-v2.php:57
+msgid "Personalize the accessibility experience with a configuration that suits you."
+msgstr "选择适合自己的配置，定制无障碍体验。"
+
+#: assets/admin/discover-v2.php:60
+msgid "The Attention Drawer interface"
+msgstr "专注工具面板界面"
+
+#: assets/admin/discover-v2.php:61
+#: assets/admin/discover-v2.php:117
+msgid "Attention Drawer"
+msgstr "专注工具面板"
+
+#: assets/admin/discover-v2.php:61
+msgid "Explore a dedicated space for attention-related tools."
+msgstr "在专用面板中探索有助于集中注意力的工具。"
+
+#: assets/admin/discover-v2.php:64
+msgid "Translation and font customization controls"
+msgstr "翻译和字体自定义控件"
+
+#: assets/admin/discover-v2.php:65
+msgid "Auto Translate and Fonts"
+msgstr "自动翻译与字体"
+
+#: assets/admin/discover-v2.php:65
+msgid "Explore multilingual tools and a wider choice of fonts."
+msgstr "探索多语言工具和更丰富的字体选择。"
+
+#: assets/admin/discover-v2.php:68
+msgid "Mobile accessibility toolbar in portrait orientation"
+msgstr "竖屏显示的移动端无障碍工具栏"
+
+#: assets/admin/discover-v2.php:69
+msgid "Mobile Experience"
+msgstr "移动端体验"
+
+#: assets/admin/discover-v2.php:69
+msgid "Explore the redesigned accessibility toolbar on a smaller screen."
+msgstr "在小屏幕上体验重新设计的无障碍工具栏。"
+
+#: assets/admin/discover-v2.php:73
+msgid "A more complete accessibility toolkit"
+msgstr "更全面的无障碍工具集"
+
+#: assets/admin/discover-v2.php:75
+msgid "Text Adjustments"
+msgstr "文本调整"
+
+#: assets/admin/discover-v2.php:76
+msgid "Font Size Controls"
+msgstr "字号控制"
+
+#: assets/admin/discover-v2.php:77
+msgid "Line Height Controls"
+msgstr "行高控制"
+
+#: assets/admin/discover-v2.php:78
+msgid "Letter Spacing Controls"
+msgstr "字间距控制"
+
+#: assets/admin/discover-v2.php:79
+msgid "Dyslexia-Friendly Font"
+msgstr "适合阅读障碍人士的字体"
+
+#: assets/admin/discover-v2.php:81
+msgid "Visual Adjustments"
+msgstr "视觉调整"
+
+#: assets/admin/discover-v2.php:82
+msgid "High Contrast Mode"
+msgstr "高对比度模式"
+
+#: assets/admin/discover-v2.php:83
+msgid "Grayscale Mode"
+msgstr "灰度模式"
+
+#: assets/admin/discover-v2.php:84
+msgid "Smart Contrast"
+msgstr "智能对比度"
+
+#: assets/admin/discover-v2.php:85
+msgid "Invert Colors"
+msgstr "反转颜色"
+
+#: assets/admin/discover-v2.php:86
+msgid "Dark Mode"
+msgstr "深色模式"
+
+#: assets/admin/discover-v2.php:87
+msgid "Light Mode"
+msgstr "浅色模式"
+
+#: assets/admin/discover-v2.php:89
+msgid "Reading Aids"
+msgstr "阅读辅助"
+
+#: assets/admin/discover-v2.php:90
+msgid "Big Cursor"
+msgstr "大光标"
+
+#: assets/admin/discover-v2.php:91
+msgid "Reading Guide"
+msgstr "阅读引导线"
+
+#: assets/admin/discover-v2.php:92
+msgid "Reading Mask"
+msgstr "阅读遮罩"
+
+#: assets/admin/discover-v2.php:94
+msgid "Content Adjustments"
+msgstr "内容调整"
+
+#: assets/admin/discover-v2.php:95
+#: assets/Themes/Default_blue/theme.php:118
 msgid "Underlined Links"
 msgstr "下划线链接"
 
-#: assets/Themes/Default_blue/theme.php:122
+#: assets/admin/discover-v2.php:96
+#: assets/Themes/Default_blue/theme.php:126
 msgid "Highlight Links"
 msgstr "高亮链接"
 
-#: assets/Themes/Default_blue/theme.php:130
+#: assets/admin/discover-v2.php:97
+msgid "Remove All Images"
+msgstr "移除所有图片"
+
+#: assets/admin/discover-v2.php:99
+msgid "Media and Animation"
+msgstr "媒体与动画"
+
+#: assets/admin/discover-v2.php:100
+msgid "Mute All Sounds"
+msgstr "静音所有声音"
+
+#: assets/admin/discover-v2.php:101
+msgid "Disable All Animations"
+msgstr "禁用所有动画"
+
+#: assets/admin/discover-v2.php:103
+msgid "Language and Fonts"
+msgstr "语言与字体"
+
+#: assets/admin/discover-v2.php:104
+msgid "Auto Translate"
+msgstr "自动翻译"
+
+#: assets/admin/discover-v2.php:105
+msgid "Fonts"
+msgstr "字体"
+
+#: assets/admin/discover-v2.php:107
+msgid "Navigation"
+msgstr "导航"
+
+#: assets/admin/discover-v2.php:108
+msgid "Search"
+msgstr "搜索"
+
+#: assets/admin/discover-v2.php:112
+msgid "Assistive Tools"
+msgstr "辅助工具"
+
+#: assets/admin/discover-v2.php:115
+msgid "Personalization"
+msgstr "个性化设置"
+
+#: assets/admin/discover-v2.php:122
+msgid "More control for administrators"
+msgstr "更多管理员控制选项"
+
+#: assets/admin/discover-v2.php:122
+msgid "Import / Export"
+msgstr "导入 / 导出"
+
+#: assets/admin/discover-v2.php:122
+msgid "Custom Icons"
+msgstr "自定义图标"
+
+#: assets/admin/discover-v2.php:122
+msgid "Modular Architecture"
+msgstr "模块化架构"
+
+#: assets/admin/discover-v2.php:122
+msgid "Redesigned customization experience"
+msgstr "重新设计的自定义设置体验"
+
+#: assets/admin/discover-v2.php:123
+msgid "Redesigned administrator customization interface"
+msgstr "重新设计的管理员自定义设置界面"
+
+#: assets/admin/discover-v2.php:126
+msgid "Help Us Build the Future of Accessibility"
+msgstr "帮助我们共建无障碍的未来"
+
+#: assets/admin/discover-v2.php:126
+msgid "Meacodes is an independently developed accessibility project. Your support helps us dedicate more time to development, testing, security improvements, and making accessibility tools available to everyone."
+msgstr "Meacodes 是一个独立开发的无障碍项目。您的支持让我们能投入更多时间进行开发、测试和安全改进，并让每个人都能使用无障碍工具。"
+
+#: assets/admin/discover-v2.php:126
+msgid "Every contribution, no matter its size, makes a difference."
+msgstr "每一份支持都很重要，无论金额多少。"
+
+#: assets/admin/discover-v2.php:127
+msgid "Support Development"
+msgstr "支持开发"
+
+#: assets/admin/discover-v2.php:128
+msgid "Contribute on GitHub"
+msgstr "在 GitHub 上参与贡献"
+
+#: assets/admin/discover-v2.php:129
+msgid "External donation page hosted by NOWPayments."
+msgstr "由 NOWPayments 托管的外部捐赠页面。"
+
+#: assets/admin/discover-v2.php:129
+msgid "Donations are entirely optional and are not required to use the plugin."
+msgstr "捐赠完全自愿，无需捐赠即可使用本插件。"
+
+#: assets/admin/discover-v2.php:131
+msgid "The next chapter is in development."
+msgstr "新篇章正在筹备中。"
+
+#: assets/admin/discover-v2.php:131
+msgid "Version 2.0 is currently under development. Features and designs are subject to change."
+msgstr "2.0 版目前正在开发中，功能和设计可能会调整。"
+
+#: assets/admin/discover-v2.php:132
+msgid "Meacodes on GitHub"
+msgstr "GitHub 上的 Meacodes"
+
+#: assets/admin/discover-v2.php:132
+msgid "Plugin repository"
+msgstr "插件代码仓库"
+
+#: assets/Themes/Default_blue/theme.php:21
+msgid "Open/Close Accessibility Options"
+msgstr "打开/关闭无障碍选项"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Drag and move the accessibility box"
+msgstr "拖拽并移动无障碍框"
+
+#: assets/Themes/Default_blue/theme.php:30
+msgid "Click to read GDPR Notice"
+msgstr "点击阅读 GDPR 通知"
+
+#: assets/Themes/Default_blue/theme.php:41
+msgid "Font Size"
+msgstr "字体大小"
+
+#: assets/Themes/Default_blue/theme.php:46
+msgid "‌Normal"
+msgstr "正常"
+
+#: assets/Themes/Default_blue/theme.php:58
+msgid "Line Height"
+msgstr "行高"
+
+#: assets/Themes/Default_blue/theme.php:61
+#: assets/Themes/Default_blue/theme.php:74
+msgid "Normal"
+msgstr "正常"
+
+#: assets/Themes/Default_blue/theme.php:71
+msgid "Letter Spacing"
+msgstr "字母间距"
+
+#: assets/Themes/Default_blue/theme.php:86
+msgid "Dyslexia Mask"
+msgstr "阅读障碍遮罩"
+
+#: assets/Themes/Default_blue/theme.php:94
+msgid "Grayscale Page"
+msgstr "灰度页面"
+
+#: assets/Themes/Default_blue/theme.php:102
+msgid "Contrast"
+msgstr "对比度"
+
+#: assets/Themes/Default_blue/theme.php:110
+msgid "Negative"
+msgstr "负片"
+
+#: assets/Themes/Default_blue/theme.php:134
 msgid "Grayscale Images"
 msgstr "灰度图像"
 
-#: assets/Themes/Default_blue/theme.php:138
+#: assets/Themes/Default_blue/theme.php:142
 msgid "Black and white"
 msgstr "黑白"
 
-#: assets/Themes/Default_blue/theme.php:144
+#: assets/Themes/Default_blue/theme.php:148
 msgid "Developed by "
 msgstr "开发： "
 
-#: assets/Themes/Default_blue/theme.php:146
+#: assets/Themes/Default_blue/theme.php:150
 msgid "Reset"
 msgstr "重置"
 
-#: assets/Themes/Default_blue/theme.php:147
+#: assets/Themes/Default_blue/theme.php:151
+#: assets/Themes/Default_blue/theme.php:155
 msgid "Close"
 msgstr "关闭"
 
-#: assets/Themes/Default_blue/theme.php:152
+#: assets/Themes/Default_blue/theme.php:156
 msgid "GDPR Notice:"
 msgstr "GDPR 通知："
 
-#: assets/Themes/Default_blue/theme.php:153
-msgid ""
-"This plugin uses cookies to enhance your experience and provide personalized "
-"accessibility settings. These cookies are stored in your browser and allow "
-"us to remember your preferences for font size, color schemes, and other "
-"accessibility features. By using this plugin, you consent to the use of "
-"cookies for these purposes. You can delete or block cookies in your browser "
-"settings at any time. Please note that doing so may affect your experience "
-"on the site."
-msgstr ""
-"此插件使用 cookie 来增强您的体验并提供个性化 无障碍设置。这些 cookie 存储在您"
-"的浏览器中，允许 我们记住您对字体大小、配色方案和其他 无障碍功能的偏好。通过"
-"使用此插件，您同意使用 cookie 用于这些目的。您可以随时在浏览器 设置中删除或阻"
-"止 cookie。请注意，这样做可能会影响您在 网站上的体验。"
+#: assets/Themes/Default_blue/theme.php:157
+msgid "This plugin uses cookies to enhance your experience and provide personalized accessibility settings. These cookies are stored in your browser and allow us to remember your preferences for font size, color schemes, and other accessibility features. By using this plugin, you consent to the use of cookies for these purposes. You can delete or block cookies in your browser settings at any time. Please note that doing so may affect your experience on the site."
+msgstr "此插件使用 cookie 来增强您的体验并提供个性化 无障碍设置。这些 cookie 存储在您的浏览器中，允许 我们记住您对字体大小、配色方案和其他 无障碍功能的偏好。通过使用此插件，您同意使用 cookie 用于这些目的。您可以随时在浏览器 设置中删除或阻止 cookie。请注意，这样做可能会影响您在 网站上的体验。"
 
-#: includes/class-admin-banner.php:129
-msgid "Close banner"
-msgstr "关闭横幅"
-
-#: includes/class-admin-banner.php:134
-msgid "🎉 Congratulations!"
-msgstr "🎉 恭喜！"
-
-#. translators: %s: Plugin name
-#: includes/class-admin-banner.php:139
-#, php-format
-msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
-msgstr "您已被认可为Meacodes无障碍工具的%s。"
-
-#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
-#: includes/class-admin-banner.php:149
-#, php-format
-msgid ""
-"As part of the upcoming %1$s rollout, early supporters will receive an "
-"exclusive %2$s and extended Pro access privileges."
-msgstr ""
-"作为即将推出的%1$s的一部分，早期支持者将获得专属%2$s和扩展的Pro访问权限。"
-
-#: includes/class-admin-banner.php:157
-msgid "To learn how the badge system works and how sites are verified,"
-msgstr "要了解徽章系统如何工作以及网站如何验证，"
-
-#: includes/class-admin-banner.php:158
-msgid "👉 visit meacodes.com"
-msgstr "👉 访问 meacodes.com"
-
-#: includes/class-admin-banner.php:161
-msgid "This notice will hide for 24 hours once dismissed."
-msgstr "此通知一旦被关闭将隐藏24小时。"
-
-#: includes/class-admin-banner.php:165
-msgid "Meacodes Pro Badge"
-msgstr "Meacodes Pro 徽章"
-
-#: includes/class-admin-banner.php:179
-msgid "Security check failed"
-msgstr "安全检查失败"
-
-#: includes/class-admin-banner.php:184
-msgid "Insufficient permissions"
-msgstr "权限不足"
-
-#: includes/class-admin-banner.php:191
-msgid "Banner dismissed successfully"
-msgstr "横幅已成功关闭"
-
-#: includes/class-quickscan-admin.php:130
+#: includes/class-quickscan-admin.php:93
 msgid "Unable to get scan status:"
 msgstr "无法获取扫描状态："
 
-#: includes/class-quickscan-admin.php:133
+#: includes/class-quickscan-admin.php:96
 msgid "MeacodesQuickScan_Scheduler class not found"
 msgstr "未找到 MeacodesQuickScan_Scheduler 类"
 
-#: includes/class-quickscan-admin.php:138
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:101
+#: includes/class-quickscan-admin.php:303
 msgid "Error:"
 msgstr "错误："
 
-#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:101
 msgid "Unable to load accessibility scan data:"
 msgstr "无法加载无障碍扫描数据："
 
-#: includes/class-quickscan-admin.php:151
+#: includes/class-quickscan-admin.php:114
 msgid "Scan is currently running..."
 msgstr "扫描正在运行中..."
 
-#: includes/class-quickscan-admin.php:153
+#: includes/class-quickscan-admin.php:116
 msgid "Please wait while we scan your website for accessibility issues."
 msgstr "请等待我们扫描您的网站以查找无障碍问题。"
 
-#: includes/class-quickscan-admin.php:189
+#: includes/class-quickscan-admin.php:152
 msgid "View Details"
 msgstr "查看详情"
 
-#: includes/class-quickscan-admin.php:203
+#: includes/class-quickscan-admin.php:166
 msgid "No Scan Results Yet"
 msgstr "暂无扫描结果"
 
-#: includes/class-quickscan-admin.php:205
+#: includes/class-quickscan-admin.php:168
 msgid "Run your first accessibility scan to see results here."
 msgstr "运行您的第一次无障碍扫描以在此处查看结果。"
 
-#: includes/class-quickscan-admin.php:211
+#: includes/class-quickscan-admin.php:174
 msgid "Error"
 msgstr "错误"
 
-#: includes/class-quickscan-admin.php:219
+#: includes/class-quickscan-admin.php:182
 msgid "Quick Actions"
 msgstr "快速操作"
 
-#: includes/class-quickscan-admin.php:227
+#: includes/class-quickscan-admin.php:190
 msgid "Perform New Scan"
 msgstr "执行新扫描"
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Lightweight summary only."
 msgstr "仅轻量级摘要。"
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
 msgstr "完整的逐页报告和修复指南将在 Pro v2 中提供。"
 
-#: includes/class-quickscan-admin.php:242
-msgid "Read More / Join Airdrop"
-msgstr "阅读更多 / 加入空投"
-
-#: includes/class-quickscan-admin.php:266
+#: includes/class-quickscan-admin.php:229
 msgid "Scanning..."
 msgstr "扫描中..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Scan in progress..."
 msgstr "扫描进行中..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Please wait while we scan your website."
 msgstr "请等待我们扫描您的网站。"
 
-#: includes/class-quickscan-admin.php:288
-#: includes/class-quickscan-admin.php:362
+#: includes/class-quickscan-admin.php:251
+#: includes/class-quickscan-admin.php:339
 msgid "Scan completed successfully!"
 msgstr "扫描成功完成！"
 
-#: includes/class-quickscan-admin.php:288
+#: includes/class-quickscan-admin.php:251
 msgid "Redirecting to results..."
 msgstr "正在重定向到结果..."
 
-#: includes/class-quickscan-admin.php:299
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:265
+#: includes/class-quickscan-admin.php:287
 msgid "Scan failed:"
 msgstr "扫描失败："
 
-#: includes/class-quickscan-admin.php:299
+#: includes/class-quickscan-admin.php:274
 msgid "Unknown error occurred"
 msgstr "发生未知错误"
 
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:287
 msgid "Network error occurred"
 msgstr "发生网络错误"
 
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:303
 msgid "Unable to display accessibility scan widget."
 msgstr "无法显示无障碍扫描小部件。"
 
-#: includes/class-quickscan-admin.php:338
+#: includes/class-quickscan-admin.php:315
 #: includes/class-quickscan-scheduler.php:69
 #: includes/class-quickscan-scheduler.php:127
 msgid "You do not have permission to run scans."
 msgstr "您没有运行扫描的权限。"
 
-#: includes/class-quickscan-admin.php:361
+#: includes/class-quickscan-admin.php:338
 msgid "Scan is running..."
 msgstr "扫描正在运行..."
 
@@ -737,11 +954,11 @@ msgstr "%d个标题结构问题"
 msgid "%d missing skip links"
 msgstr "%d个缺失的跳过链接"
 
-#. translators: %d is the number of missing focus indicators
+#. translators: %d is the number of elements that need a manual focus visibility check
 #: includes/class-quickscan-checks.php:121
 #, php-format
-msgid "%d missing focus indicators"
-msgstr "%d个缺失的焦点指示器"
+msgid "%d elements to review for visible keyboard focus"
+msgstr "需检查键盘焦点是否可见的 %d 个元素"
 
 #. translators: %d is the number of missing landmark roles
 #: includes/class-quickscan-checks.php:128
@@ -773,27 +990,35 @@ msgstr "%d个运动/动画问题"
 msgid "%d text spacing issues"
 msgstr "%d个文本间距问题"
 
-#: includes/class-quickscan-checks.php:551
+#: includes/class-quickscan-checks.php:269
+#: includes/class-quickscan-scanner.php:112
+#: includes/class-quickscan-scheduler.php:117
+#: includes/class-quickscan-scheduler.php:149
+#: includes/class-quickscan-scheduler.php:157
+msgid "Scan failed to complete."
+msgstr "扫描未能完成。"
+
+#: includes/class-quickscan-checks.php:576
 msgid "A-Level Issues"
 msgstr "A级问题"
 
-#: includes/class-quickscan-checks.php:552
+#: includes/class-quickscan-checks.php:577
 msgid "Basic accessibility: Images, forms, language, buttons, tables"
 msgstr "基本无障碍：图像、表单、语言、按钮、表格"
 
-#: includes/class-quickscan-checks.php:555
+#: includes/class-quickscan-checks.php:580
 msgid "AA-Level Issues"
 msgstr "AA级问题"
 
-#: includes/class-quickscan-checks.php:556
+#: includes/class-quickscan-checks.php:581
 msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
 msgstr "增强无障碍：链接、标题、导航、焦点、地标"
 
-#: includes/class-quickscan-checks.php:559
+#: includes/class-quickscan-checks.php:584
 msgid "AAA-Level Issues"
 msgstr "AAA级问题"
 
-#: includes/class-quickscan-checks.php:560
+#: includes/class-quickscan-checks.php:585
 msgid "Advanced accessibility: Contrast, motion, text spacing"
 msgstr "高级无障碍：对比度、运动、文本间距"
 
@@ -806,14 +1031,11 @@ msgstr "无效的nonce。"
 msgid "A scan is already running. Please wait for it to complete."
 msgstr "扫描已在运行中。请等待其完成。"
 
-#: includes/class-quickscan-scheduler.php:156
-msgid "Scan failed to complete."
-msgstr "扫描未能完成。"
-
-#: meacodes-accessibility-tools.php:82
+#: meacodes-accessibility-tools.php:83
 msgid "Mea Accessibility"
 msgstr "Mea 无障碍"
 
-#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:93
 msgid "Settings"
 msgstr "设置"

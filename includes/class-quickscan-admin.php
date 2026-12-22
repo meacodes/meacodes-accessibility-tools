@@ -200,9 +200,9 @@ class MeacodesQuickScan_Admin {
                 <p style="margin: 0 0 10px 0; color: #155724; font-size: 14px; font-weight: 500;">
                     <strong><?php esc_html_e('Lightweight summary only.', 'meacodes-accessibility-tools'); ?></strong> <?php esc_html_e('Full page-by-page reports & fixes guides will be available in Pro v2.', 'meacodes-accessibility-tools'); ?>
                 </p>
-                <a href="https://meacodes.com" target="_blank" style="display: inline-flex; align-items: center; background: linear-gradient(135deg, #007cba 0%, #005a87 100%); color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                <a href="https://github.com/meacodes/meacodes-accessibility-tools" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; background: linear-gradient(135deg, #007cba 0%, #005a87 100%); color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
                     <span style="margin-right: 6px;">🚀</span>
-                    <?php esc_html_e('Read More / Join Airdrop', 'meacodes-accessibility-tools'); ?>
+                    <?php esc_html_e('Meacodes Accessibility Tools', 'meacodes-accessibility-tools'); ?> (GitHub)
                 </a>
             </div>
         </div>
@@ -259,7 +259,21 @@ class MeacodesQuickScan_Admin {
                             }, 2000);
                         } else {
                             // Error
-                            statusDiv.innerHTML = '<div style="background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 6px; padding: 15px; color: #721c24; font-size: 14px;"><strong><?php echo esc_js(__('Scan failed:', 'meacodes-accessibility-tools')); ?></strong> ' + (data.data || '<?php echo esc_js(__('Unknown error occurred', 'meacodes-accessibility-tools')); ?>') + '</div>';
+                            const notice = document.createElement('div');
+                            notice.style.cssText = 'background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 6px; padding: 15px; color: #721c24; font-size: 14px;';
+                            const label = document.createElement('strong');
+                            label.textContent = <?php echo wp_json_encode(__('Scan failed:', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>;
+                            // WordPress serializes WP_Error as an array of {code, message} objects.
+                            const messages = (Array.isArray(data.data) ? data.data : [data.data]).map(item => {
+                                if (typeof item === 'string') return item.trim();
+                                if (item && item.code !== 'scan_error' && item.code !== 'scan_failed' && typeof item.message === 'string') {
+                                    return item.message.trim();
+                                }
+                                return '';
+                            }).filter(Boolean);
+                            notice.append(label, ' ' + (messages.join(' ') || <?php echo wp_json_encode(__('Unknown error occurred', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>));
+                            statusDiv.textContent = '';
+                            statusDiv.appendChild(notice);
                             
                             // Re-enable button
                             button.disabled = false;

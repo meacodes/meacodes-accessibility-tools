@@ -1532,6 +1532,7 @@ html.meaAccessibility_negativ body {
     position: absolute;
     top: 10px;
     left: 10px;
+    right: auto;
     cursor: pointer;
     text-align: left;
 }
@@ -1558,8 +1559,9 @@ html.meaAccessibility_negativ body {
 }
 
 .meaAccessibility_GDPR_btn {
-    height: 40px !important;
-    display: contents;
+    height: auto !important;
+    display: inline-flex;
+    padding: 0;
 }
 
 .meaAccessibility_GDPR_btn img {

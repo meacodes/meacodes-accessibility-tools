@@ -1,18 +1,20 @@
 <?php
 /*
 Plugin Name: Meacodes Accessibility Tools
-Plugin URI: https://www.meacodes.com/accessibility
-Description:This is an accessibility tools for people with disabilities to use the web easily.
-Version: 1.2.2
+Plugin URI: https://github.com/meacodes/meacodes-accessibility-tools
+Description: Give visitors controls for text, contrast, links and reading aids.
+Version: 1.2.3
+Requires at least: 6.8
+Requires PHP: 7.4
 Author: Meacodes Development Solutions
-Author URI: https://www.meacodes.com
+Author URI: https://github.com/meacodes
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: meacodes-accessibility-tools
 Domain Path: /languages
 */
 defined('ABSPATH') || exit;
-define('meaAccessibility_PLUGIN_VERSION', '1.2.2');
+define('meaAccessibility_PLUGIN_VERSION', '1.2.3');
 
 // Cache busting function for asset versioning
 function meaAccessibility_get_asset_version() {
@@ -37,6 +39,9 @@ function meaAccessibility_activation_function() {
 }
 // Enqueue necessary scripts and styles for the plugin
 function meaAccessibility_enqueue_plugin_assets() {
+  if (!get_option('meaAccessibility_status_plugin', true) || did_action('meacodes_airdrop_page_loading')) {
+    return;
+  }
   wp_enqueue_script('jquery');
   wp_enqueue_script('meaAccessibility_set-cookie-script', plugin_dir_url(__FILE__) . 'assets/js/meaAccessibility_setCookie_script.js', array(), meaAccessibility_get_asset_version(), true);
   wp_enqueue_script('meaAccessibilityModule', plugin_dir_url(__FILE__) . 'assets/js/meaAccessibilityModule.js', array('jquery'), meaAccessibility_get_asset_version(), true);
@@ -72,10 +77,6 @@ function meaAccessibility_enqueue_plugin_assets() {
         wp_enqueue_script('dragElementScript', plugin_dir_url(__FILE__) . 'assets/js/drag_meaAc_plugin.js', array(), meaAccessibility_get_asset_version(), true);
     }
 }
-add_action('plugins_loaded', 'meaAccessibility_load_textdomain');
-function meaAccessibility_load_textdomain() {
-    load_plugin_textdomain('meacodes-accessibility-tools', false, dirname(plugin_basename(__FILE__)) . '/languages/');
-}
 function meaAccessibility_add_admin_menu() {
   add_menu_page(
     __('Meacodes Accessibility Tools', 'meacodes-accessibility-tools'),
@@ -91,78 +92,25 @@ add_submenu_page(
   __('Settings', 'meacodes-accessibility-tools'),
   __('Settings', 'meacodes-accessibility-tools'),
   'manage_options',
-  'meaAccessibility_settings_page',
+  'meaAccessibility_settings_page'
 );
 }
 require_once(plugin_dir_path(__FILE__) . 'assets/Themes/Default_blue/theme.php');
 require_once plugin_dir_path(__FILE__) . 'assets/admin/admin-theme.php';
-require_once plugin_dir_path(__FILE__) . 'includes/class-admin-banner.php';
-function meaAccessibility_enqueue_admin_assets() {
+function meaAccessibility_enqueue_admin_assets($hook = '') {
   wp_enqueue_style('mea-admin-styles', plugin_dir_url(__FILE__) . 'assets/admin/css/meacodes_acc_admin.css', array(), meaAccessibility_get_asset_version());
   if (is_rtl()) {
     wp_enqueue_style('mea-admin-rtl-styles', plugin_dir_url(__FILE__) . 'assets/admin/css/meacodes_acc_admin-rtl.css', array(), meaAccessibility_get_asset_version());
   }
+  if ($hook === 'toplevel_page_meaAccessibility_settings_page') {
+    wp_enqueue_style('meacodes-discover-v2', plugin_dir_url(__FILE__) . 'assets/admin/css/discover-v2.css', array('mea-admin-styles'), meaAccessibility_get_asset_version());
+  }
 }
 add_action('admin_enqueue_scripts', 'meaAccessibility_enqueue_admin_assets');
 
-// Initialize the admin banner
-new Meacodes_Admin_Banner();
 // Callback function to render plugin settings page
 function meaAccessibility_settings_page_callback() {
   ?><?php meaAccessibility_admin_thm(); ?><?php
-}
-function meaAccessibility_reset_settings_callback() {
-  update_option('meaAccessibility_selected_position', 'meaAccessibility_widgetBottomLeft');
-  update_option('meaAccessibility_background_color', '#F8F3EE');
-  update_option('meaAccessibility_labels_color', '#373737');
-  update_option('meaAccessibility_divider_line_color', '#c4c4c4');
-  update_option('meaAccessibility_plugin_logo_color', '#3abddd');
-  update_option('meaAccessibility_accent_color', '#3abddd');
-  update_option('meaAccessibility_buttons_hover_color', '#207f97');
-  update_option('meaAccessibility_buttons_color', '#3ABDDD');
-  update_option('meaAccessibility_button_size', 50);
-  update_option('meaAccessibility_button_border_radius', 30);
-  update_option('meaAccessibility_button_margin', 20);
-  update_option('meaAccessibility_button_icon_size', 35);
-  
-  // Reset Quick Scan settings to defaults
-  update_option('meacodes_quickscan_enabled', false);
-  update_option('meacodes_quickscan_interval', 'daily');
-  update_option('meacodes_quickscan_max_pages', 35);
-  update_option('meacodes_quickscan_use_real_cron', false);
-  update_option('meacodes_quickscan_delay_between_requests', 500);
-  update_option('meacodes_quickscan_scan_timeout', 10);
-  
-  update_option('meaAccessibility_header_text', 'Accessibility');
-  update_option('meaAccessibility_font_size_Fe', 'true');
-  update_option('meaAccessibility_font_size_Fe', '1');
-  update_option('meaAccessibility_line_height_Fe', 'true');
-  update_option('meaAccessibility_line_height_Fe', '1');
-  update_option('meaAccessibility_letter_spacing_Fe', 'true');
-  update_option('meaAccessibility_letter_spacing_Fe', '1');
-  update_option('meaAccessibility_dyslexia_mask_Fe', 'true');
-  update_option('meaAccessibility_dyslexia_mask_Fe', '1');
-  update_option('meaAccessibility_grayscale_page_Fe', 'true');
-  update_option('meaAccessibility_grayscale_page_Fe', '1');
-  update_option('meaAccessibility_contrast_Fe', 'true');
-  update_option('meaAccessibility_contrast_Fe', '1');
-  update_option('meaAccessibility_negativ_Fe', 'true');
-  update_option('meaAccessibility_negativ_Fe', '1');
-  update_option('meaAccessibility_underlined_links_Fe', 'true');
-  update_option('meaAccessibility_underlined_links_Fe', '1');
-  update_option('meaAccessibility_highlight_links_Fe', 'true');
-  update_option('meaAccessibility_highlight_links_Fe', '1');
-  update_option('meaAccessibility_grayscale_images_Fe', 'true');
-  update_option('meaAccessibility_grayscale_images_Fe', '1');
-  update_option('meaAccessibility_black_white_Fe', 'true');
-  update_option('meaAccessibility_black_white_Fe', '1');
-  update_option('meaAccessibility_status_plugin', 'true');
-  update_option('meaAccessibility_status_plugin', '1');
-  update_option('meaAccessibility_privacy_notice_Fe', 'true');
-  update_option('meaAccessibility_privacy_notice_Fe', '1');
-  update_option('meaAccessibility_enable_movable_plugin', '0');
-  wp_create_nonce('meaAccessibility_ajax_nonce');
-  wp_send_json_success();
 }
 function meaAccessibility_admin_init() {
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_header_text', 'sanitize_text_field');
@@ -174,78 +122,53 @@ function meaAccessibility_admin_init() {
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_accent_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_hover_color', 'sanitize_hex_color');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_buttons_color', 'sanitize_hex_color');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_copyright_text', 'sanitize_text_field');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_copyright_text', array(
+    'type' => 'boolean',
+    'sanitize_callback' => 'rest_sanitize_boolean',
+    'default' => true,
+  ));
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_size', 'absint');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_border_radius', 'absint');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_margin', 'absint');
   register_setting('meaAccessibility_settings_group', 'meaAccessibility_button_icon_size', 'absint');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_font_size_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_line_height_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_letter_spacing_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_dyslexia_mask_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_grayscale_page_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_contrast_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_negativ_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_underlined_links_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_highlight_links_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_grayscale_images_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_black_white_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_status_plugin', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_privacy_notice_Fe', 'sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meaAccessibility_enable_movable_plugin', 'sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_font_size_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_line_height_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_letter_spacing_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_dyslexia_mask_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_grayscale_page_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_contrast_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_negativ_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_underlined_links_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_highlight_links_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_grayscale_images_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_black_white_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_status_plugin', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_privacy_notice_Fe', 'rest_sanitize_boolean');
+  register_setting('meaAccessibility_settings_group', 'meaAccessibility_enable_movable_plugin', 'rest_sanitize_boolean');
   
-  // Register Quick Scan settings with main settings group
-  register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_enabled', 'rest_sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_interval', 'sanitize_text_field');
+  // Only the page limit appears on the settings form. WordPress clears omitted group fields on save.
+  register_setting('meacodes_quickscan_configuration', 'meacodes_quickscan_enabled', 'rest_sanitize_boolean');
+  register_setting('meacodes_quickscan_configuration', 'meacodes_quickscan_interval', 'sanitize_text_field');
   register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_max_pages', 'absint');
-  register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_use_real_cron', 'rest_sanitize_boolean');
-  register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_delay_between_requests', 'absint');
-  register_setting('meaAccessibility_settings_group', 'meacodes_quickscan_scan_timeout', 'absint');
+  register_setting('meacodes_quickscan_configuration', 'meacodes_quickscan_use_real_cron', 'rest_sanitize_boolean');
+  register_setting('meacodes_quickscan_configuration', 'meacodes_quickscan_delay_between_requests', 'absint');
+  register_setting('meacodes_quickscan_configuration', 'meacodes_quickscan_scan_timeout', 'absint');
 }
 
-// Handle Quick Scan settings after they're saved
-function meaAccessibility_handle_quickscan_settings() {
-  if ((isset($_POST['meacodes_quickscan_enabled']) || isset($_POST['meacodes_quickscan_interval'])) && isset($_POST['_wpnonce']) && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['_wpnonce'])), 'meaAccessibility_settings_group')) {
-    $quickscan_enabled = get_option('meacodes_quickscan_enabled', true);
-    $quickscan_interval = get_option('meacodes_quickscan_interval', 'daily');
-    
-    // Reschedule Quick Scan if enabled
-    if ($quickscan_enabled && class_exists('MeacodesQuickScan_Scheduler')) {
-      MeacodesQuickScan_Scheduler::get_instance()->schedule_scan();
-    } else if (class_exists('MeacodesQuickScan_Scheduler')) {
-      MeacodesQuickScan_Scheduler::get_instance()->clear_scheduled_scans();
-    }
+// Both the normal footer and standalone Airdrop pages can request the toolbar.
+function meaAccessibility_should_render_toolbar() {
+  static $rendered = false;
+  if ($rendered || !get_option('meaAccessibility_status_plugin', true)) {
+    return false;
   }
+  $rendered = true;
+  return true;
 }
-add_action('update_option_meacodes_quickscan_enabled', 'meaAccessibility_handle_quickscan_settings');
-add_action('update_option_meacodes_quickscan_interval', 'meaAccessibility_handle_quickscan_settings');
 
-// Also trigger when settings are saved through the form
-add_action('update_option_meaAccessibility_settings_group', 'meaAccessibility_handle_quickscan_settings');
-
-// Trigger after settings are processed
-add_action('admin_init', 'meaAccessibility_check_quickscan_settings', 20);
-
-// Check and reschedule Quick Scan settings
-function meaAccessibility_check_quickscan_settings() {
-        if (isset($_POST['submit']) && isset($_POST['option_page']) && $_POST['option_page'] === 'meaAccessibility_settings_group' && isset($_POST['_wpnonce']) && wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['_wpnonce'])), 'meaAccessibility_settings_group')) {
-            if (class_exists('MeacodesQuickScan_Scheduler')) {
-                $quickscan_enabled = get_option('meacodes_quickscan_enabled', true);
-                $quickscan_interval = get_option('meacodes_quickscan_interval', 'daily');
-                
-                if ($quickscan_enabled) {
-                    MeacodesQuickScan_Scheduler::get_instance()->schedule_scan();
-                } else {
-                    MeacodesQuickScan_Scheduler::get_instance()->clear_scheduled_scans();
-                }
-            }
-        }
-}
-add_action('admin_init', 'meaAccessibility_admin_init');
-add_action('wp_ajax_update_selected_color', 'update_selected_color');
-add_action('wp_ajax_nopriv_update_selected_color', 'update_selected_color');
-// main Plugin
 function meaAccessibility_plugin_html_to_footer() {
+  if (!meaAccessibility_should_render_toolbar()) {
+    return;
+  }
   global $meaAccessibility_background_color_Obj;
   global $meaAccessibility_labels_color_Obj;
   global $meaAccessibility_divider_line_color_Obj;
@@ -341,10 +264,6 @@ function meaAccessibility_plugin_html_to_footer() {
 // Initialize Quick Scan feature
 add_action('init', 'meaAccessibility_init_quickscan');
 
-add_action('wp_ajax_update_selected_color', 'update_selected_color');
-  add_action('wp_ajax_reset_settings_action', 'meaAccessibility_reset_settings_callback');
-  add_action('wp_ajax_nopriv_reset_settings_action', 'meaAccessibility_reset_settings_callback');
-  add_action('wp_ajax_nopriv_update_selected_color', 'update_selected_color');
   add_action('admin_menu', 'meaAccessibility_add_admin_menu');
 add_action('wp_enqueue_scripts', 'meaAccessibility_enqueue_plugin_assets');
 add_action('admin_init', 'meaAccessibility_admin_init');
@@ -357,8 +276,7 @@ add_action('meacodes_airdrop_page_loading', 'meaAccessibility_load_for_airdrop_p
  * Load accessibility tools for airdrop pages
  */
 function meaAccessibility_load_for_airdrop_pages($page_type) {
-    // Only load if plugin is enabled
-    if (!get_option('meaAccessibility_status_plugin', true)) {
+    if (!meaAccessibility_should_render_toolbar()) {
         return;
     }
     
@@ -366,13 +284,13 @@ function meaAccessibility_load_for_airdrop_pages($page_type) {
     $plugin_url = plugin_dir_url(__FILE__) . 'assets/Themes/Default_blue/';
     $version = meaAccessibility_get_asset_version();
     
-    wp_enqueue_style('mea-accessibility-theme', $plugin_url . 'theme.css', array(), $version);
-    wp_enqueue_style('mea-accessibility-general', $plugin_url . 'general.css', array(), $version);
+    wp_enqueue_style('themeCss', $plugin_url . 'theme.css', array(), $version);
+    wp_enqueue_style('generalCss', $plugin_url . 'general.css', array(), $version);
     
     // Load RTL styles if needed
     if (is_rtl()) {
-        wp_enqueue_style('mea-accessibility-general-rtl', $plugin_url . 'general-rtl.css', array(), $version);
-        wp_enqueue_style('mea-accessibility-theme-rtl', $plugin_url . 'theme-rtl.css', array(), $version);
+        wp_enqueue_style('general-rtl', $plugin_url . 'general-rtl.css', array(), $version);
+        wp_enqueue_style('theme-rtl', $plugin_url . 'theme-rtl.css', array(), $version);
     }
     
     // Generate dynamic CSS with admin colors
@@ -415,9 +333,7 @@ function meaAccessibility_load_for_airdrop_pages($page_type) {
     $ajax_nonce = wp_create_nonce('meaAccessibility_ajax_nonce');
     ?>
     <script>
-    // Set airdrop mode flag to prevent duplicate initialization
     window.meaAccessibilityAirdropMode = true;
-    
     // Set global parameters
     window.meaParams = {
         selectedPosition: '<?php echo esc_js($selected_position); ?>',
@@ -436,6 +352,11 @@ function meaAccessibility_load_for_airdrop_pages($page_type) {
     <script>
     // Load scripts sequentially and wait for each to complete
     function loadAccessibilityScripts() {
+        // A standard WordPress footer may already have printed the enqueued scripts.
+        if (document.getElementById('meaAccessibilityModule-js') || loadAccessibilityScripts.started) {
+            return;
+        }
+        loadAccessibilityScripts.started = true;
         // Step 1: Load jQuery
         if (typeof jQuery === 'undefined') {
             var jqueryScript = document.createElement('script');
@@ -462,6 +383,7 @@ function meaAccessibility_load_for_airdrop_pages($page_type) {
     function loadMainModuleScript() {
         // Step 3: Load main module script
         var moduleScript = document.createElement('script');
+        moduleScript.id = 'meaAccessibilityModule-js';
         moduleScript.src = '<?php echo esc_url($js_url . 'meaAccessibilityModule.js'); ?>?v=<?php echo esc_attr(meaAccessibility_get_asset_version()); ?>';
         moduleScript.onload = function() {
             loadDragScript();
@@ -475,33 +397,10 @@ function meaAccessibility_load_for_airdrop_pages($page_type) {
         <?php if ($movable_enabled): ?>
         var dragScript = document.createElement('script');
         dragScript.src = '<?php echo esc_url($js_url . 'drag_meaAc_plugin.js'); ?>?v=<?php echo esc_attr(meaAccessibility_get_asset_version()); ?>';
-        dragScript.onload = function() {
-            initializeAccessibilityTools();
-        };
         document.head.appendChild(dragScript);
-        <?php else: ?>
-        initializeAccessibilityTools();
         <?php endif; ?>
     }
-    
-    function initializeAccessibilityTools() {
-        // Step 5: Initialize after all scripts are loaded
-        jQuery(document).ready(function($) {
-            // Wait a bit more to ensure everything is ready
-            setTimeout(function() {
-                if (typeof $.fn.meaCodesAccessibilityModule !== 'undefined') {
-                    $('html').addClass('');
-                    $('.meaCodesAccessibilityModule').prependTo('body');
-                    $('.meaCodesAccessibilityModule').hide();
-                    $('.meaCodesAccessibilityModule').meaCodesAccessibilityModule('cookie', '0', '477', '4103');
-                    console.log('Accessibility tools initialized successfully');
-                } else {
-                    console.error('meaCodesAccessibilityModule plugin not loaded after timeout');
-                }
-            }, 200);
-        });
-    }
-    
+
     // Start loading when DOM is ready
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', loadAccessibilityScripts);

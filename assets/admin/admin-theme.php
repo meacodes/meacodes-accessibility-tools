@@ -1,4 +1,8 @@
-<?php 
+<?php
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
 // Settings Page
 function meaAccessibility_admin_thm() {
   if (!current_user_can('manage_options')) {
@@ -93,30 +97,18 @@ function meaAccessibility_admin_thm() {
 ) );
   ?>
   <div class="wrap meaAccessibility_admin">
-    <h1 class="meaAccessibility_nav-tab-wrapper">
-      <a href="#" class="meaAccessibility_nav-tab meaAccessibility_nav-tab-active"><?php esc_html_e('General', 'meacodes-accessibility-tools'); ?></a>
-      <a href="#" class="meaAccessibility_nav-tab"><?php esc_html_e('Features', 'meacodes-accessibility-tools'); ?></a>
-      <a href="#" class="meaAccessibility_nav-tab"><?php esc_html_e('Style', 'meacodes-accessibility-tools'); ?></a>
-      <a href="#" class="meaAccessibility_nav-tab"><?php esc_html_e('Scan', 'meacodes-accessibility-tools'); ?></a>
-    </h1>
-    
-    <!-- Attention Banner (Cache notice) -->
-    <div class="meaAccessibility_attention_banner" role="status" aria-live="polite">
-      <div class="meaAccessibility_attention_content">
-        <span class="meaAccessibility_attention_icon">⚠️</span>
-        <span class="meaAccessibility_attention_text">
-          <strong><?php esc_html_e('Attention', 'meacodes-accessibility-tools'); ?></strong>
-          <?php esc_html_e('We updated the plugin button logic to enable more customization. If after updating it does not work on your site, this is likely a cache issue. Please clear your server and browser cache, then refresh the page.', 'meacodes-accessibility-tools'); ?>
-        </span>
-        <button type="button" id="meaAccessibility_attention_close" class="meaAccessibility_attention_close" aria-label="<?php esc_attr_e('Close notice', 'meacodes-accessibility-tools'); ?>">
-          <span>×</span>
-        </button>
-      </div>
+    <div class="meaAccessibility_nav-tab-wrapper" role="tablist" aria-label="<?php esc_attr_e('Meacodes Accessibility Tools', 'meacodes-accessibility-tools'); ?>">
+      <button type="button" role="tab" id="mea-tab-general" aria-controls="mea-panel-general" aria-selected="true" tabindex="0" class="meaAccessibility_nav-tab meaAccessibility_nav-tab-active"><?php esc_html_e('General', 'meacodes-accessibility-tools'); ?></button>
+      <button type="button" role="tab" id="mea-tab-features" aria-controls="mea-panel-features" aria-selected="false" tabindex="-1" class="meaAccessibility_nav-tab"><?php esc_html_e('Features', 'meacodes-accessibility-tools'); ?></button>
+      <button type="button" role="tab" id="mea-tab-style" aria-controls="mea-panel-style" aria-selected="false" tabindex="-1" class="meaAccessibility_nav-tab"><?php esc_html_e('Style', 'meacodes-accessibility-tools'); ?></button>
+      <button type="button" role="tab" id="mea-tab-scan" aria-controls="mea-panel-scan" aria-selected="false" tabindex="-1" class="meaAccessibility_nav-tab"><?php esc_html_e('Scan', 'meacodes-accessibility-tools'); ?></button>
+      <button type="button" role="tab" id="mea-tab-discover" aria-controls="mea-panel-discover" aria-selected="false" tabindex="-1" class="meaAccessibility_nav-tab"><?php esc_html_e('Discover v2.0', 'meacodes-accessibility-tools'); ?></button>
     </div>
+    
     <div class="meaAccessibility_tab-content">
       <!-- Tab 1 - General -->
       <form method="post" action="options.php">
-        <div class="meaAccessibility_tab-pane meaAccessibility_active">
+        <div id="mea-panel-general" role="tabpanel" aria-labelledby="mea-tab-general" class="meaAccessibility_tab-pane meaAccessibility_active">
           <h1><?php esc_html_e('General Settings', 'meacodes-accessibility-tools'); ?></h1>
             <?php settings_fields('meaAccessibility_settings_group'); ?>
             <?php do_settings_sections('meaAccessibility_settings_group'); ?>
@@ -160,10 +152,10 @@ function meaAccessibility_admin_thm() {
                   <tr valign="top">
                     <th scope="row"><?php esc_html_e('Developed by label:', 'meacodes-accessibility-tools'); ?></th>
                     <td>
-                      <input type="checkbox" id="meaAccessibility_copyright_text" name="meaAccessibility_copyright_text" value="1" <?php checked(get_option('meaAccessibility_copyright_text', true)); ?>>
+                      <input type="checkbox" id="meaAccessibility_copyright_text" name="meaAccessibility_copyright_text" value="1" <?php checked(rest_sanitize_boolean(get_option('meaAccessibility_copyright_text', true))); ?>>
                       <label for="meaAccessibility_copyright_text"><?php esc_html_e('Enable "Developed by" label', 'meacodes-accessibility-tools'); ?></label>
                       <p class="meaAccessibility_description"><?php esc_html_e('Please turn the Developed by label on to support us and help the project move forward. ', 'meacodes-accessibility-tools'); ?></p>
-                      <p class="meaAccessibility_description"><?php esc_html_e('You can also buy us a coffee on the', 'meacodes-accessibility-tools'); ?> <a href="<?php echo esc_url('https://nowpayments.io/donation/meacodes'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Donation page.', 'meacodes-accessibility-tools'); ?></a>
+                      <p class="meaAccessibility_description"><?php esc_html_e('You can also buy us a coffee on the', 'meacodes-accessibility-tools'); ?> <a href="<?php echo esc_url('https://nowpayments.io/donation/meacodestoolbar'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Donation page.', 'meacodes-accessibility-tools'); ?></a>
                       <?php esc_html_e('Thanks for your supports. ', 'meacodes-accessibility-tools'); ?> &#x1F496; </p>
                     </td>
                   </tr>
@@ -194,32 +186,45 @@ function meaAccessibility_admin_thm() {
                 }
               });
       
-      // Attention Banner functionality
-      document.addEventListener('DOMContentLoaded', function() {
-        // Check if notice was closed before
-        const noticeClosed = localStorage.getItem('meaAccessibility_attention_closed');
-        const attentionBanner = document.querySelector('.meaAccessibility_attention_banner');
-        const closeBtn = document.getElementById('meaAccessibility_attention_close');
-        
-        if (attentionBanner && noticeClosed) {
-          attentionBanner.style.display = 'none';
-        }
-        
-        if (closeBtn) {
-          closeBtn.addEventListener('click', function() {
-            if (attentionBanner) {
-              attentionBanner.style.display = 'none';
-              localStorage.setItem('meaAccessibility_attention_closed', 'true');
-            }
-          });
-        }
-      });
-      
       // Manual Scan functionality
       document.addEventListener('DOMContentLoaded', function() {
         const runScanBtn = document.getElementById('run-manual-scan');
         const scanResults = document.getElementById('scan-results');
         
+        function addElement(parent, tag, style, text) {
+          const element = document.createElement(tag);
+          if (style) element.style.cssText = style;
+          if (text !== undefined) element.textContent = text;
+          parent.appendChild(element);
+          return element;
+        }
+
+        function showError(message) {
+          scanResults.textContent = '';
+          const notice = addElement(scanResults, 'div');
+          notice.className = 'notice notice-error';
+          // WordPress serializes WP_Error as an array of {code, message} objects.
+          const messages = (Array.isArray(message) ? message : [message]).map(item => {
+            if (typeof item === 'string') return item.trim();
+            if (item && item.code !== 'scan_error' && item.code !== 'scan_failed' && typeof item.message === 'string') {
+              return item.message.trim();
+            }
+            return '';
+          }).filter(Boolean);
+          addElement(notice, 'p', '', messages.join(' ') || <?php echo wp_json_encode(__('Scan failed. Please try again.', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+        }
+
+        function pageLink(value) {
+          if (typeof value !== 'string' || !/^https?:\/\/[^/?#]/i.test(value) || /[\s\\<>"]/.test(value)) {
+            return null;
+          }
+          try {
+            return new URL(value).href;
+          } catch (error) {
+            return null;
+          }
+        }
+
         if (runScanBtn) {
           runScanBtn.addEventListener('click', function() {
             const button = this;
@@ -249,19 +254,14 @@ function meaAccessibility_admin_thm() {
             .then(response => response.json())
             .then(data => {
               if (data.success) {
-                const summary = data.data || data;
-                
-                const totalIssues = (summary.a || 0) + (summary.aa || 0) + (summary.aaa || 0);
-                const pagesScanned = summary.pages_scanned || 0;
-                
                 // Clear any previous messages
-                scanResults.innerHTML = '';
+                scanResults.textContent = '';
                 
                 // Update the scan results display without page refresh
                 const scanResultsDisplay = document.getElementById('scan-results-display');
                 if (scanResultsDisplay && data.data) {
                   const summary = data.data;
-                  let lastScanText = '<?php esc_js(__('Just now', 'meacodes-accessibility-tools')); ?>';
+                  let lastScanText = <?php echo wp_json_encode(__('Just now', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>;
                   if (summary.last_run) {
                     try {
                       const lastScan = new Date(summary.last_run);
@@ -273,80 +273,70 @@ function meaAccessibility_admin_thm() {
                     }
                   }
                   
-                  let pageDetailsHtml = '';
-                  if (summary.page_details && summary.page_details.length > 0) {
-                    const pagesWithIssues = summary.page_details.filter(page => (page.a || 0) + (page.aa || 0) + (page.aaa || 0) > 0);
-                    
-                    if (pagesWithIssues.length > 0) {
-                      pageDetailsHtml = '<div class="page-details" style="margin-top: 20px;">';
-                      pageDetailsHtml += '<div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 8px; padding: 20px; border: 1px solid #dee2e6;">';
-                      pageDetailsHtml += '<h4 style="margin: 0 0 15px 0; color: #495057; font-size: 16px; display: flex; align-items: center;">';
-                      pageDetailsHtml += '<span style="background: #dc3545; color: white; padding: 4px 8px; border-radius: 4px; margin-right: 10px; font-size: 12px;">' + pagesWithIssues.length + '</span>';
-                      pageDetailsHtml += '<?php echo esc_js(__('Pages with Issues', 'meacodes-accessibility-tools')); ?></h4>';
-                      pageDetailsHtml += '<div style="max-height: 400px; overflow-y: auto;">';
-                      
-                      pagesWithIssues.forEach(function(page) {
-                        const totalIssues = (page.a || 0) + (page.aa || 0) + (page.aaa || 0);
-                        pageDetailsHtml += '<div style="margin-bottom: 15px; padding: 15px; border-radius: 6px; background: white; border-left: 4px solid #dc3545; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">';
-                        pageDetailsHtml += '<div style="display: flex; flex-direction: column; gap: 1rem; justify-content: between; align-items: flex-start; margin-bottom: 10px;">';
-                        pageDetailsHtml += '<div style="flex: 1;">';
-                        pageDetailsHtml += '<h5 style="margin: 0 0 5px 0; color: #212529; font-size: 14px; font-weight: bold;">' + (page.title || 'Untitled') + '</h5>';
-                        pageDetailsHtml += '<a href="' + page.url + '" target="_blank" style="color: #007cba; text-decoration: none; font-size: 12px;">' + page.url + '</a>';
-                        pageDetailsHtml += '</div>';
-                        pageDetailsHtml += '<div style="display: flex; gap: 8px; margin-left: 15px;">';
-                        if (page.a > 0) pageDetailsHtml += '<span style="background: #ffc107; color: #212529; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">A: ' + page.a + '</span>';
-                        if (page.aa > 0) pageDetailsHtml += '<span style="background: #fd7e14; color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">AA: ' + page.aa + '</span>';
-                        if (page.aaa > 0) pageDetailsHtml += '<span style="background: #dc3545; color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">AAA: ' + page.aaa + '</span>';
-                        pageDetailsHtml += '</div></div>';
-                        
-                        if (page.issues && page.issues.length > 0) {
-                          pageDetailsHtml += '<div style="background: #f8f9fa; padding: 10px; border-radius: 4px; margin-top: 10px;">';
-                          pageDetailsHtml += '<strong style="color: #495057; font-size: 12px; display: block; margin-bottom: 8px;"><?php echo esc_js(__('Issues Found:', 'meacodes-accessibility-tools')); ?></strong>';
-                          pageDetailsHtml += '<ul style="margin: 0; padding-left: 20px; font-size: 12px; color: #6c757d;">';
-                          page.issues.forEach(function(issue) {
-                            pageDetailsHtml += '<li style="margin-bottom: 4px;">' + issue + '</li>';
-                          });
-                          pageDetailsHtml += '</ul></div>';
-                        }
-                        pageDetailsHtml += '</div>';
-                      });
-                      
-                      pageDetailsHtml += '</div></div></div>';
-                    }
+                  scanResultsDisplay.textContent = '';
+                  const card = addElement(scanResultsDisplay, 'div', 'background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 8px; padding: 20px; margin: 15px 0; border: 1px solid #dee2e6;');
+                  card.className = 'scan-summary';
+                  const heading = addElement(card, 'div', 'display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;');
+                  addElement(heading, 'h3', 'margin: 0; color: #495057; font-size: 18px;', <?php echo wp_json_encode(__('Scan Results', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                  addElement(heading, 'span', 'background: #28a745; color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold;', <?php echo wp_json_encode(__('Completed', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                  const grid = addElement(card, 'div', 'display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;');
+                  const last = addElement(grid, 'div', 'background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #007cba;');
+                  addElement(last, 'strong', 'color: #007cba; display: block; margin-bottom: 5px;', <?php echo wp_json_encode(__('Last Scan', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                  addElement(last, 'span', 'color: #6c757d; font-size: 14px;', lastScanText);
+                  const pages = addElement(grid, 'div', 'background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #6f42c1;');
+                  addElement(pages, 'strong', 'color: #6f42c1; display: block; margin-bottom: 5px;', <?php echo wp_json_encode(__('Pages Scanned', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                  addElement(pages, 'span', 'color: #6c757d; font-size: 14px;', (summary.pages_scanned || 0) + ' ' + <?php echo wp_json_encode(__('pages', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?> + ' (' + (summary.duration_seconds || 0) + 's)');
+                  const totals = addElement(card, 'div', 'background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #dc3545;');
+                  addElement(totals, 'strong', 'color: #dc3545; display: block; margin-bottom: 10px;', <?php echo wp_json_encode(__('Accessibility Issues Found', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                  const counts = addElement(totals, 'div', 'display: flex; gap: 20px; flex-wrap: wrap;');
+                  addElement(counts, 'span', 'background: #ffc107; color: #212529; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;', 'A: ' + (summary.a || 0));
+                  addElement(counts, 'span', 'background: #fd7e14; color: white; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;', 'AA: ' + (summary.aa || 0));
+                  addElement(counts, 'span', 'background: #dc3545; color: white; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;', 'AAA: ' + (summary.aaa || 0));
+                  const affected = (summary.page_details || []).filter(page => page.a > 0 || page.aa > 0 || page.aaa > 0);
+                  if (affected.length) {
+                    const details = addElement(scanResultsDisplay, 'div', 'margin-top: 20px;');
+                    details.className = 'page-details';
+                    const panel = addElement(details, 'div', 'background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 8px; padding: 20px; border: 1px solid #dee2e6;');
+                    const title = addElement(panel, 'h4', 'margin: 0 0 15px 0; color: #495057; font-size: 16px; display: flex; align-items: center;');
+                    addElement(title, 'span', 'background: #dc3545; color: white; padding: 4px 8px; border-radius: 4px; margin-right: 10px; font-size: 12px;', affected.length);
+                    title.append(<?php echo wp_json_encode(__('Pages with Issues', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                    const list = addElement(panel, 'div', 'max-height: 400px; overflow-y: auto;');
+                    affected.forEach(page => {
+                      const row = addElement(list, 'div', 'margin-bottom: 15px; padding: 15px; border-radius: 6px; background: white; border-left: 4px solid #dc3545; box-shadow: 0 2px 4px rgba(0,0,0,0.1);');
+                      const header = addElement(row, 'div', 'display: flex; flex-direction: column; gap: 1rem; justify-content: between; align-items: flex-start; margin-bottom: 10px;');
+                      const info = addElement(header, 'div', 'flex: 1;');
+                      addElement(info, 'h5', 'margin: 0 0 5px 0; color: #212529; font-size: 14px; font-weight: bold;', page.title || 'Untitled');
+                      const href = pageLink(page.url);
+                      const url = addElement(info, href ? 'a' : 'span', 'color: #007cba; text-decoration: none; font-size: 12px;', page.url);
+                      if (href) {
+                        url.href = href;
+                        url.target = '_blank';
+                      }
+                      const badges = addElement(header, 'div', 'display: flex; gap: 8px; margin-left: 15px;');
+                      if (page.a > 0) {
+                        addElement(badges, 'span', 'background: #ffc107; color: #212529; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;', 'A: ' + page.a);
+                      }
+                      if (page.aa > 0) {
+                        addElement(badges, 'span', 'background: #fd7e14; color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;', 'AA: ' + page.aa);
+                      }
+                      if (page.aaa > 0) {
+                        addElement(badges, 'span', 'background: #dc3545; color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;', 'AAA: ' + page.aaa);
+                      }
+                      if (Array.isArray(page.issues) && page.issues.length) {
+                        const issues = addElement(row, 'div', 'background: #f8f9fa; padding: 10px; border-radius: 4px; margin-top: 10px;');
+                        addElement(issues, 'strong', 'color: #495057; font-size: 12px; display: block; margin-bottom: 8px;', <?php echo wp_json_encode(__('Issues Found:', 'meacodes-accessibility-tools'), JSON_HEX_TAG); ?>);
+                        const items = addElement(issues, 'ul', 'margin: 0; padding-left: 20px; font-size: 12px; color: #6c757d;');
+                        page.issues.forEach(issue => addElement(items, 'li', 'margin-bottom: 4px;', issue));
+                      }
+                    });
                   }
-                  
-                  scanResultsDisplay.innerHTML = 
-                    '<div class="scan-summary" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 8px; padding: 20px; margin: 15px 0; border: 1px solid #dee2e6;">' +
-                    '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">' +
-                    '<h3 style="margin: 0; color: #495057; font-size: 18px;"><?php echo esc_js(__('Scan Results', 'meacodes-accessibility-tools')); ?></h3>' +
-                     '<span style="background: #28a745; color: white; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold;"><?php echo esc_js(__('Completed', 'meacodes-accessibility-tools')); ?></span>' +
-                    '</div>' +
-                    '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px;">' +
-                    '<div style="background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #007cba;">' +
-                    '<strong style="color: #007cba; display: block; margin-bottom: 5px;"><?php echo esc_js(__('Last Scan', 'meacodes-accessibility-tools')); ?></strong>' +
-                    '<span style="color: #6c757d; font-size: 14px;">' + lastScanText + '</span>' +
-                    '</div>' +
-                    '<div style="background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #6f42c1;">' +
-                    '<strong style="color: #6f42c1; display: block; margin-bottom: 5px;"><?php echo esc_js(__('Pages Scanned', 'meacodes-accessibility-tools')); ?></strong>' +
-                    '<span style="color: #6c757d; font-size: 14px;">' + (summary.pages_scanned || 0) + ' <?php echo esc_js(__('pages', 'meacodes-accessibility-tools')); ?> (' + (summary.duration_seconds || 0) + 's)</span>' +
-                    '</div>' +
-                    '</div>' +
-                    '<div style="background: white; padding: 15px; border-radius: 6px; border-left: 4px solid #dc3545;">' +
-                    '<strong style="color: #dc3545; display: block; margin-bottom: 10px;"><?php echo esc_js(__('Accessibility Issues Found', 'meacodes-accessibility-tools')); ?></strong>' +
-                    '<div style="display: flex; gap: 20px; flex-wrap: wrap;">' +
-                    '<span style="background: #ffc107; color: #212529; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;">A: ' + (summary.a || 0) + '</span>' +
-                    '<span style="background: #fd7e14; color: white; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;">AA: ' + (summary.aa || 0) + '</span>' +
-                    '<span style="background: #dc3545; color: white; padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 14px;">AAA: ' + (summary.aaa || 0) + '</span>' +
-                    '</div>' +
-                    '</div>' +
-                    '</div>' + pageDetailsHtml;
                 }
               } else {
-                scanResults.innerHTML = '<div class="notice notice-error"><p>' + (data.data || '<?php esc_js(__('Scan failed. Please try again.', 'meacodes-accessibility-tools')); ?>') + '</p></div>';
+                showError(data.data);
               }
             })
             .catch(error => {
-              scanResults.innerHTML = '<div class="notice notice-error"><p><?php esc_js(__('Scan failed. Please try again.', 'meacodes-accessibility-tools')); ?></p></div>';
+              showError();
             })
             .finally(() => {
               button.disabled = false;
@@ -361,7 +351,7 @@ function meaAccessibility_admin_thm() {
             </script>
         </div>
         <!-- Tab 2 - Features -->
-        <div class="meaAccessibility_tab-pane">
+        <div id="mea-panel-features" role="tabpanel" aria-labelledby="mea-tab-features" class="meaAccessibility_tab-pane">
           <h1><?php esc_html_e('Features', 'meacodes-accessibility-tools'); ?></h1>
           <p><?php esc_html_e('The Accessibility plugin provides a set of tools and features to create an easier and more inclusive user experience for users with various needs. You can enable or disable each of these features individually.', 'meacodes-accessibility-tools'); ?>
           <div class="meaAccessibility_table-column">
@@ -469,7 +459,7 @@ function meaAccessibility_admin_thm() {
           </div>
         </div>
         <!-- Tab 3 - Style -->
-        <div class="meaAccessibility_tab-pane">
+        <div id="mea-panel-style" role="tabpanel" aria-labelledby="mea-tab-style" class="meaAccessibility_tab-pane">
           <h1><?php esc_html_e('Style Settings', 'meacodes-accessibility-tools'); ?></h1>
           <p><?php  esc_html_e('Customize the plugins appearance to match your taste and needs using the style settings.', 'meacodes-accessibility-tools'); ?></p>
           <div class="meaAccessibility_table-column">
@@ -592,7 +582,7 @@ function meaAccessibility_admin_thm() {
         </div>
         
         <!-- Tab 4 - Scan -->
-        <div class="meaAccessibility_tab-pane">
+        <div id="mea-panel-scan" role="tabpanel" aria-labelledby="mea-tab-scan" class="meaAccessibility_tab-pane">
           <h1><?php esc_html_e('Accessibility Quick Scan', 'meacodes-accessibility-tools'); ?></h1>
           <p><?php esc_html_e('Scan your website for accessibility issues manually.', 'meacodes-accessibility-tools'); ?></p>
           
@@ -678,7 +668,12 @@ function meaAccessibility_admin_thm() {
                     echo '<div style="display: flex; flex-direction: column; gap: 1rem; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">';
                     echo '<div style="flex: 1;">';
                     echo '<h5 style="margin: 0 0 5px 0; color: #212529; font-size: 14px; font-weight: bold;">' . esc_html($page['title'] ?: 'Untitled') . '</h5>';
-                    echo '<a href="' . esc_url($page['url']) . '" target="_blank" style="color: #007cba; text-decoration: none; font-size: 12px;">' . esc_html($page['url']) . '</a>';
+                    $url = $page['url'];
+                    if (filter_var($url, FILTER_VALIDATE_URL) && in_array(strtolower((string) wp_parse_url($url, PHP_URL_SCHEME)), array('http', 'https'), true) && strpos($url, '\\') === false) {
+                      echo '<a href="' . esc_url($url, array('http', 'https')) . '" target="_blank" style="color: #007cba; text-decoration: none; font-size: 12px;">' . esc_html($url) . '</a>';
+                    } else {
+                      echo '<span style="color: #007cba; text-decoration: none; font-size: 12px;">' . esc_html($url) . '</span>';
+                    }
                     echo '</div>';
                     echo '<div style="display: flex; gap: 8px; margin-left: 15px;">';
                     if ($page['a'] > 0) echo '<span style="background: #ffc107; color: #212529; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: bold;">A: ' . esc_html($page['a']) . '</span>';
@@ -731,115 +726,47 @@ function meaAccessibility_admin_thm() {
           </p>
         </div>            
       </form>
+      <div id="mea-panel-discover" role="tabpanel" aria-labelledby="mea-tab-discover" tabindex="0" class="meaAccessibility_tab-pane">
+        <?php require __DIR__ . '/discover-v2.php'; ?>
+      </div>
     </div>
     <script>
       document.addEventListener('DOMContentLoaded', function () {
-        // Handle URL parameters and hash for tab switching
-        const urlParams = new URLSearchParams(window.location.search);
-        const tabParam = urlParams.get('tab');
-        const hash = window.location.hash;
-        
-        if (tabParam === 'scan' || hash === '#scan-results-display') {
-          // Switch to scan tab (4th tab, index 3)
-          const tabs = document.querySelectorAll('.meaAccessibility_nav-tab');
-          const tabContents = document.querySelectorAll('.meaAccessibility_tab-pane');
-          
-          if (tabs.length >= 4) {
-            // Remove active class from all tabs
-            tabs.forEach(tab => {
-              tab.classList.remove('meaAccessibility_nav-tab-active');
-            });
-            // Add active class to scan tab (4th tab)
-            tabs[3].classList.add('meaAccessibility_nav-tab-active');
-            
-            // Hide all tab panes using consistent method
-            tabContents.forEach(pane => {
-              pane.classList.remove('meaAccessibility_active');
-              pane.style.display = 'none';
-            });
-            // Show scan tab pane (4th pane) using consistent method
-            if (tabContents[3]) {
-              tabContents[3].classList.add('meaAccessibility_active');
-              tabContents[3].style.display = 'block';
-            }
-            
-            // Scroll to results after tab switch
-            setTimeout(function() {
-              const resultsElement = document.getElementById('scan-results-display');
-              if (resultsElement) {
-                resultsElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-            }, 100);
-          }
+        const tablist = document.getElementById('mea-tab-general').parentElement;
+        const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+        const form = document.getElementById('mea-panel-general').closest('form');
+
+        function selectTab(tab) {
+          tabs.forEach(function(item) {
+            const selected = item === tab;
+            item.classList.toggle('meaAccessibility_nav-tab-active', selected);
+            item.setAttribute('aria-selected', String(selected));
+            item.tabIndex = selected ? 0 : -1;
+            document.getElementById(item.getAttribute('aria-controls')).classList.toggle('meaAccessibility_active', selected);
+          });
+          form.hidden = tab.id === 'mea-tab-discover';
         }
-        
-        // Additional check for scan tab if coming from dashboard
-        if (window.location.search.includes('tab=scan') || window.location.hash === '#scan-results-display') {
-          // Force switch to scan tab
-          const tabs = document.querySelectorAll('.meaAccessibility_nav-tab');
-          const tabContents = document.querySelectorAll('.meaAccessibility_tab-pane');
-          
-          if (tabs.length >= 4) {
-            // Remove active class from all tabs
-            tabs.forEach(tab => {
-              tab.classList.remove('meaAccessibility_nav-tab-active');
-            });
-            // Add active class to scan tab (4th tab)
-            tabs[3].classList.add('meaAccessibility_nav-tab-active');
-            
-            // Hide all tab panes using consistent method
-            tabContents.forEach(pane => {
-              pane.classList.remove('meaAccessibility_active');
-              pane.style.display = 'none';
-            });
-            // Show scan tab pane (4th pane) using consistent method
-            if (tabContents[3]) {
-              tabContents[3].classList.add('meaAccessibility_active');
-              tabContents[3].style.display = 'block';
-            }
-            
-            // Scroll to results after tab switch
-            setTimeout(function() {
-              const resultsElement = document.getElementById('scan-results-display');
-              if (resultsElement) {
-                resultsElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }
-            }, 200);
-          }
-        }
-        
-        const tabs = document.querySelectorAll('.meaAccessibility_nav-tab');
-        const tabContents = document.querySelectorAll('.meaAccessibility_tab-pane');
-        
-        // Debug code removed for production
-        
-        tabs.forEach((tab, index) => {
-          tab.addEventListener('click', function (event) {
+
+        tabs.forEach(function(tab, index) {
+          tab.addEventListener('click', function() { selectTab(tab); });
+          tab.addEventListener('keydown', function(event) {
+            const rtl = getComputedStyle(tablist).direction === 'rtl';
+            const next = rtl ? -1 : 1;
+            const keys = {Home: 0, End: tabs.length - 1, ArrowRight: index + next, ArrowLeft: index - next,
+              ArrowDown: index + 1, ArrowUp: index - 1};
+            if (!Object.prototype.hasOwnProperty.call(keys, event.key)) return;
             event.preventDefault();
-            // Debug code removed for production
-            
-            // Remove active class from all tabs
-            tabs.forEach((t) => t.classList.remove('meaAccessibility_nav-tab-active'));
-            tab.classList.add('meaAccessibility_nav-tab-active');      
-            
-            // Hide all tab contents using consistent method
-            tabContents.forEach((content) => {
-              content.classList.remove('meaAccessibility_active');
-              content.style.display = 'none';
-            });
-            
-            // Show the selected tab content using consistent method
-            if (tabContents[index]) {
-              tabContents[index].classList.add('meaAccessibility_active');
-              tabContents[index].style.display = 'block';
-              // Debug code removed for production
-            } else {
-              // Debug code removed for production
-            }
+            const target = tabs[(keys[event.key] + tabs.length) % tabs.length];
+            selectTab(target);
+            target.focus();
           });
         });
+        if (new URLSearchParams(location.search).get('tab') === 'scan' || location.hash === '#scan-results-display') {
+          selectTab(document.getElementById('mea-tab-scan'));
+          document.getElementById('scan-results-display').scrollIntoView({block: 'start'});
+        }
       });
-      
+
       // Range slider value updates
       document.querySelectorAll('.meaAccessibility_range_slider').forEach(function(slider) {
         slider.addEventListener('input', function() {
@@ -854,8 +781,8 @@ function meaAccessibility_admin_thm() {
     </script>
   </div>
   <div class="meaAccessibility_admin-copyright">
-    <a href="https://www.meacodes.com" target="_blank"><img src="<?php echo esc_attr($meaAccessibility_admin_copyright); ?>"></a>
-    <p><a href="https://www.meacodes.com" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Meacodes Development Solutions', 'meacodes-accessibility-tools'); ?></a></p>
+    <a href="https://github.com/meacodes" target="_blank" rel="noopener noreferrer"><img alt="<?php esc_attr_e('Meacodes Development Solutions', 'meacodes-accessibility-tools'); ?>" src="<?php echo esc_attr($meaAccessibility_admin_copyright); ?>"></a>
+    <p><a href="https://github.com/meacodes" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Meacodes Development Solutions', 'meacodes-accessibility-tools'); ?></a></p>
   </div>
   <div class="meaAccessibility_plugin_version"><p><?php esc_html_e('Accessibility Tools Version: ', 'meacodes-accessibility-tools'); ?><?php echo esc_html(meaAccessibility_PLUGIN_VERSION); ?></p></div>
 <?php

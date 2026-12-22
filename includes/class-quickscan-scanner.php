@@ -108,14 +108,15 @@ class MeacodesQuickScan_Scanner {
                 }
             } catch (Exception $e) {
                 $results['failed_pages']++;
-                // Log error for debugging (removed in production)
+                // Keep summary data as plain text for the escaped HTML and JSON renderers.
+                $message = 'Error: ' . __('Scan failed to complete.', 'meacodes-accessibility-tools');
                 $results['page_details'][] = array(
                     'url' => $url,
-                    'title' => 'Error: ' . $e->getMessage(),
+                    'title' => $message,
                     'a' => 0,
                     'aa' => 0,
                     'aaa' => 0,
-                    'issues' => array('Error: ' . $e->getMessage())
+                    'issues' => array($message)
                 );
             }
             
@@ -302,11 +303,14 @@ class MeacodesQuickScan_Scanner {
      * Filter URLs to same domain only
      */
     private function filter_same_domain_urls($urls) {
-        $home_domain = parse_url(home_url(), PHP_URL_HOST);
+        $home_domain = wp_parse_url(home_url(), PHP_URL_HOST);
+        if ( ! is_string( $home_domain ) || '' === $home_domain ) {
+            return array();
+        }
         $filtered = array();
         
         foreach ($urls as $url) {
-            $url_domain = parse_url($url, PHP_URL_HOST);
+            $url_domain = wp_parse_url($url, PHP_URL_HOST);
             if ($url_domain === $home_domain) {
                 $filtered[] = $url;
             }

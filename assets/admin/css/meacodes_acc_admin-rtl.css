@@ -538,8 +538,3 @@ input:checked + .meaAccessibility_slider:before {
         margin-top: 10px;
     }
 }
-
-/* RTL Banner Styles */
-.meacodes-banner {
-    margin: 20px 0 20px 20px !important;
-}

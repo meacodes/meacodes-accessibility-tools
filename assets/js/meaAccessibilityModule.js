@@ -9,51 +9,113 @@ jQuery(document).ready(function(e) {
                         a.hasClass("meaAccessibility_fieldActive") && a.removeClass("meaAccessibility_fieldActive");
                     });
                 }
-                o.on("keydown", function(e) {
-                        27 === e.keyCode && o.hasClass("meaAccessibility_widgetOpen") && (o.removeClass("meaAccessibility_widgetOpen"), o.css("display", "none"), "custom" === n && o.addClass("meaAccessibility_widgetHidden"));
-                    }),
-                    e(".meaAccessibility_propertiesToggle", o).click(function() {
-                        o.toggleClass("meaAccessibility_widgetOpen"), "custom" === n && (o.hasClass("meaAccessibility_widgetOpen") ? o.removeClass("meaAccessibility_widgetHidden") : o.addClass("meaAccessibility_widgetHidden"));
-                    }),
-                    e(".meaAccessibility_closeWidget", o).click(function() {
-                        o.removeClass("meaAccessibility_widgetOpen");
-                        o.css("display", "none");
-                        "custom" === n && o.addClass("meaAccessibility_widgetHidden");
-                    }),
-                    e(".openmeaAcccessibilityWidget").click(function() {
-                        return o.toggleClass("meaAccessibility_widgetOpen"), "custom" === n && (o.hasClass("meaAccessibility_widgetOpen") ? o.removeClass("meaAccessibility_widgetHidden") : o.addClass("meaAccessibility_widgetHidden")), !1;
+                if (!o.length || o.data("meaAccessibilityInitialized")) return;
+                o.data("meaAccessibilityInitialized", true);
+                const primary = e("#meaAccessibility_externalToggle");
+                const launchers = primary.add(".openmeaAcccessibilityWidget");
+                const toggles = launchers.add(e(".meaAccessibility_propertiesToggle", o));
+                let opener;
+                const noticeLink = o.find("#gdprNoticeLink")[0];
+                const notice = o.find("#gdprNoticeModal")[0];
+                const noticeClose = o.find(".meaAccessibility_close")[0];
+
+                function setNoticeOpen(open, restoreFocus) {
+                    notice.style.display = open ? "block" : "none";
+                    noticeLink.classList.toggle("active", open);
+                    if (open) noticeClose.focus();
+                    else if (restoreFocus) noticeLink.focus();
+                }
+
+                if (noticeLink && notice && noticeClose) {
+                    noticeLink.addEventListener("click", function(event) {
+                        event.preventDefault();
+                        setNoticeOpen(true);
                     });
-                    
-                    // Handle external button click
-                    e("#meaAccessibility_externalToggle").click(function() {
-                        if (o.hasClass("meaAccessibility_widgetOpen")) {
-                            o.removeClass("meaAccessibility_widgetOpen");
-                            o.css("display", "none");
-                            "custom" === n && o.addClass("meaAccessibility_widgetHidden");
-                        } else {
-                            o.css("display", "block");
-                            o.addClass("meaAccessibility_widgetOpen");
-                            "custom" === n && o.removeClass("meaAccessibility_widgetHidden");
-                        }
-                        return false;
+                    noticeClose.addEventListener("click", function() {
+                        setNoticeOpen(false, true);
                     });
+                    notice.addEventListener("click", function(event) {
+                        if (event.target === notice) setNoticeOpen(false, true);
+                    });
+                }
+
+                function setOpen(open, control) {
+                    if (open) opener = o[0].contains(control) ? primary[0] : control;
+                    if (!open && noticeLink && notice && noticeClose) setNoticeOpen(false);
+                    o.toggleClass("meaAccessibility_widgetOpen", open).css("display", open ? "block" : "none");
+                    if ("custom" === n) o.toggleClass("meaAccessibility_widgetHidden", !open);
+                    toggles.attr("aria-expanded", String(open));
+                    if (open && e(control).is(".openmeaAcccessibilityWidget")) {
+                        o[0].focus();
+                    } else if (!open && (control === undefined || o[0].contains(control))) {
+                        const target = opener && document.contains(opener) ? opener : primary[0];
+                        if (target) target.focus();
+                    }
+                }
+
+                toggles.attr({"aria-controls": o[0].id, "aria-expanded": "false"}).on("click", function(event) {
+                    event.preventDefault();
+                    setOpen(!o.hasClass("meaAccessibility_widgetOpen"), this);
+                });
+                o.add(launchers).on("keydown", function(event) {
+                    if (event.key === "Escape" && o.hasClass("meaAccessibility_widgetOpen")) {
+                        event.preventDefault();
+                        setOpen(false);
+                    }
+                });
+                e(".meaAccessibility_closeWidget", o).on("click", function() {
+                    setOpen(false);
+                });
                 var d = localStorage.getItem("meaAcM__fontSize");
 
+                // Only background-image elements need inline overrides. Keep their original
+                // declarations so disabling the feature restores the page's CSS cascade.
+                const imageFilters = new Map();
+
                 function l(a) {
-                    a
-                        ?
-                        (e("body").addClass("meaAccessibility_grayscaleImg"),
-                            e("div, section, span, a").each(function() {
-                                "none" !== e(this).css("background-image") && e(this).css("filter", "grayscale(100%)");
-                            })) :
-                        (e("body").removeClass("meaAccessibility_grayscaleImg"),
-                            e("div, section, span, a").each(function() {
-                                "none" !== e(this).css("background-image") && e(this).css("filter", "initial");
-                            }));
+                    if (a) {
+                        e("div, section, span, a").each(function() {
+                            if (imageFilters.has(this) || e(this).css("background-image") === "none") return;
+                            const filter = getComputedStyle(this).filter;
+                            imageFilters.set(this, {
+                                value: this.style.getPropertyValue("filter"),
+                                priority: this.style.getPropertyPriority("filter")
+                            });
+                            this.style.setProperty("filter", (filter === "none" ? "" : filter + " ") + "grayscale(100%)", "important");
+                        });
+                        e("body").addClass("meaAccessibility_grayscaleImg");
+                    } else {
+                        e("body").removeClass("meaAccessibility_grayscaleImg");
+                        imageFilters.forEach(function(original, element) {
+                            if (original.value) {
+                                element.style.setProperty("filter", original.value, original.priority);
+                            } else {
+                                element.style.removeProperty("filter");
+                            }
+                        });
+                        imageFilters.clear();
+                    }
                 }
 
                 function m(a) {
                     a ? e("body").addClass("meaAccessibility_blackAndWhite") : e("body").removeClass("meaAccessibility_blackAndWhite");
+                }
+
+                function restoreImagePreferences() {
+                    if (localStorage.getItem("meaAcM__grayscaleImages") === "true") {
+                        e(".meaAcM__grayscaleImages").prop("checked", true);
+                        l(true);
+                    }
+                    if (localStorage.getItem("meaAcM__blackAndWhite") === "true") {
+                        e(".meaAcM__blackAndWhite").prop("checked", true);
+                        m(true);
+                    }
+                }
+
+                if (document.readyState === "complete") {
+                    restoreImagePreferences();
+                } else {
+                    e(window).one("load", restoreImagePreferences);
                 }
                 d && (e(".meaAcM__fontSize input[value='" + d + "']").prop("checked", !0), e("body").removeClass("meaAccessibility_fontSizeS meaAccessibility_fontSizeNormal meaAccessibility_fontSizeL meaAccessibility_fontSizeXL meaAccessibility_fontSizeXXL").addClass(d)),
                     e(".meaAcM__fontSize input[type=radio]").change(function() {
@@ -226,9 +288,6 @@ jQuery(document).ready(function(e) {
                                 localStorage.setItem("meaAcM__highlightLinks", e.toString());
                             })(n);
                     }),
-                    e(window).on("load", function() {
-                        "true" === localStorage.getItem("meaAcM__grayscaleImages") && (e(".meaAcM__grayscaleImages").prop("checked", !0), l(!0));
-                    }),
                     e(".meaAcM__grayscaleImages").change(function() {
                         var n = e(this).prop("checked");
                         s(),
@@ -238,9 +297,6 @@ jQuery(document).ready(function(e) {
                             (function(e) {
                                 localStorage.setItem("meaAcM__grayscaleImages", e.toString());
                             })(n);
-                    }),
-                    e(window).on("load", function() {
-                        "true" === localStorage.getItem("meaAcM__blackAndWhite") && (e(".meaAcM__blackAndWhite").prop("checked", !0), m(!0));
                     }),
                     e(".meaAcM__blackAndWhite").change(function() {
                         var n = e(this).prop("checked");
@@ -265,18 +321,7 @@ jQuery(document).ready(function(e) {
                                 "meaAccessibility_fontSizeS meaAccessibility_fontSizeL meaAccessibility_fontSizeXL meaAccessibility_fontSizeXXL meaAccessibility_dyslexic meaAccessibility_grayscale meaAccessibility_contrast meaAccessibility_negativ meaAccessibility_aUnderlined meaAccessibility_aHighlight meaAccessibility_grayscaleImg meaAccessibility_letterSpacing1 meaAccessibility_letterSpacing2 meaAccessibility_lineHeight1 meaAccessibility_lineHeight2 meaAccessibility_blackAndWhite"
                             ),
                             e("html").removeClass("meaAccessibility_grayscale meaAccessibility_contrast meaAccessibility_negativ"),
-                            e("div").each(function() {
-                                "grayscale(1)" == e(this).css("filter") && e(this).css("filter", "initial");
-                            }),
-                            e("section").each(function() {
-                                "grayscale(1)" == e(this).css("filter") && e(this).css("filter", "initial");
-                            }),
-                            e("span").each(function() {
-                                "grayscale(1)" == e(this).css("filter") && e(this).css("filter", "initial");
-                            }),
-                            e("a").each(function() {
-                                "grayscale(1)" == e(this).css("filter") && e(this).css("filter", "initial");
-                            }),
+                            l(false),
                             e(".meaAcM__fontSize", o).find("input[value='meaAccessibility_fontSizeNormal']").prop("checked", !0),
                             e(".meaAcM__lineSpacing", o).find("input[value='meaAccessibility_LineHeightNormal']").prop("checked", !0),
                             e(".meaAcM__letterSpacing", o).find("input[value='meaAccessibility_letterSpacingNormal']").prop("checked", !0),
@@ -290,33 +335,28 @@ jQuery(document).ready(function(e) {
                             e(".meaAcM__highlightLinks", o).prop("checked", !1),
                             e(".meaAcM__grayscaleImages", o).prop("checked", !1),
                             e(".meaAcM__blackAndWhite", o).prop("checked", !1),
-                            eraseCookie("meaAcM__fontSize"),
-                            eraseCookie("meaAcM__lineSpacing"),
-                            eraseCookie("meaAcM__letterSpacing"),
-                            eraseCookie("meaAcM__dyslexieFont"),
-                            eraseCookie("meaAcM__grayscale"),
-                            eraseCookie("meaAcM__contrast"),
-                            eraseCookie("meaAcM__negativ"),
-                            eraseCookie("meaAcM__underlinedLinks"),
-                            eraseCookie("meaAcM__highlightLinks"),
-                            eraseCookie("meaAcM__grayscaleImages"),
-                            eraseCookie("meaAcM__blackAndWhite"),
+                            // These are the legacy plugin's complete preference keys, also used by old cookies.
+                            [
+                                "meaAcM__fontSize", "meaAcM__lineSpacing", "meaAcM__letterSpacing",
+                                "meaAcM__dyslexieFont", "meaAcM__grayscale", "meaAcM__contrast",
+                                "meaAcM__negativ", "meaAcM__underlinedLinks", "meaAcM__highlightLinks",
+                                "meaAcM__grayscaleImages", "meaAcM__blackAndWhite"
+                            ].forEach(function(key) {
+                                eraseCookie(key);
+                                localStorage.removeItem(key);
+                            }),
                             "session" == a && sendSessionAjax(t, c, i, "eraseall", "data"),
                             s(),
-                            localStorage.clear(),
                             location.reload();
                     });
             };
         })(e),
         e(document).ready(function() {
-            window.innerHeight;
-            var a = meaParams.selectedPosition;
-            e(".meaCodesAccessibilityModule").removeClass("meaAccessibility_widgetBottomLeft meaAccessibility_widgetBottomRight meaAccessibility_widgetTopLeft meaAccessibility_widgetTopRight").addClass(a),
-                e(".meaCodesAccessibilityModule").hide(), // Start hidden
-                "function" == typeof e.fn.meaCodesAccessibilityModule &&
-                e(".openmeaAcccessibilityWidget").on("click", function() {
-                    e(".meaCodesAccessibilityModule").meaCodesAccessibilityModule("cookie", "0", "477", "4103"), e(".meaCodesAccessibilityModule").addClass("meaAccessibility_widgetOpen");
-                });
+            const widget = e(".meaCodesAccessibilityModule");
+            e("#meacodes_accessibility_module").prependTo("body");
+            widget.removeClass("meaAccessibility_widgetBottomLeft meaAccessibility_widgetBottomRight meaAccessibility_widgetTopLeft meaAccessibility_widgetTopRight")
+                .addClass(meaParams.selectedPosition)
+                .meaCodesAccessibilityModule("cookie", "0", "477", "4103");
         });
     }),
     jQuery(document).ready(function(e) {
@@ -331,38 +371,6 @@ jQuery(document).ready(function(e) {
                     e(".meaAccessibility_accessibility-text").hide(), e(".meaAccessibility_GDPR_btn").hide(), e(".meaAccessibility_properties").removeClass("fade-in");
                 }));
     }),
-    document.addEventListener("DOMContentLoaded", function() {
-        // Check if gdprNoticeLink element exists before adding event listeners
-        const gdprNoticeLink = document.getElementById("gdprNoticeLink");
-        const gdprNoticeModal = document.getElementById("gdprNoticeModal");
-        const closeModalButton = document.querySelector(".meaAccessibility_close");
-        const modalContent = document.querySelector(".meaAccessibility_modal-content");
-    
-        if (gdprNoticeLink && gdprNoticeModal && closeModalButton && modalContent) {
-            // Open modal and add 'active' class to gdprNoticeLink
-            gdprNoticeLink.addEventListener("click", function() {
-                gdprNoticeModal.style.display = "block";
-                gdprNoticeLink.classList.add("active");
-            });
-    
-            // Close modal and remove 'active' class from gdprNoticeLink
-            closeModalButton.addEventListener("click", function() {
-                gdprNoticeModal.style.display = "none";
-                gdprNoticeLink.classList.remove("active");
-            });
-    
-            // Close modal if clicking outside modal content
-            gdprNoticeModal.addEventListener("click", function() {
-                gdprNoticeModal.style.display = "none";
-                gdprNoticeLink.classList.remove("active");
-            });
-    
-            // Prevent click events inside modal content from closing modal
-            modalContent.addEventListener("click", function(e) {
-                e.stopPropagation();
-            });
-        }
-    }),    
     jQuery(document).ready(function(e) {
         e(document).on("mousemove", function(a) {
             var t = a.clientY;

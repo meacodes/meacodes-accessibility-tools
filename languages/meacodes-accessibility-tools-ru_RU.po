@@ -2,178 +2,144 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Meacodes Accessibility Tools 1.2.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
-"POT-Creation-Date: 2025-10-23T14:20:40+00:00\n"
-"PO-Revision-Date: 2025-10-23 18:26+0330\n"
+"Project-Id-Version: Meacodes Accessibility Tools 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meacodes-accessibility-tools\n"
+"POT-Creation-Date: 2026-12-22 19:56+0000\n"
+"PO-Revision-Date: 2026-12-22 19:56+0000\n"
 "Last-Translator: \n"
 "Language-Team: meacodes <info@meacodes.com>\n"
-"Language: ru\n"
+"Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Babel\n"
 "X-Domain: meacodes-accessibility-tools\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #. Plugin Name of the plugin
-#: meacodes-accessibility-tools.php meacodes-accessibility-tools.php:81
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:100
+#: includes/class-quickscan-admin.php:205
+#: meacodes-accessibility-tools.php:82
 msgid "Meacodes Accessibility Tools"
-msgstr "Инструменты доступности Meacodes"
+msgstr "Meacodes Accessibility Tools"
 
 #. Plugin URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com/accessibility"
-msgstr "https://www.meacodes.com/accessibility"
+msgid "https://github.com/meacodes/meacodes-accessibility-tools"
+msgstr "https://github.com/meacodes/meacodes-accessibility-tools"
 
 #. Description of the plugin
 #: meacodes-accessibility-tools.php
-msgid ""
-"This is an accessibility tools for people with disabilities to use the web "
-"easily."
-msgstr ""
-"Это инструменты доступности для людей с ограниченными возможностями, чтобы "
-"легко использовать веб."
+msgid "Give visitors controls for text, contrast, links and reading aids."
+msgstr "Предоставьте посетителям настройки текста, контраста и ссылок, а также средства для чтения."
 
 #. Author of the plugin
-#: meacodes-accessibility-tools.php assets/admin/admin-theme.php:858
+#: meacodes-accessibility-tools.php
+#: assets/admin/admin-theme.php:784
+#: assets/admin/admin-theme.php:785
 msgid "Meacodes Development Solutions"
 msgstr "Meacodes Development Solutions"
 
 #. Author URI of the plugin
 #: meacodes-accessibility-tools.php
-msgid "https://www.meacodes.com"
-msgstr "https://www.meacodes.com"
+msgid "https://github.com/meacodes"
+msgstr "https://github.com/meacodes"
 
-#: assets/admin/admin-theme.php:91
+#: assets/admin/admin-theme.php:95
 msgid "jQuery is not loaded!"
 msgstr "jQuery не загружен!"
 
-#: assets/admin/admin-theme.php:97
+#: assets/admin/admin-theme.php:101
 msgid "General"
 msgstr "Общие"
 
-#: assets/admin/admin-theme.php:98 assets/admin/admin-theme.php:365
+#: assets/admin/admin-theme.php:102
+#: assets/admin/admin-theme.php:355
 msgid "Features"
 msgstr "Функции"
 
-#: assets/admin/admin-theme.php:99
+#: assets/admin/admin-theme.php:103
 msgid "Style"
 msgstr "Стиль"
 
-#: assets/admin/admin-theme.php:100
+#: assets/admin/admin-theme.php:104
 msgid "Scan"
 msgstr "Сканирование"
 
-#: assets/admin/admin-theme.php:108
-msgid "Attention"
-msgstr "Внимание"
+#: assets/admin/admin-theme.php:105
+msgid "Discover v2.0"
+msgstr "Знакомство с версией 2.0"
 
-#: assets/admin/admin-theme.php:109
-msgid ""
-"We updated the plugin button logic to enable more customization. If after "
-"updating it does not work on your site, this is likely a cache issue. Please "
-"clear your server and browser cache, then refresh the page."
-msgstr ""
-"Мы обновили логику кнопки плагина для включения большего количества "
-"настроек. Если после обновления он не работает на вашем сайте, это, "
-"вероятно, проблема с кешем. Пожалуйста, очистите кеш сервера и браузера, "
-"затем обновите страницу."
-
-#: assets/admin/admin-theme.php:111
-msgid "Close notice"
-msgstr "Закрыть уведомление"
-
-#: assets/admin/admin-theme.php:120
+#: assets/admin/admin-theme.php:112
 msgid "General Settings"
 msgstr "Общие настройки"
 
-#: assets/admin/admin-theme.php:127
+#: assets/admin/admin-theme.php:119
 msgid "Enable or Disable Meacodes Accessibility Tools:"
 msgstr "Включить или отключить инструменты доступности Meacodes:"
 
-#: assets/admin/admin-theme.php:136
+#: assets/admin/admin-theme.php:128
 msgid "Plugin Name:"
 msgstr "Название плагина:"
 
-#: assets/admin/admin-theme.php:138 assets/Themes/Default_blue/theme.php:3
-#: assets/Themes/Default_blue/theme.php:18
-#: assets/Themes/Default_blue/theme.php:23
+#: assets/admin/admin-theme.php:130
+#: assets/Themes/Default_blue/theme.php:7
+#: assets/Themes/Default_blue/theme.php:22
+#: assets/Themes/Default_blue/theme.php:27
 msgid "Accessibility"
 msgstr "Доступность"
 
-#: assets/admin/admin-theme.php:140
-msgid ""
-"This means that the plugin name is a default and automatic translation of "
-"the word Accessibility."
-msgstr ""
-"Это означает, что название плагина является переводом по умолчанию и "
-"автоматическим слова Доступность."
+#: assets/admin/admin-theme.php:132
+msgid "This means that the plugin name is a default and automatic translation of the word Accessibility."
+msgstr "Это означает, что название плагина является переводом по умолчанию и автоматическим слова Доступность."
 
-#: assets/admin/admin-theme.php:143
-msgid ""
-"This name will be displayed opposite the plugin icon in the header section "
-"when the accessibility plugin is opened by the user on your website."
-msgstr ""
-"Это имя будет отображаться напротив иконки плагина в разделе заголовка когда "
-"пользователь откроет плагин доступности на вашем веб-сайте."
+#: assets/admin/admin-theme.php:135
+msgid "This name will be displayed opposite the plugin icon in the header section when the accessibility plugin is opened by the user on your website."
+msgstr "Это имя будет отображаться напротив иконки плагина в разделе заголовка когда пользователь откроет плагин доступности на вашем веб-сайте."
 
-#: assets/admin/admin-theme.php:145
-msgid ""
-"If you do not want any text to be displayed in that section, Clear default "
-"name and save changes."
-msgstr ""
-"Если вы не хотите отображать какой-либо текст в этом разделе, очистите имя "
-"по умолчанию и сохраните изменения."
+#: assets/admin/admin-theme.php:137
+msgid "If you do not want any text to be displayed in that section, Clear default name and save changes."
+msgstr "Если вы не хотите отображать какой-либо текст в этом разделе, очистите имя по умолчанию и сохраните изменения."
 
-#: assets/admin/admin-theme.php:146
-msgid ""
-"If your site is multilingual (using Polylang), keep in mind that if you "
-"change this name, the name you choose will be displayed without translation "
-"and fixed in all languages unless you rebuild the plugins language file with "
-"Polylang and enter the translation of the chosen name. Also, if you want the "
-"chosen name to revert to the default name and be displayed translated in any "
-"language, reset settings once."
-msgstr ""
-"Если ваш сайт многоязычный (используя Polylang), имейте в виду, что если вы "
-"измените это имя, выбранное вами имя будет отображаться без перевода и "
-"зафиксировано на всех языках, если вы не пересоберете языковой файл плагинов "
-"с Polylang и не введете перевод выбранного имени. Также, если вы хотите, "
-"чтобы выбранное имя вернулось к имени по умолчанию и отображалось "
-"переведенным на любом языке, сбросьте настройки один раз."
+#: assets/admin/admin-theme.php:138
+msgid "If your site is multilingual (using Polylang), keep in mind that if you change this name, the name you choose will be displayed without translation and fixed in all languages unless you rebuild the plugins language file with Polylang and enter the translation of the chosen name. Also, if you want the chosen name to revert to the default name and be displayed translated in any language, reset settings once."
+msgstr "Если ваш сайт многоязычный (используя Polylang), имейте в виду, что если вы измените это имя, выбранное вами имя будет отображаться без перевода и зафиксировано на всех языках, если вы не пересоберете языковой файл плагинов с Polylang и не введете перевод выбранного имени. Также, если вы хотите, чтобы выбранное имя вернулось к имени по умолчанию и отображалось переведенным на любом языке, сбросьте настройки один раз."
 
-#: assets/admin/admin-theme.php:152
+#: assets/admin/admin-theme.php:144
 msgid "Enable or Disable GDPR Notice:"
 msgstr "Включить или отключить уведомление GDPR:"
 
-#: assets/admin/admin-theme.php:161
+#: assets/admin/admin-theme.php:153
 msgid "Developed by label:"
 msgstr "Метка Разработано:"
 
-#: assets/admin/admin-theme.php:164
+#: assets/admin/admin-theme.php:156
 msgid "Enable \"Developed by\" label"
 msgstr "Включить метку \"Разработано\""
 
-#: assets/admin/admin-theme.php:165
-msgid ""
-"Please turn the Developed by label on to support us and help the project "
-"move forward. "
-msgstr ""
-"Пожалуйста, включите метку \"Разработано\" чтобы поддержать нас и помочь "
-"проекту двигаться вперед. "
+#: assets/admin/admin-theme.php:157
+msgid "Please turn the Developed by label on to support us and help the project move forward. "
+msgstr "Пожалуйста, включите метку \"Разработано\" чтобы поддержать нас и помочь проекту двигаться вперед. "
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "You can also buy us a coffee on the"
 msgstr "Вы также можете купить нам кофе на"
 
-#: assets/admin/admin-theme.php:166
+#: assets/admin/admin-theme.php:158
 msgid "Donation page."
 msgstr "Cтранице пожертвований."
 
-#: assets/admin/admin-theme.php:167
+#: assets/admin/admin-theme.php:159
 msgid "Thanks for your supports. "
 msgstr "Спасибо за вашу поддержку. "
 
-#: assets/admin/admin-theme.php:229
+#: assets/admin/admin-theme.php:214
+#: includes/class-quickscan-admin.php:340
+msgid "Scan failed. Please try again."
+msgstr "Сканирование не удалось. Попробуйте еще раз."
+
+#: assets/admin/admin-theme.php:234
 msgid "scanning please wait..."
 msgstr "cканирование, пожалуйста, подождите…"
 
@@ -181,540 +147,762 @@ msgstr "cканирование, пожалуйста, подождите…"
 msgid "Just now"
 msgstr "Только что"
 
-#: assets/admin/admin-theme.php:285 assets/admin/admin-theme.php:672
-msgid "Pages with Issues"
-msgstr "Страницы с проблемами"
-
-#: assets/admin/admin-theme.php:304 assets/admin/admin-theme.php:692
-msgid "Issues Found:"
-msgstr "Найденные проблемы:"
-
-#: assets/admin/admin-theme.php:321 assets/admin/admin-theme.php:635
+#: assets/admin/admin-theme.php:280
+#: assets/admin/admin-theme.php:625
 msgid "Scan Results"
 msgstr "Результаты сканирования"
 
-#: assets/admin/admin-theme.php:322 includes/class-quickscan-admin.php:159
+#: assets/admin/admin-theme.php:281
+#: includes/class-quickscan-admin.php:122
 msgid "Completed"
 msgstr "Завершено"
 
-#: assets/admin/admin-theme.php:326 assets/admin/admin-theme.php:640
-#: includes/class-quickscan-admin.php:164
+#: assets/admin/admin-theme.php:284
+#: assets/admin/admin-theme.php:630
+#: includes/class-quickscan-admin.php:127
 msgid "Last Scan"
 msgstr "Последнее сканирование"
 
-#: assets/admin/admin-theme.php:330 assets/admin/admin-theme.php:646
-#: includes/class-quickscan-admin.php:176
+#: assets/admin/admin-theme.php:287
+#: assets/admin/admin-theme.php:636
+#: includes/class-quickscan-admin.php:139
 msgid "Pages Scanned"
 msgstr "Отсканированные страницы"
 
-#: assets/admin/admin-theme.php:331 includes/class-quickscan-admin.php:177
+#: assets/admin/admin-theme.php:288
+#: includes/class-quickscan-admin.php:140
 msgid "pages"
 msgstr "страницы"
 
-#: assets/admin/admin-theme.php:335 assets/admin/admin-theme.php:652
-#: includes/class-quickscan-admin.php:183
+#: assets/admin/admin-theme.php:290
+#: assets/admin/admin-theme.php:642
+#: includes/class-quickscan-admin.php:146
 msgid "Accessibility Issues Found"
 msgstr "Найдены проблемы доступности"
 
-#: assets/admin/admin-theme.php:345 assets/admin/admin-theme.php:349
-#: includes/class-quickscan-admin.php:363
-msgid "Scan failed. Please try again."
-msgstr "Сканирование не удалось. Попробуйте еще раз."
+#: assets/admin/admin-theme.php:302
+#: assets/admin/admin-theme.php:662
+msgid "Pages with Issues"
+msgstr "Страницы с проблемами"
 
-#: assets/admin/admin-theme.php:366
-msgid ""
-"The Accessibility plugin provides a set of tools and features to create an "
-"easier and more inclusive user experience for users with various needs. You "
-"can enable or disable each of these features individually."
-msgstr ""
-"Плагин доступности предоставляет набор инструментов и функций для создания "
-"более простого и инклюзивного пользовательского опыта для пользователей с "
-"различными потребностями. Вы можете включать или отключать каждую из этих "
-"функций индивидуально."
+#: assets/admin/admin-theme.php:327
+#: assets/admin/admin-theme.php:687
+msgid "Issues Found:"
+msgstr "Найденные проблемы:"
 
-#: assets/admin/admin-theme.php:370
+#: assets/admin/admin-theme.php:356
+msgid "The Accessibility plugin provides a set of tools and features to create an easier and more inclusive user experience for users with various needs. You can enable or disable each of these features individually."
+msgstr "Плагин доступности предоставляет набор инструментов и функций для создания более простого и инклюзивного пользовательского опыта для пользователей с различными потребностями. Вы можете включать или отключать каждую из этих функций индивидуально."
+
+#: assets/admin/admin-theme.php:360
 msgid "Font Size Feature:"
 msgstr "Функция размера шрифта:"
 
-#: assets/admin/admin-theme.php:379
+#: assets/admin/admin-theme.php:369
 msgid "Line Height Feature:"
 msgstr "Функция высоты строки:"
 
-#: assets/admin/admin-theme.php:388
+#: assets/admin/admin-theme.php:378
 msgid "Letter Spacing Feature:"
 msgstr "Функция межбуквенного интервала:"
 
-#: assets/admin/admin-theme.php:397
+#: assets/admin/admin-theme.php:387
 msgid "Dyslexia Mask Feature:"
 msgstr "Функция маски дислексии:"
 
-#: assets/admin/admin-theme.php:406
+#: assets/admin/admin-theme.php:396
 msgid "Grayscale Page Feature:"
 msgstr "Функция серой страницы:"
 
-#: assets/admin/admin-theme.php:415
+#: assets/admin/admin-theme.php:405
 msgid "Contrast Feature:"
 msgstr "Функция контраста:"
 
-#: assets/admin/admin-theme.php:424
+#: assets/admin/admin-theme.php:414
 msgid "Negative Feature:"
 msgstr "Функция негатива:"
 
-#: assets/admin/admin-theme.php:433
+#: assets/admin/admin-theme.php:423
 msgid "Underlined Links Feature:"
 msgstr "Функция подчеркнутых ссылок:"
 
-#: assets/admin/admin-theme.php:442
+#: assets/admin/admin-theme.php:432
 msgid "Highlight Links Feature:"
 msgstr "Функция выделения ссылок:"
 
-#: assets/admin/admin-theme.php:451
+#: assets/admin/admin-theme.php:441
 msgid "Grayscale Images Feature:"
 msgstr "Функция серых изображений:"
 
-#: assets/admin/admin-theme.php:460
+#: assets/admin/admin-theme.php:450
 msgid "Black and white Feature:"
 msgstr "Функция черно-белого:"
 
-#: assets/admin/admin-theme.php:473
+#: assets/admin/admin-theme.php:463
 msgid "Style Settings"
 msgstr "Настройки стиля"
 
-#: assets/admin/admin-theme.php:474
-msgid ""
-"Customize the plugins appearance to match your taste and needs using the "
-"style settings."
-msgstr ""
-"Настройте внешний вид плагина в соответствии с вашими вкусами и "
-"потребностями, используя настройки стиля."
+#: assets/admin/admin-theme.php:464
+msgid "Customize the plugins appearance to match your taste and needs using the style settings."
+msgstr "Настройте внешний вид плагина в соответствии с вашими вкусами и потребностями, используя настройки стиля."
 
-#: assets/admin/admin-theme.php:478
+#: assets/admin/admin-theme.php:468
 msgid "Plugin Button Size:"
 msgstr "Размер кнопки плагина:"
 
-#: assets/admin/admin-theme.php:485
+#: assets/admin/admin-theme.php:475
 msgid "Plugin Button Border Radius:"
 msgstr "Радиус границы кнопки плагина:"
 
-#: assets/admin/admin-theme.php:492
+#: assets/admin/admin-theme.php:482
 msgid "Plugin Button Margin:"
 msgstr "Отступ кнопки плагина:"
 
-#: assets/admin/admin-theme.php:499
+#: assets/admin/admin-theme.php:489
 msgid "Plugin Button Icon Size:"
 msgstr "Размер иконки кнопки плагина:"
 
-#: assets/admin/admin-theme.php:506
+#: assets/admin/admin-theme.php:496
 msgid "Positionable by User:"
 msgstr "Позиционируемый пользователем:"
 
-#: assets/admin/admin-theme.php:514
-msgid ""
-"Enabling this option allows users to freely move the accessibility plugin "
-"around the page on desktop devices. Please note that this feature is not "
-"available on mobile devices."
-msgstr ""
-"Включение этой опции позволяет пользователям свободно перемещать плагин "
-"доступности по странице на настольных устройствах. Обратите внимание, что "
-"эта функция недоступна на мобильных устройствах."
+#: assets/admin/admin-theme.php:504
+msgid "Enabling this option allows users to freely move the accessibility plugin around the page on desktop devices. Please note that this feature is not available on mobile devices."
+msgstr "Включение этой опции позволяет пользователям свободно перемещать плагин доступности по странице на настольных устройствах. Обратите внимание, что эта функция недоступна на мобильных устройствах."
 
-#: assets/admin/admin-theme.php:518
+#: assets/admin/admin-theme.php:508
 msgid "Plugin Position:"
 msgstr "Позиция плагина:"
 
-#: assets/admin/admin-theme.php:523
+#: assets/admin/admin-theme.php:513
 msgid "Bottom Left Corner"
 msgstr "Левый нижний угол"
 
-#: assets/admin/admin-theme.php:524
+#: assets/admin/admin-theme.php:514
 msgid "Bottom Right Corner"
 msgstr "Правый нижний угол"
 
-#: assets/admin/admin-theme.php:525
+#: assets/admin/admin-theme.php:515
 msgid "Top Left Corner"
 msgstr "Левый верхний угол"
 
-#: assets/admin/admin-theme.php:526
+#: assets/admin/admin-theme.php:516
 msgid "Top Right Corner"
 msgstr "Правый верхний угол"
 
-#: assets/admin/admin-theme.php:542
+#: assets/admin/admin-theme.php:532
 msgid "Background Color: "
 msgstr "Цвет фона: "
 
-#: assets/admin/admin-theme.php:545
+#: assets/admin/admin-theme.php:535
 msgid "Background color of plugin and logo border."
 msgstr "Цвет фона плагина и границы логотипа."
 
-#: assets/admin/admin-theme.php:549
+#: assets/admin/admin-theme.php:539
 msgid "Labels Color: "
 msgstr "Цвет меток: "
 
-#: assets/admin/admin-theme.php:552
+#: assets/admin/admin-theme.php:542
 msgid "Color of the labels or name of each feature and Plugin name to."
 msgstr "Цвет меток или названий каждой функции и названия плагина."
 
-#: assets/admin/admin-theme.php:556
+#: assets/admin/admin-theme.php:546
 msgid "Divider Line Color: "
 msgstr "Цвет разделительной линии: "
 
-#: assets/admin/admin-theme.php:559
+#: assets/admin/admin-theme.php:549
 msgid "Color of plugin header & features section divider."
 msgstr "Цвет разделителя заголовка плагина и раздела функций."
 
-#: assets/admin/admin-theme.php:563
+#: assets/admin/admin-theme.php:553
 msgid "Plugin button Color: "
 msgstr "Цвет кнопки плагина: "
 
-#: assets/admin/admin-theme.php:566
+#: assets/admin/admin-theme.php:556
 msgid "Color Scheme for Plugin Logo."
 msgstr "Цветовая схема для логотипа плагина."
 
-#: assets/admin/admin-theme.php:570
+#: assets/admin/admin-theme.php:560
 msgid "Accent Color: "
 msgstr "Акцентный цвет: "
 
-#: assets/admin/admin-theme.php:574
+#: assets/admin/admin-theme.php:564
 msgid "Color scheme for:"
 msgstr "Цветовая схема для:"
 
-#: assets/admin/admin-theme.php:576
+#: assets/admin/admin-theme.php:566
 msgid "Active features and their toggle buttons on hover."
 msgstr "Активные функции и их переключатели при наведении."
 
-#: assets/admin/admin-theme.php:577
+#: assets/admin/admin-theme.php:567
 msgid "Dyslexia reading mask bars"
 msgstr "Полосы маски чтения при дислексии"
 
-#: assets/admin/admin-theme.php:583
+#: assets/admin/admin-theme.php:573
 msgid "‌Buttons Color (Reset/Close):"
 msgstr "Цвет кнопок (Сброс/Закрыть):"
 
-#: assets/admin/admin-theme.php:587
+#: assets/admin/admin-theme.php:577
 msgid "Buttons Hover Color (Reset/Close): "
 msgstr "Цвет кнопок при наведении (Сброс/Закрыть): "
 
-#: assets/admin/admin-theme.php:596 includes/class-quickscan-admin.php:56
-#: includes/class-quickscan-admin.php:57 includes/class-quickscan-admin.php:99
-#: includes/class-quickscan-admin.php:158
+#: assets/admin/admin-theme.php:586
+#: includes/class-quickscan-admin.php:62
+#: includes/class-quickscan-admin.php:121
 msgid "Accessibility Quick Scan"
 msgstr "Быстрое сканирование доступности"
 
-#: assets/admin/admin-theme.php:597
+#: assets/admin/admin-theme.php:587
 msgid "Scan your website for accessibility issues manually."
 msgstr "Вручную просканируйте ваш веб-сайт на предмет проблем с доступностью."
 
-#: assets/admin/admin-theme.php:600
+#: assets/admin/admin-theme.php:590
 msgid "Manual Accessibility Scan"
 msgstr "Ручное сканирование доступности"
 
-#: assets/admin/admin-theme.php:602
-msgid ""
-"Click the button below to scan your website for accessibility issues. This "
-"will check your pages for common accessibility problems."
-msgstr ""
-"Нажмите кнопку ниже, чтобы просканировать ваш веб-сайт на предмет проблем с "
-"доступностью. Это проверит ваши страницы на наличие распространенных проблем "
-"с доступностью."
+#: assets/admin/admin-theme.php:592
+msgid "Click the button below to scan your website for accessibility issues. This will check your pages for common accessibility problems."
+msgstr "Нажмите кнопку ниже, чтобы просканировать ваш веб-сайт на предмет проблем с доступностью. Это проверит ваши страницы на наличие распространенных проблем с доступностью."
 
-#: assets/admin/admin-theme.php:607
+#: assets/admin/admin-theme.php:597
 msgid "Maximum Pages to Scan:"
 msgstr "Максимальное количество страниц для сканирования:"
 
-#: assets/admin/admin-theme.php:611
+#: assets/admin/admin-theme.php:601
 msgid "(1-35 pages)"
 msgstr "(1-35 страниц)"
 
-#: assets/admin/admin-theme.php:616
+#: assets/admin/admin-theme.php:606
 msgid "Run Accessibility Scan Now"
 msgstr "Запустить сканирование доступности сейчас"
 
-#: assets/admin/admin-theme.php:624
+#: assets/admin/admin-theme.php:614
 msgid "Last Scan Results"
 msgstr "Результаты последнего сканирования"
 
-#: assets/admin/admin-theme.php:721
+#: assets/admin/admin-theme.php:716
 msgid "Save Changes"
 msgstr "Сохранить изменения"
 
-#: assets/admin/admin-theme.php:726
+#: assets/admin/admin-theme.php:721
 msgid "Reset Settings"
 msgstr "Сбросить настройки"
 
-#: assets/admin/admin-theme.php:730
-msgid ""
-"Save Changes will save all settings across all tabs. Reset Settings will "
-"restore all options to their default values."
-msgstr ""
-"Сохранить изменения сохранит все настройки во всех вкладках. Сбросить "
-"настройки восстановит все параметры к их значениям по умолчанию."
+#: assets/admin/admin-theme.php:725
+msgid "Save Changes will save all settings across all tabs. Reset Settings will restore all options to their default values."
+msgstr "Сохранить изменения сохранит все настройки во всех вкладках. Сбросить настройки восстановит все параметры к их значениям по умолчанию."
 
-#: assets/admin/admin-theme.php:860
+#: assets/admin/admin-theme.php:787
 msgid "Accessibility Tools Version: "
 msgstr "Версия инструментов доступности: "
 
-#: assets/Themes/Default_blue/theme.php:17
-msgid "Open/Close Accessibility Options"
-msgstr "Открыть/Закрыть опции доступности"
+#: assets/admin/discover-v2.php:25
+msgid "MEACODES ACCESSIBILITY TOOLS"
+msgstr "MEACODES ACCESSIBILITY TOOLS"
 
-#: assets/Themes/Default_blue/theme.php:22
-msgid "Drag and move the accessibility box"
-msgstr "Перетащите и переместите блок доступности"
+#: assets/admin/discover-v2.php:26
+msgid "Accessibility. Reimagined."
+msgstr "Новый взгляд на доступность."
 
-#: assets/Themes/Default_blue/theme.php:26
-msgid "Click to read GDPR Notice"
-msgstr "Нажмите, чтобы прочитать уведомление GDPR"
+#: assets/admin/discover-v2.php:27
+msgid "Discover the next generation of Meacodes."
+msgstr "Познакомьтесь с новым поколением Meacodes."
 
-#: assets/Themes/Default_blue/theme.php:37
-msgid "Font Size"
-msgstr "Размер шрифта"
+#: assets/admin/discover-v2.php:28
+msgid "Version 2.0 brings navigation, personalization and a broader accessibility toolkit together in a redesigned, modular toolbar."
+msgstr "Версия 2.0 объединяет навигацию, персонализацию и расширенный набор специальных возможностей в обновлённой модульной панели."
 
-#: assets/Themes/Default_blue/theme.php:42
-msgid "‌Normal"
-msgstr "Обычный"
+#: assets/admin/discover-v2.php:29
+msgid "In Development"
+msgstr "В разработке"
 
-#: assets/Themes/Default_blue/theme.php:54
-msgid "Line Height"
-msgstr "Высота строки"
+#: assets/admin/discover-v2.php:31
+msgid "Redesigned accessibility toolbar"
+msgstr "Обновлённая панель специальных возможностей"
 
-#: assets/Themes/Default_blue/theme.php:57
-#: assets/Themes/Default_blue/theme.php:70
-msgid "Normal"
-msgstr "Обычный"
+#: assets/admin/discover-v2.php:33
+msgid "A smarter way to navigate"
+msgstr "Удобная навигация"
 
-#: assets/Themes/Default_blue/theme.php:67
-msgid "Letter Spacing"
-msgstr "Межбуквенный интервал"
+#: assets/admin/discover-v2.php:36
+msgid "Content search in the redesigned toolbar"
+msgstr "Поиск по содержимому в обновлённой панели"
 
-#: assets/Themes/Default_blue/theme.php:82
-msgid "Dyslexia Mask"
-msgstr "Маска дислексии"
+#: assets/admin/discover-v2.php:37
+msgid "Content Search"
+msgstr "Поиск по содержимому"
 
-#: assets/Themes/Default_blue/theme.php:90
-msgid "Grayscale Page"
-msgstr "Серая страница"
+#: assets/admin/discover-v2.php:37
+msgid "Find relevant content within a website more easily."
+msgstr "Находите нужные материалы на сайте быстрее."
 
-#: assets/Themes/Default_blue/theme.php:98
-msgid "Contrast"
-msgstr "Контраст"
+#: assets/admin/discover-v2.php:40
+msgid "Page structure navigation"
+msgstr "Навигация по структуре страницы"
 
-#: assets/Themes/Default_blue/theme.php:106
-msgid "Negative"
-msgstr "Негатив"
+#: assets/admin/discover-v2.php:41
+#: assets/admin/discover-v2.php:110
+msgid "Page Structure"
+msgstr "Структура страницы"
 
-#: assets/Themes/Default_blue/theme.php:114
+#: assets/admin/discover-v2.php:41
+msgid "Explore the structure of a page and move between its sections."
+msgstr "Изучайте структуру страницы и переходите между её разделами."
+
+#: assets/admin/discover-v2.php:44
+msgid "Keyboard navigation helper"
+msgstr "Помощник по навигации с клавиатуры"
+
+#: assets/admin/discover-v2.php:45
+#: assets/admin/discover-v2.php:109
+msgid "Keyboard Navigation Helper"
+msgstr "Помощник по навигации с клавиатуры"
+
+#: assets/admin/discover-v2.php:45
+msgid "Get help moving through a page with the keyboard."
+msgstr "Получайте подсказки по перемещению по странице с помощью клавиатуры."
+
+#: assets/admin/discover-v2.php:48
+msgid "Integrated screen reader controls"
+msgstr "Встроенные элементы управления экранным диктором"
+
+#: assets/admin/discover-v2.php:49
+#: assets/admin/discover-v2.php:113
+msgid "Screen Reader"
+msgstr "Экранный диктор"
+
+#: assets/admin/discover-v2.php:49
+msgid "Listen to page content with integrated screen-reading tools."
+msgstr "Слушайте содержимое страницы с помощью встроенных средств озвучивания."
+
+#: assets/admin/discover-v2.php:53
+msgid "Personalized for every user"
+msgstr "Настройки для каждого пользователя"
+
+#: assets/admin/discover-v2.php:56
+msgid "Accessibility profile selection"
+msgstr "Выбор профиля специальных возможностей"
+
+#: assets/admin/discover-v2.php:57
+#: assets/admin/discover-v2.php:116
+msgid "Accessibility Profiles"
+msgstr "Профили специальных возможностей"
+
+#: assets/admin/discover-v2.php:57
+msgid "Personalize the accessibility experience with a configuration that suits you."
+msgstr "Выберите настройки специальных возможностей с учётом своих потребностей."
+
+#: assets/admin/discover-v2.php:60
+msgid "The Attention Drawer interface"
+msgstr "Интерфейс панели концентрации"
+
+#: assets/admin/discover-v2.php:61
+#: assets/admin/discover-v2.php:117
+msgid "Attention Drawer"
+msgstr "Панель концентрации"
+
+#: assets/admin/discover-v2.php:61
+msgid "Explore a dedicated space for attention-related tools."
+msgstr "Откройте раздел с инструментами, помогающими сосредоточиться."
+
+#: assets/admin/discover-v2.php:64
+msgid "Translation and font customization controls"
+msgstr "Настройки перевода и шрифтов"
+
+#: assets/admin/discover-v2.php:65
+msgid "Auto Translate and Fonts"
+msgstr "Автоперевод и шрифты"
+
+#: assets/admin/discover-v2.php:65
+msgid "Explore multilingual tools and a wider choice of fonts."
+msgstr "Ознакомьтесь с многоязычными инструментами и расширенным набором шрифтов."
+
+#: assets/admin/discover-v2.php:68
+msgid "Mobile accessibility toolbar in portrait orientation"
+msgstr "Мобильная панель специальных возможностей в книжной ориентации"
+
+#: assets/admin/discover-v2.php:69
+msgid "Mobile Experience"
+msgstr "Работа на мобильных устройствах"
+
+#: assets/admin/discover-v2.php:69
+msgid "Explore the redesigned accessibility toolbar on a smaller screen."
+msgstr "Попробуйте обновлённую панель специальных возможностей на небольшом экране."
+
+#: assets/admin/discover-v2.php:73
+msgid "A more complete accessibility toolkit"
+msgstr "Расширенный набор специальных возможностей"
+
+#: assets/admin/discover-v2.php:75
+msgid "Text Adjustments"
+msgstr "Настройки текста"
+
+#: assets/admin/discover-v2.php:76
+msgid "Font Size Controls"
+msgstr "Настройка размера шрифта"
+
+#: assets/admin/discover-v2.php:77
+msgid "Line Height Controls"
+msgstr "Настройка высоты строки"
+
+#: assets/admin/discover-v2.php:78
+msgid "Letter Spacing Controls"
+msgstr "Настройка межбуквенного интервала"
+
+#: assets/admin/discover-v2.php:79
+msgid "Dyslexia-Friendly Font"
+msgstr "Шрифт для людей с дислексией"
+
+#: assets/admin/discover-v2.php:81
+msgid "Visual Adjustments"
+msgstr "Настройки отображения"
+
+#: assets/admin/discover-v2.php:82
+msgid "High Contrast Mode"
+msgstr "Режим высокой контрастности"
+
+#: assets/admin/discover-v2.php:83
+msgid "Grayscale Mode"
+msgstr "Режим оттенков серого"
+
+#: assets/admin/discover-v2.php:84
+msgid "Smart Contrast"
+msgstr "Умный контраст"
+
+#: assets/admin/discover-v2.php:85
+msgid "Invert Colors"
+msgstr "Инвертировать цвета"
+
+#: assets/admin/discover-v2.php:86
+msgid "Dark Mode"
+msgstr "Тёмный режим"
+
+#: assets/admin/discover-v2.php:87
+msgid "Light Mode"
+msgstr "Светлый режим"
+
+#: assets/admin/discover-v2.php:89
+msgid "Reading Aids"
+msgstr "Средства для чтения"
+
+#: assets/admin/discover-v2.php:90
+msgid "Big Cursor"
+msgstr "Крупный курсор"
+
+#: assets/admin/discover-v2.php:91
+msgid "Reading Guide"
+msgstr "Линейка для чтения"
+
+#: assets/admin/discover-v2.php:92
+msgid "Reading Mask"
+msgstr "Маска для чтения"
+
+#: assets/admin/discover-v2.php:94
+msgid "Content Adjustments"
+msgstr "Настройки содержимого"
+
+#: assets/admin/discover-v2.php:95
+#: assets/Themes/Default_blue/theme.php:118
 msgid "Underlined Links"
 msgstr "Подчеркнутые ссылки"
 
-#: assets/Themes/Default_blue/theme.php:122
+#: assets/admin/discover-v2.php:96
+#: assets/Themes/Default_blue/theme.php:126
 msgid "Highlight Links"
 msgstr "Выделение ссылок"
 
-#: assets/Themes/Default_blue/theme.php:130
+#: assets/admin/discover-v2.php:97
+msgid "Remove All Images"
+msgstr "Удалить все изображения"
+
+#: assets/admin/discover-v2.php:99
+msgid "Media and Animation"
+msgstr "Медиа и анимация"
+
+#: assets/admin/discover-v2.php:100
+msgid "Mute All Sounds"
+msgstr "Отключить все звуки"
+
+#: assets/admin/discover-v2.php:101
+msgid "Disable All Animations"
+msgstr "Отключить всю анимацию"
+
+#: assets/admin/discover-v2.php:103
+msgid "Language and Fonts"
+msgstr "Язык и шрифты"
+
+#: assets/admin/discover-v2.php:104
+msgid "Auto Translate"
+msgstr "Автоперевод"
+
+#: assets/admin/discover-v2.php:105
+msgid "Fonts"
+msgstr "Шрифты"
+
+#: assets/admin/discover-v2.php:107
+msgid "Navigation"
+msgstr "Навигация"
+
+#: assets/admin/discover-v2.php:108
+msgid "Search"
+msgstr "Поиск"
+
+#: assets/admin/discover-v2.php:112
+msgid "Assistive Tools"
+msgstr "Вспомогательные средства"
+
+#: assets/admin/discover-v2.php:115
+msgid "Personalization"
+msgstr "Персонализация"
+
+#: assets/admin/discover-v2.php:122
+msgid "More control for administrators"
+msgstr "Больше настроек для администраторов"
+
+#: assets/admin/discover-v2.php:122
+msgid "Import / Export"
+msgstr "Импорт / экспорт"
+
+#: assets/admin/discover-v2.php:122
+msgid "Custom Icons"
+msgstr "Пользовательские значки"
+
+#: assets/admin/discover-v2.php:122
+msgid "Modular Architecture"
+msgstr "Модульная архитектура"
+
+#: assets/admin/discover-v2.php:122
+msgid "Redesigned customization experience"
+msgstr "Обновлённые средства настройки"
+
+#: assets/admin/discover-v2.php:123
+msgid "Redesigned administrator customization interface"
+msgstr "Обновлённый интерфейс настройки для администраторов"
+
+#: assets/admin/discover-v2.php:126
+msgid "Help Us Build the Future of Accessibility"
+msgstr "Помогите нам сделать технологии доступнее"
+
+#: assets/admin/discover-v2.php:126
+msgid "Meacodes is an independently developed accessibility project. Your support helps us dedicate more time to development, testing, security improvements, and making accessibility tools available to everyone."
+msgstr "Meacodes — независимый проект в области доступности. Ваша поддержка помогает уделять больше времени разработке, тестированию, повышению безопасности и созданию специальных возможностей для всех."
+
+#: assets/admin/discover-v2.php:126
+msgid "Every contribution, no matter its size, makes a difference."
+msgstr "Важен любой вклад независимо от суммы."
+
+#: assets/admin/discover-v2.php:127
+msgid "Support Development"
+msgstr "Поддержать разработку"
+
+#: assets/admin/discover-v2.php:128
+msgid "Contribute on GitHub"
+msgstr "Принять участие на GitHub"
+
+#: assets/admin/discover-v2.php:129
+msgid "External donation page hosted by NOWPayments."
+msgstr "Внешняя страница пожертвований на платформе NOWPayments."
+
+#: assets/admin/discover-v2.php:129
+msgid "Donations are entirely optional and are not required to use the plugin."
+msgstr "Пожертвования полностью добровольны. Плагином можно пользоваться без пожертвований."
+
+#: assets/admin/discover-v2.php:131
+msgid "The next chapter is in development."
+msgstr "Мы работаем над следующим этапом."
+
+#: assets/admin/discover-v2.php:131
+msgid "Version 2.0 is currently under development. Features and designs are subject to change."
+msgstr "Версия 2.0 находится в разработке. Функции и оформление могут измениться."
+
+#: assets/admin/discover-v2.php:132
+msgid "Meacodes on GitHub"
+msgstr "Meacodes на GitHub"
+
+#: assets/admin/discover-v2.php:132
+msgid "Plugin repository"
+msgstr "Репозиторий плагина"
+
+#: assets/Themes/Default_blue/theme.php:21
+msgid "Open/Close Accessibility Options"
+msgstr "Открыть/Закрыть опции доступности"
+
+#: assets/Themes/Default_blue/theme.php:26
+msgid "Drag and move the accessibility box"
+msgstr "Перетащите и переместите блок доступности"
+
+#: assets/Themes/Default_blue/theme.php:30
+msgid "Click to read GDPR Notice"
+msgstr "Нажмите, чтобы прочитать уведомление GDPR"
+
+#: assets/Themes/Default_blue/theme.php:41
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+#: assets/Themes/Default_blue/theme.php:46
+msgid "‌Normal"
+msgstr "Обычный"
+
+#: assets/Themes/Default_blue/theme.php:58
+msgid "Line Height"
+msgstr "Высота строки"
+
+#: assets/Themes/Default_blue/theme.php:61
+#: assets/Themes/Default_blue/theme.php:74
+msgid "Normal"
+msgstr "Обычный"
+
+#: assets/Themes/Default_blue/theme.php:71
+msgid "Letter Spacing"
+msgstr "Межбуквенный интервал"
+
+#: assets/Themes/Default_blue/theme.php:86
+msgid "Dyslexia Mask"
+msgstr "Маска дислексии"
+
+#: assets/Themes/Default_blue/theme.php:94
+msgid "Grayscale Page"
+msgstr "Серая страница"
+
+#: assets/Themes/Default_blue/theme.php:102
+msgid "Contrast"
+msgstr "Контраст"
+
+#: assets/Themes/Default_blue/theme.php:110
+msgid "Negative"
+msgstr "Негатив"
+
+#: assets/Themes/Default_blue/theme.php:134
 msgid "Grayscale Images"
 msgstr "Серые изображения"
 
-#: assets/Themes/Default_blue/theme.php:138
+#: assets/Themes/Default_blue/theme.php:142
 msgid "Black and white"
 msgstr "Черно-белый"
 
-#: assets/Themes/Default_blue/theme.php:144
+#: assets/Themes/Default_blue/theme.php:148
 msgid "Developed by "
 msgstr "Разработано "
 
-#: assets/Themes/Default_blue/theme.php:146
+#: assets/Themes/Default_blue/theme.php:150
 msgid "Reset"
 msgstr "Сброс"
 
-#: assets/Themes/Default_blue/theme.php:147
+#: assets/Themes/Default_blue/theme.php:151
+#: assets/Themes/Default_blue/theme.php:155
 msgid "Close"
 msgstr "Закрыть"
 
-#: assets/Themes/Default_blue/theme.php:152
+#: assets/Themes/Default_blue/theme.php:156
 msgid "GDPR Notice:"
 msgstr "Уведомление GDPR:"
 
-#: assets/Themes/Default_blue/theme.php:153
-msgid ""
-"This plugin uses cookies to enhance your experience and provide personalized "
-"accessibility settings. These cookies are stored in your browser and allow "
-"us to remember your preferences for font size, color schemes, and other "
-"accessibility features. By using this plugin, you consent to the use of "
-"cookies for these purposes. You can delete or block cookies in your browser "
-"settings at any time. Please note that doing so may affect your experience "
-"on the site."
-msgstr ""
-"Этот плагин использует файлы cookie для улучшения вашего опыта и "
-"предоставления персонализированных настроек доступности. Эти файлы cookie "
-"хранятся в вашем браузере и позволяют нам запоминать ваши предпочтения для "
-"размера шрифта, цветовых схем и других функций доступности. Используя этот "
-"плагин, вы соглашаетесь на использование файлов cookie для этих целей. Вы "
-"можете удалить или заблокировать файлы cookie в настройках вашего браузера в "
-"любое время. Обратите внимание, что это может повлиять на ваш опыт на сайте."
+#: assets/Themes/Default_blue/theme.php:157
+msgid "This plugin uses cookies to enhance your experience and provide personalized accessibility settings. These cookies are stored in your browser and allow us to remember your preferences for font size, color schemes, and other accessibility features. By using this plugin, you consent to the use of cookies for these purposes. You can delete or block cookies in your browser settings at any time. Please note that doing so may affect your experience on the site."
+msgstr "Этот плагин использует файлы cookie для улучшения вашего опыта и предоставления персонализированных настроек доступности. Эти файлы cookie хранятся в вашем браузере и позволяют нам запоминать ваши предпочтения для размера шрифта, цветовых схем и других функций доступности. Используя этот плагин, вы соглашаетесь на использование файлов cookie для этих целей. Вы можете удалить или заблокировать файлы cookie в настройках вашего браузера в любое время. Обратите внимание, что это может повлиять на ваш опыт на сайте."
 
-#: includes/class-admin-banner.php:129
-msgid "Close banner"
-msgstr "Закрыть баннер"
-
-#: includes/class-admin-banner.php:134
-msgid "🎉 Congratulations!"
-msgstr "🎉 Поздравляем!"
-
-#. translators: %s: Plugin name
-#: includes/class-admin-banner.php:139
-#, php-format
-msgid "You've been recognized as an %s of Meacodes Accessibility Tools."
-msgstr "Вы были признаны %s инструментов доступности Meacodes."
-
-#. translators: %1$s: Pro Version 2, %2$s: Early Supporter Badge
-#: includes/class-admin-banner.php:149
-#, php-format
-msgid ""
-"As part of the upcoming %1$s rollout, early supporters will receive an "
-"exclusive %2$s and extended Pro access privileges."
-msgstr ""
-"В рамках предстоящего запуска %1$s, ранние сторонники получат эксклюзивный "
-"%2$s и расширенные привилегии доступа Pro."
-
-#: includes/class-admin-banner.php:157
-msgid "To learn how the badge system works and how sites are verified,"
-msgstr "Чтобы узнать, как работает система значков и как проверяются сайты,"
-
-#: includes/class-admin-banner.php:158
-msgid "👉 visit meacodes.com"
-msgstr "👉 посетите meacodes.com"
-
-#: includes/class-admin-banner.php:161
-msgid "This notice will hide for 24 hours once dismissed."
-msgstr "Это уведомление будет скрыто на 24 часа после отклонения."
-
-#: includes/class-admin-banner.php:165
-msgid "Meacodes Pro Badge"
-msgstr "Значок Meacodes Pro"
-
-#: includes/class-admin-banner.php:179
-msgid "Security check failed"
-msgstr "Проверка безопасности не удалась"
-
-#: includes/class-admin-banner.php:184
-msgid "Insufficient permissions"
-msgstr "Недостаточно прав"
-
-#: includes/class-admin-banner.php:191
-msgid "Banner dismissed successfully"
-msgstr "Баннер успешно отклонен"
-
-#: includes/class-quickscan-admin.php:130
+#: includes/class-quickscan-admin.php:93
 msgid "Unable to get scan status:"
 msgstr "Не удалось получить статус сканирования:"
 
-#: includes/class-quickscan-admin.php:133
+#: includes/class-quickscan-admin.php:96
 msgid "MeacodesQuickScan_Scheduler class not found"
 msgstr "Класс MeacodesQuickScan_Scheduler не найден"
 
-#: includes/class-quickscan-admin.php:138
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:101
+#: includes/class-quickscan-admin.php:303
 msgid "Error:"
 msgstr "Ошибка:"
 
-#: includes/class-quickscan-admin.php:138
+#: includes/class-quickscan-admin.php:101
 msgid "Unable to load accessibility scan data:"
 msgstr "Не удалось загрузить данные сканирования доступности:"
 
-#: includes/class-quickscan-admin.php:151
+#: includes/class-quickscan-admin.php:114
 msgid "Scan is currently running..."
 msgstr "Сканирование выполняется в данный момент..."
 
-#: includes/class-quickscan-admin.php:153
+#: includes/class-quickscan-admin.php:116
 msgid "Please wait while we scan your website for accessibility issues."
-msgstr ""
-"Пожалуйста, подождите, пока мы сканируем ваш веб-сайт на предмет проблем с "
-"доступностью."
+msgstr "Пожалуйста, подождите, пока мы сканируем ваш веб-сайт на предмет проблем с доступностью."
 
-#: includes/class-quickscan-admin.php:189
+#: includes/class-quickscan-admin.php:152
 msgid "View Details"
 msgstr "Просмотр деталей"
 
-#: includes/class-quickscan-admin.php:203
+#: includes/class-quickscan-admin.php:166
 msgid "No Scan Results Yet"
 msgstr "Пока нет результатов сканирования"
 
-#: includes/class-quickscan-admin.php:205
+#: includes/class-quickscan-admin.php:168
 msgid "Run your first accessibility scan to see results here."
-msgstr ""
-"Запустите первое сканирование доступности, чтобы увидеть результаты здесь."
+msgstr "Запустите первое сканирование доступности, чтобы увидеть результаты здесь."
 
-#: includes/class-quickscan-admin.php:211
+#: includes/class-quickscan-admin.php:174
 msgid "Error"
 msgstr "Ошибка"
 
-#: includes/class-quickscan-admin.php:219
+#: includes/class-quickscan-admin.php:182
 msgid "Quick Actions"
 msgstr "Быстрые Действия"
 
-#: includes/class-quickscan-admin.php:227
+#: includes/class-quickscan-admin.php:190
 msgid "Perform New Scan"
 msgstr "Выполнить Новое Сканирование"
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Lightweight summary only."
 msgstr "Только легкое резюме."
 
-#: includes/class-quickscan-admin.php:238
+#: includes/class-quickscan-admin.php:201
 msgid "Full page-by-page reports & fixes guides will be available in Pro v2."
-msgstr ""
-"Полные отчеты страница за страницей и руководства по исправлению будут "
-"доступны в Pro v2."
+msgstr "Полные отчеты страница за страницей и руководства по исправлению будут доступны в Pro v2."
 
-#: includes/class-quickscan-admin.php:242
-msgid "Read More / Join Airdrop"
-msgstr "Читать далее / Присоединиться к Airdrop"
-
-#: includes/class-quickscan-admin.php:266
+#: includes/class-quickscan-admin.php:229
 msgid "Scanning..."
 msgstr "Сканирование..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Scan in progress..."
 msgstr "Сканирование в процессе..."
 
-#: includes/class-quickscan-admin.php:272
+#: includes/class-quickscan-admin.php:235
 msgid "Please wait while we scan your website."
 msgstr "Пожалуйста, подождите, пока мы сканируем ваш веб-сайт."
 
-#: includes/class-quickscan-admin.php:288
-#: includes/class-quickscan-admin.php:362
+#: includes/class-quickscan-admin.php:251
+#: includes/class-quickscan-admin.php:339
 msgid "Scan completed successfully!"
 msgstr "Сканирование успешно завершено!"
 
-#: includes/class-quickscan-admin.php:288
+#: includes/class-quickscan-admin.php:251
 msgid "Redirecting to results..."
 msgstr "Перенаправление к результатам..."
 
-#: includes/class-quickscan-admin.php:299
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:265
+#: includes/class-quickscan-admin.php:287
 msgid "Scan failed:"
 msgstr "Сканирование не удалось:"
 
-#: includes/class-quickscan-admin.php:299
+#: includes/class-quickscan-admin.php:274
 msgid "Unknown error occurred"
 msgstr "Произошла неизвестная ошибка"
 
-#: includes/class-quickscan-admin.php:310
+#: includes/class-quickscan-admin.php:287
 msgid "Network error occurred"
 msgstr "Произошла сетевая ошибка"
 
-#: includes/class-quickscan-admin.php:326
+#: includes/class-quickscan-admin.php:303
 msgid "Unable to display accessibility scan widget."
 msgstr "Не удалось отобразить виджет сканирования доступности."
 
-#: includes/class-quickscan-admin.php:338
+#: includes/class-quickscan-admin.php:315
 #: includes/class-quickscan-scheduler.php:69
 #: includes/class-quickscan-scheduler.php:127
 msgid "You do not have permission to run scans."
 msgstr "У вас нет разрешения на выполнение сканирований."
 
-#: includes/class-quickscan-admin.php:361
+#: includes/class-quickscan-admin.php:338
 msgid "Scan is running..."
 msgstr "Сканирование выполняется..."
 
@@ -766,11 +954,11 @@ msgstr "%d проблем со структурой заголовков"
 msgid "%d missing skip links"
 msgstr "%d отсутствующих ссылок пропуска"
 
-#. translators: %d is the number of missing focus indicators
+#. translators: %d is the number of elements that need a manual focus visibility check
 #: includes/class-quickscan-checks.php:121
 #, php-format
-msgid "%d missing focus indicators"
-msgstr "%d отсутствующих индикаторов фокуса"
+msgid "%d elements to review for visible keyboard focus"
+msgstr "Количество элементов, требующих проверки видимости клавиатурного фокуса: %d"
 
 #. translators: %d is the number of missing landmark roles
 #: includes/class-quickscan-checks.php:128
@@ -802,27 +990,35 @@ msgstr "%d проблем движения/анимации"
 msgid "%d text spacing issues"
 msgstr "%d проблем интервалов текста"
 
-#: includes/class-quickscan-checks.php:551
+#: includes/class-quickscan-checks.php:269
+#: includes/class-quickscan-scanner.php:112
+#: includes/class-quickscan-scheduler.php:117
+#: includes/class-quickscan-scheduler.php:149
+#: includes/class-quickscan-scheduler.php:157
+msgid "Scan failed to complete."
+msgstr "Не удалось завершить сканирование."
+
+#: includes/class-quickscan-checks.php:576
 msgid "A-Level Issues"
 msgstr "Проблемы уровня A"
 
-#: includes/class-quickscan-checks.php:552
+#: includes/class-quickscan-checks.php:577
 msgid "Basic accessibility: Images, forms, language, buttons, tables"
 msgstr "Базовая доступность: Изображения, формы, язык, кнопки, таблицы"
 
-#: includes/class-quickscan-checks.php:555
+#: includes/class-quickscan-checks.php:580
 msgid "AA-Level Issues"
 msgstr "Проблемы уровня AA"
 
-#: includes/class-quickscan-checks.php:556
+#: includes/class-quickscan-checks.php:581
 msgid "Enhanced accessibility: Links, headings, navigation, focus, landmarks"
 msgstr "Улучшенная доступность: Ссылки, заголовки, навигация, фокус, ориентиры"
 
-#: includes/class-quickscan-checks.php:559
+#: includes/class-quickscan-checks.php:584
 msgid "AAA-Level Issues"
 msgstr "Проблемы уровня AAA"
 
-#: includes/class-quickscan-checks.php:560
+#: includes/class-quickscan-checks.php:585
 msgid "Advanced accessibility: Contrast, motion, text spacing"
 msgstr "Продвинутая доступность: Контраст, движение, интервалы текста"
 
@@ -835,14 +1031,11 @@ msgstr "Недействительный nonce."
 msgid "A scan is already running. Please wait for it to complete."
 msgstr "Сканирование уже выполняется. Пожалуйста, дождитесь его завершения."
 
-#: includes/class-quickscan-scheduler.php:156
-msgid "Scan failed to complete."
-msgstr "Не удалось завершить сканирование."
-
-#: meacodes-accessibility-tools.php:82
+#: meacodes-accessibility-tools.php:83
 msgid "Mea Accessibility"
 msgstr "Доступность Mea"
 
-#: meacodes-accessibility-tools.php:91 meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:92
+#: meacodes-accessibility-tools.php:93
 msgid "Settings"
 msgstr "Настройки"
